@@ -1,1 +1,6021 @@
-[]
+[
+ {
+  "filmweb": "",
+  "tmdbId": 335984,
+  "type": "movie",
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "genres": [
+   "Sci-Fi",
+   "Dramat"
+  ],
+  "desc": "Minęło 30 lat od wydarzeń przedstawionych w filmie \"Łowca androidów\" Ridleya Scotta. Wtedy w 2019 roku agent Rick Deckard ścigał w Los Angeles zbuntowane androidy z serii Nexus 6. Teraz w 2049 roku do akcji wkracza nowy Blade Runner, czyli łowca - oficer K . Niespodziewanie funkcjonariusz odkrywa spisek, który może zniszczyć pozostałości dawnego porządku i społeczeństwa. Żeby uratować i tak już zrujnowany świat, K musi poprosić o pomoc Deckarda. Problem w tym, że Rick ukrywa się od czasu, gdy w 2019 roku uciekł z Los Angeles...",
+  "poster": "https://image.tmdb.org/t/p/w185/g3YrbSqzRXVEM74AaY8rK5OqY9u.jpg",
+  "tmdb": 7.6,
+  "cast": [
+   "Ryan Gosling",
+   "Harrison Ford",
+   "Ana de Armas",
+   "Dave Bautista",
+   "Robin Wright"
+  ],
+  "directors": [
+   "Denis Villeneuve"
+  ],
+  "runtime": 164,
+  "id": "1798074030311fn6r",
+  "list": "rec",
+  "added": 1798074030311
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 9538,
+  "type": "movie",
+  "title": "Skanerzy",
+  "year": 1981,
+  "genres": [
+   "Sci-Fi",
+   "Horror"
+  ],
+  "desc": "Cameron Vale (Stephen Lack), żyjący w samotności i bez miejsca do życia zostaje znaleziony i zabrany przez tajnych agentów. Pod opieką doktora Paula Rutha (Patrick McGoohan) dowiaduje się, że jest jednym ze \"scannerów\". \"Telepaci\" są rzadką odmianą mutantów, posiadającą moce metapsychiczne. Cameron zostaje w używaniu tych zdolności wytrenowany, by przeniknąć do podziemia scannerów stworzonego przez maniakalnego Darryla Revoka (Michael Ironside).  [opis dystrybutora dvd]",
+  "poster": "https://image.tmdb.org/t/p/w185/VTqLdveNXxGsIAZL5I4RliTTt7.jpg",
+  "tmdb": 6.708,
+  "cast": [
+   "Stephen Lack",
+   "Jennifer O'Neill",
+   "Michael Ironside",
+   "Patrick McGoohan",
+   "Lawrence Dane"
+  ],
+  "directors": [
+   "David Cronenberg"
+  ],
+  "runtime": 103,
+  "id": "1798064474446ewxz",
+  "list": "watch",
+  "added": 1798064474446
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 764,
+  "type": "movie",
+  "title": "Martwe zło",
+  "year": 1983,
+  "genres": [
+   "Horror"
+  ],
+  "desc": "Do opuszczonego domku w górach przybywa na weekend piątka studentów. Na miejscu znajdują \"Necronomicon\" - legendarną księgę zmarłych i nagraną na taśmę inwokację przywołującą demony. Ku swemu nieszczęściu odsłuchują ją i w rezultacie noc w lesie będzie dla wielu ostatnią w ich życiu.",
+  "poster": "https://image.tmdb.org/t/p/w185/heArjGvcPi9Wp3Y2gwF9boPcLQp.jpg",
+  "tmdb": 7.258,
+  "cast": [
+   "Bruce Campbell",
+   "Ellen Sandweiss",
+   "Richard DeManincor",
+   "Betsy Baker",
+   "Theresa Tilly"
+  ],
+  "directors": [
+   "Sam Raimi"
+  ],
+  "runtime": 85,
+  "id": "1797642655411pgtu",
+  "list": "watch",
+  "added": 1797642655411
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 29933,
+  "type": "movie",
+  "title": "Kanał",
+  "year": 1957,
+  "genres": [
+   "Wojenny",
+   "Dramat"
+  ],
+  "desc": "Powstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórzliwego \"Kulę\" zostawił za sobą swój oddział. \"Mądry\" załamuje się, wychodzi przez właz i zostaje rozstrzelany przez Niemców. Halinka popełnia samobójstwo, \"Smukły\" ginie rozbrajając granaty. Ciężko ranny \"Korab\" i \"Stokrotka\" docierają resztkami sił do Wisły, ale drogę zagradza im zamykająca kanał żelazna krata.",
+  "poster": "https://image.tmdb.org/t/p/w185/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+  "tmdb": 7.7,
+  "cast": [
+   "Teresa Iżewska",
+   "Tadeusz Janczar",
+   "Wieńczysław Gliński",
+   "Tadeusz Gwiazdowski",
+   "Stanisław Mikulski"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "id": "1797597754521igmf",
+  "list": "rec",
+  "added": 1797597754521,
+  "runtime": 95
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 2671,
+  "type": "movie",
+  "title": "The Ring - Krąg",
+  "year": 1998,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "desc": "Reiko bada sprawę tajemniczej kasety wideo, po obejrzeniu której umiera się w ciągu tygodnia.",
+  "poster": "https://image.tmdb.org/t/p/w185/6KWX8jRZHtfXLGGViKAcUW41ZXs.jpg",
+  "tmdb": 7.1,
+  "cast": [
+   "Nanako Matsushima",
+   "Hiroyuki Sanada",
+   "Rikiya Ôtaka",
+   "Miki Nakatani",
+   "竹内結子"
+  ],
+  "directors": [
+   "Hideo Nakata"
+  ],
+  "id": "1797597564057vs65",
+  "list": "rec",
+  "added": 1797597564057,
+  "runtime": 96
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 36095,
+  "type": "movie",
+  "title": "Kuracja",
+  "year": 1997,
+  "genres": [
+   "Horror",
+   "Tajemnica",
+   "Kryminał"
+  ],
+  "desc": "Cure to historia detektywa Takabe (Koji Yakusho), który zajmuje się serią brutalnych morderstw popełnianych przez zupełnie przypadkowe, niezwiązane ze sobą osoby, a których metody w niewyjaśniony sposób pozostają identyczne. Takabe wpada na trop Miamiya - studenta medycyny cierpiącego na amnezję, który zdaje się mieć związek z wszystkimi podejrzanymi. Zajmował się on badaniem osobowości i teorii XVIII wiecznego okultysty - Mesmera. Czy ma to jakikolwiek związek z popełnianymi zbrodniami?",
+  "poster": "https://image.tmdb.org/t/p/w185/2KR0IDLxBIW3nQfS69o63BLeRWJ.jpg",
+  "tmdb": 7.621,
+  "cast": [
+   "Koji Yakusho",
+   "萩原聖人",
+   "うじきつよし",
+   "Anna Nakagawa",
+   "螢雪次朗"
+  ],
+  "directors": [
+   "黒沢清"
+  ],
+  "id": "1797597477997f8vy",
+  "list": "rec",
+  "added": 1797597477997,
+  "runtime": 111
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 198663,
+  "type": "movie",
+  "title": "Więzień labiryntu",
+  "year": 2014,
+  "genres": [
+   "Akcja",
+   "Tajemnica",
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "desc": "Thriller science fiction, którego akcja toczy się w świecie dotkniętym wielkim kataklizmem. Thomas (Dylan O'Brien) budzi się w windzie, która powoli jedzie w górę. Kiedy w końcu się zatrzymuje i otwierają właz, dowiaduje się, że trafił do Strefy zamieszkałej przez Streferów. To ogromna polana ogrodzona wysokim, betonowym murem. Chłopak niczego nie pamięta – kim jest, skąd pochodzi, jak się tam znalazł. Nie wie, kim są jego rodzice i jak ma na imię.",
+  "poster": "https://image.tmdb.org/t/p/w185/wtX28KahKyNcLddLZhDGiHylcKy.jpg",
+  "tmdb": 7.187,
+  "cast": [
+   "Dylan O'Brien",
+   "Kaya Scodelario",
+   "Thomas Brodie-Sangster",
+   "Ki Hong Lee",
+   "Will Poulter"
+  ],
+  "directors": [
+   "Wes Ball"
+  ],
+  "id": "179759740150694ho",
+  "list": "rec",
+  "added": 1797597401506,
+  "runtime": 113
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 98631,
+  "type": "movie",
+  "title": "ヒミズ",
+  "year": 2012,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Opowieść o porzuconym przez rodziców gimnazjaliście, który pragnie wieść życie tak  przeciętne, jak to tylko możliwe. W praktyce okazuje się to niewykonalne, gdy los nie szczędzi  sytuacji, w których o normalność niezwykle trudno.",
+  "poster": "https://image.tmdb.org/t/p/w185/caJetaAflVVCZTgAEKxFhojAVEg.jpg",
+  "tmdb": 7.076,
+  "cast": [
+   "染谷将太",
+   "二階堂ふみ",
+   "Tetsu Watanabe",
+   "光石研",
+   "でんでん"
+  ],
+  "directors": [
+   "園子温"
+  ],
+  "id": "1797597090944zeii",
+  "list": "rec",
+  "added": 1797597090944,
+  "runtime": 130
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 598,
+  "type": "movie",
+  "title": "Miasto Boga",
+  "year": 2002,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Rakietę ma 10 lat. Jego brat, noszący ksywkę Kaczor, należy do bandy o osobliwej nazwie Trio Czułość. Przez jakiś czas trio rządzi osiedlem, budząc podziw młodszych dzieciaków. O dorównaniu im marzy zwłaszcza Kostka, najbliższy przyjaciel Bene. Podsuwa on bandzie pomysł napadu na dom schadzek. W czasie akcji Kostka zabija wszystkich okradzionych wcześniej klientów domu. Następnie zabija Kaczora - dotychczasowego przywódcę i przejmuje władzę w Mieście Boga. Przybiera imię Mały Ze.",
+  "poster": "https://image.tmdb.org/t/p/w185/19HfNrUgf0Qe7NG7NZOEFEE8z9q.jpg",
+  "tmdb": 8.4,
+  "cast": [
+   "Alexandre Rodrigues",
+   "Leandro Firmino",
+   "Phellipe Haagensen",
+   "Douglas Silva",
+   "Jonathan Haagensen"
+  ],
+  "directors": [
+   "Fernando Meirelles"
+  ],
+  "id": "1797597026892vp2l",
+  "list": "rec",
+  "added": 1797597026892,
+  "runtime": 130
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 38356,
+  "type": "movie",
+  "title": "Transformers: Po ciemnej stronie Księżyca",
+  "year": 2011,
+  "genres": [
+   "Akcja",
+   "Sci-Fi",
+   "Przygodowy"
+  ],
+  "desc": "rzeszłość kryję tajemnice, a wydarzenia sprzed lat mają wpływy na to, co się dzieje teraz. Być może wrak statku kosmicznego znaleziony na Księżycu przyczyni się do tego, że Ziemia stanie na krawędzi wojny. Wojny tak wielkiej, że siła Transformersów będzie zbyt mała, by nas ocalić. Autoboty kontra Decepticony, dobro przeciw złu. I wcale nie jest powiedziane, że dobro zwycięży.",
+  "poster": "https://image.tmdb.org/t/p/w185/dJWfBROVkU216AK7xVAKUN5JCxZ.jpg",
+  "tmdb": 6.243,
+  "cast": [
+   "Shia LaBeouf",
+   "Rosie Huntington-Whiteley",
+   "Peter Cullen",
+   "Leonard Nimoy",
+   "John Turturro"
+  ],
+  "directors": [
+   "Michael Bay"
+  ],
+  "id": "1797596605930tbzf",
+  "list": "seen",
+  "added": 1797596605930,
+  "runtime": 157
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 8373,
+  "type": "movie",
+  "title": "Transformers. Zemsta upadłych",
+  "year": 2009,
+  "genres": [
+   "Sci-Fi",
+   "Akcja",
+   "Przygodowy"
+  ],
+  "desc": "Kolejna część wspaniałej, kultowej już opowieści o maszynach. Minęły dwa lata od czasu kiedy młody Sam Witwicky (Shia LaBeouf) dokonał ocalenia Ziemi przed decydującym starciem pomiędzy dwoma wojującymi ze sobą grupami robotów. Pomimo swoich precyzyjnie określonych planów, Sam po raz kolejny znajduje się w centrum śmiertelnej rozgrywki pomiędzy Autobotami i Deceptikonami, od której zależą już nie tylko losy Ziemi, ale również całego Wszechświata. Nieświadomy swojej roli w tym konflikcie, to właśnie Sam posiada klucz do rozwiązania potyczki pomiędzy siłami zła i dobra. Z pomocą przyjaciół, współpracowników z NEST-a, a nawet rodziców, Sam ostatecznie musi zmierzyć się ze swoim przeznaczeniem i prawem rządzącym losem rodziny Witwickich: Bez poświęcenia nie ma zwycięstwa!",
+  "poster": "https://image.tmdb.org/t/p/w185/607jDyts27T8nLNbaLeuO5uxmn2.jpg",
+  "tmdb": 6.231,
+  "cast": [
+   "Shia LaBeouf",
+   "Megan Fox",
+   "Peter Cullen",
+   "Hugo Weaving",
+   "Tony Todd"
+  ],
+  "directors": [
+   "Michael Bay"
+  ],
+  "id": "1797596594865bn5h",
+  "list": "seen",
+  "added": 1797596594865,
+  "runtime": 150
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 335988,
+  "type": "movie",
+  "title": "Transformers. Ostatni rycerz",
+  "year": 2017,
+  "genres": [
+   "Akcja",
+   "Przygodowy",
+   "Sci-Fi"
+  ],
+  "desc": "Optiums Prime odszedł, a między ludźmi i Transformerami toczy się walka o przetrwanie. Cade Yeager tworzy sojusz z Bumblebee oraz brytyjskim lordem i oksfordzką profesorką, aby dowiedzieć się dlaczego Transformery wciąż wracają na Ziemię.",
+  "poster": "https://image.tmdb.org/t/p/w185/wQ0fXIxOrM9e0BIy7rUbWZmSGwi.jpg",
+  "tmdb": 6.056,
+  "cast": [
+   "Mark Wahlberg",
+   "Laura Haddock",
+   "Peter Cullen",
+   "Anthony Hopkins",
+   "Erik Aadahl"
+  ],
+  "directors": [
+   "Michael Bay"
+  ],
+  "id": "1797596592030klm0",
+  "list": "seen",
+  "added": 1797596592030,
+  "runtime": 148
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 91314,
+  "type": "movie",
+  "title": "Transformers. Wiek zagłady",
+  "year": 2014,
+  "genres": [
+   "Sci-Fi",
+   "Akcja",
+   "Przygodowy"
+  ],
+  "desc": "Ludzkość próbuje dojść do siebie po wydarzeniach, które miały miejsce w ostatnim czasie. Zarówno Autoboty, jak i Decepticony praktycznie zniknęły z naszej planety. Mimo to nie wszyscy zapomnieli o ich istnieniu. Grupa naukowców i biznesmenów stara się, jak najwięcej dowiedzieć o technologii Transformerów, co często popycha ich do przekraczania granic, których nigdy nie powinni naruszać. Tymczasem na Ziemię powracają Decepticony i ponownie rozpoczyna się walka dobra ze złem.",
+  "poster": "https://image.tmdb.org/t/p/w185/ihe41FZzQOF36dr7UBBu4uOtI82.jpg",
+  "tmdb": 5.975,
+  "cast": [
+   "Mark Wahlberg",
+   "Peter Cullen",
+   "Stanley Tucci",
+   "Kelsey Grammer",
+   "Nicola Peltz Beckham"
+  ],
+  "directors": [
+   "Michael Bay"
+  ],
+  "id": "1797596584095s08b",
+  "list": "seen",
+  "added": 1797596584095,
+  "runtime": 165
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 1858,
+  "type": "movie",
+  "title": "Transformers",
+  "year": 2007,
+  "genres": [
+   "Przygodowy",
+   "Sci-Fi",
+   "Akcja"
+  ],
+  "desc": "Sam Witwicky jest zwykłym licealistą, mającym swoje życie i problemy. Nie ma jednak pojęcia, jak bardzo się odmieni jego życie, gdy pewnego dnia zakupi starego Chevroleta Camaro. Pewnej nocy Sam odkrywa, że jego samochód tak naprawdę jest supernowoczesnym, zmiennokształtnym robotem, zaś na Ziemię przebywają Transformery – pochodzące z planety Cybertron żywe maszyny, które są w trakcie wojny domowej. Dwie frakcje tej niezwykłej rasy, Autoboty i Decepticony, szukają zaginionego przed wiekami źródła mocy o niezgłębionych możliwościach - Wszechiskry zwanej też \"Kością\". Transformery wierzą, że ci, którzy ją zdobędą, będą mogli wygrać wojnę, zaś kluczem do odnalezienia artefaktu jest przedmiot znajdujący się od pokoleń w posiadaniu rodziny Sama. Rozpoczyna się nowy etap wojny Transformerów, w którym Ziemia stała się polem bitwy, na którym nigdy nie wiadomo, gdzie czai się wróg...",
+  "poster": "https://image.tmdb.org/t/p/w185/3qDIoKQMW8usA0VHsNTuKHxwNuK.jpg",
+  "tmdb": 6.856,
+  "cast": [
+   "Shia LaBeouf",
+   "Megan Fox",
+   "Mark Ryan",
+   "Peter Cullen",
+   "Hugo Weaving"
+  ],
+  "directors": [
+   "Michael Bay"
+  ],
+  "id": "1797596582879y2kg",
+  "list": "rec",
+  "added": 1797596582879,
+  "runtime": 144
+ },
+ {
+  "filmweb": "",
+  "type": "tv",
+  "tmdbId": 42699,
+  "title": "Dekalog",
+  "year": 1989,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Składający się z dziesięciu części \"Dekalog\" trudno nazwać serialem. Nie ma tu ciągłości zdarzeń, akcji, różni są bohaterowie - jedynym człowiekiem pojawiającym się we wszystkich częściach jest tajemniczy nieznajomy grany przez Artura Barcisia. Wspólne jest za to miejsce akcji - ogromne, bezosobowe osiedle - sypialnia. Przytłaczające wielkością, niemal jednakowe bloki, ciasne mieszkania, w których rozgrywają się różne - mniejsze i większe dramaty ludzkie. Poszczególne historie opowiadane przez \"Dekalog\" odpowiadają swoją fabułą treściom niesionym przez kolejne przykazania. Trzeba jednak podkreślić, że Krzysztof Kieślowski i Krzysztof Piesiewicz nadali im formułę możliwą do przyjęcia przez każdego widza - niezależnie od światopoglądu i przekonań religijnych.",
+  "poster": "https://image.tmdb.org/t/p/w185/pcv7ccuSLgek10hryJRfmlAtQy7.jpg",
+  "tmdb": 8.369,
+  "cast": [],
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   }
+  ],
+  "id": "1797594813894bucj",
+  "list": "rec",
+  "added": 1797594813894,
+  "runtime": 55
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 11386,
+  "title": "Gra pozorów",
+  "year": 1992,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Członek IRA zaprzyjaźnia się z porwanym dla okupu Brytyjczykiem. Gdy uprowadzony mężczyzna ginie, żołnierz postanawia odszukać jego dziewczynę.",
+  "poster": "https://image.tmdb.org/t/p/w185/9BXGoat9TYgdDqGk2WJmaX9dVoe.jpg",
+  "tmdb": 6.858,
+  "cast": [
+   "Stephen Rea",
+   "Miranda Richardson",
+   "Jaye Davidson",
+   "Forest Whitaker",
+   "Adrian Dunbar"
+  ],
+  "directors": [
+   "Neil Jordan"
+  ],
+  "id": "1797594777360kk6p",
+  "list": "watch",
+  "added": 1797594777360,
+  "runtime": 112
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 23965,
+  "title": "The White Diamond",
+  "year": 2004,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/oYSEPp5uyXZ0UXNhTGQtwvGUGKC.jpg",
+  "tmdb": 7.006,
+  "cast": [
+   "Werner Herzog",
+   "Graham Dorrington",
+   "Annette Scheurich",
+   "Marc Anthony Yhap",
+   "Dieter Plage"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "id": "1797594605063ri7h",
+  "list": "watch",
+  "added": 1797594605063,
+  "runtime": 90
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 62437,
+  "title": "Land des Schweigens und der Dunkelheit",
+  "year": 1971,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/q22pUet0hP3zbAq77BoT6jPXL4H.jpg",
+  "tmdb": 7.481,
+  "cast": [
+   "Fini Straubinger",
+   "Heinrich Fleischmann",
+   "Vladimir Kokol",
+   "M. Baaske",
+   "Resi Mittermeier"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "id": "17975945771618074",
+  "list": "watch",
+  "added": 1797594577161,
+  "runtime": 85
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 846867,
+  "title": "Mad God",
+  "year": 2021,
+  "genres": [
+   "Animacja",
+   "Fantasy",
+   "Horror",
+   "Sci-Fi"
+  ],
+  "desc": "Podążaj za Asasynem przez złowrogi świat torturowanych dusz, rozpadających się bunkrów i nędznych potworności wykutych w najbardziej pierwotnych okropnościach podświadomości. Każdy zestaw, stworzenie i wizerunek w tym makabrycznym arcydziele jest wykonany ręcznie i starannie animowany przy użyciu tradycyjnych technik poklatkowych. MAD GOD to dzieło miłości, świadectwo potęgi twórczej twardości i hołd złożony ponadczasowej sztuce animacji poklatkowej. Przygotuj oczy. Przygotuj swojego ducha. Przygotuj się na spotkanie ze swoim stwórcą.",
+  "poster": "https://image.tmdb.org/t/p/w185/105stT9GkiENXiYqvWYKoAuHKQL.jpg",
+  "tmdb": 6.787,
+  "cast": [
+   "Alex Cox",
+   "Niketa Roman",
+   "Satish Ratakonda",
+   "Arne Hain",
+   "Jake Freytag"
+  ],
+  "directors": [
+   "Phil Tippett"
+  ],
+  "id": "1797594523249dwdx",
+  "list": "watch",
+  "added": 1797594523249,
+  "runtime": 84
+ },
+ {
+  "filmweb": "",
+  "type": "tv",
+  "tmdbId": 157065,
+  "title": "Zagłada domu Usherów",
+  "year": 2023,
+  "genres": [
+   "Tajemnica",
+   "Dramat"
+  ],
+  "desc": "Aby zabezpieczyć swoją fortunę i przyszłość, dwójka rodzeństwa buduje dynastię, która rozpada się, gdy jej spadkobiercy zaczynają ginąć w tajemniczych okolicznościach.",
+  "poster": "https://image.tmdb.org/t/p/w185/jGvTuPyOwa6FOQlKrA4yLIozHXI.jpg",
+  "tmdb": 7.55,
+  "cast": [
+   "Carla Gugino",
+   "Bruce Greenwood",
+   "Mary McDonnell",
+   "Henry Thomas",
+   "Kate Siegel"
+  ],
+  "directors": [
+   "Mike Flanagan"
+  ],
+  "id": "1797551743437iqzy",
+  "list": "watch",
+  "added": 1797551743437,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   }
+  ],
+  "w": [],
+  "runtime": 77
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 31587,
+  "title": "Strach na wróble",
+  "year": 1973,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Były przestępca Max (Gene Hackman) i młodszy od niego Lion (Al Pacino), kiedyś żołnierz marynarki wojennej, wyruszają z Kalifornii na wschód kraju. Pierwszy odłożył sporą sumę pieniędzy i chce otworzyć myjnię samochodową w Pittsburghu, drugi pragnie wrócić do porzuconej przez siebie żony, z którą ma dziecko. Ich chęć stabilizacji wynika ze zmęczenia rzeczywistością, nieustannego poszukiwania przygód. W czasie wędrówki - pieszo, autostopem i pociągami towarowymi - spotykają najprzeróżniejszych ludzi, zaś między nimi rodzi się przyjaźń. W międzyczasie trafiają też do więzienia.",
+  "poster": "https://image.tmdb.org/t/p/w185/o4UnsbZ39uOXRMTwDhlFYckF9df.jpg",
+  "tmdb": 7.039,
+  "cast": [
+   "Gene Hackman",
+   "Al Pacino",
+   "Dorothy Tristan",
+   "Ann Wedgeworth",
+   "Richard Lynch"
+  ],
+  "directors": [
+   "Jerry Schatzberg"
+  ],
+  "id": "1797545906265sjvj",
+  "list": "watch",
+  "added": 1797545906265,
+  "runtime": 112
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 3175,
+  "title": "Barry Lyndon",
+  "year": 1975,
+  "genres": [
+   "Dramat",
+   "Historyczny"
+  ],
+  "desc": "Barry Lyndon (Ryan O'Neal) był irlandzkim młodzieńcem bez perspektyw, który wkradł się w szeregi osiemnastowiecznej angielskiej arystokracji. Jak mu się to udało? Po prostu - robił, co w jego mocy: był bawidamkiem, zawadiaką, włóczęgą, żołnierzem w wojnie siedmioletniej, rozpustnikiem, szpiegiem i szulerem karcianym. Bohater klasycznej powieści Williama Makepeace'a Thackeraya, którą przeniósł na ekran Stanley Kubrick, nie cofnął się przed niczym, byle osiągnąć upragniony cel.",
+  "poster": "https://image.tmdb.org/t/p/w185/gZFoY1aL5x7AlfCbLPp3ysAmHt6.jpg",
+  "tmdb": 7.998,
+  "cast": [
+   "Ryan O'Neal",
+   "Marisa Berenson",
+   "Patrick Magee",
+   "Hardy Krüger",
+   "Steven Berkoff"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "id": "17975458739591kpt",
+  "list": "watch",
+  "added": 1797545873959,
+  "runtime": 184
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 9475,
+  "title": "Zapach kobiety",
+  "year": 1992,
+  "genres": [
+   "Drama"
+  ],
+  "desc": "Maturzysta dostojnej szkoły (Chris O'Donnell) zostaje zamieszany w uczniowską aferę, która stawia go wobec dylematu: donieść na kolegów i ocalić własną skórę, czy też odmówić współpracy i ocalić honor. Podczas długiego weekendu podejmuje się opieki nad niewidomym, emerytowanym oficerem (Al Pacino). Niełatwy podopieczny zarządza wspólną wyprawę do Nowego Jorku, której program obejmuje pobyt w hotelu Astoria, wizyty w drogich restauracjach, łóżkowe spotkania z piękną kobietą oraz na koniec palnięcie sobie w łeb ze służbowego pistoletu. Czy ten plan Pacino zostanie wypełniony do ostatniego punktu? Czy kilkudniowa podróż z głęboko nieszczęśliwym, ale nie tracącym poczucia humoru mężczyzną pozwoli O'Donnellowi rozwiązać swój problem?",
+  "poster": "https://image.tmdb.org/t/p/w185/r3SZTS4RQ1oUw90aAuK7k7uSVK8.jpg",
+  "tmdb": 7.785,
+  "id": "1797543316906j0sp",
+  "list": "watch",
+  "added": 1797543316906,
+  "runtime": 157
+ },
+ {
+  "filmweb": "",
+  "type": "movie",
+  "tmdbId": 9008,
+  "title": "Informator",
+  "year": 1999,
+  "genres": [
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Poznaj mechanizmy działania wielkich korporacji oraz zagrożenia, jakie stwarza ich funkcjonowanie, oglądając oparty na faktach, biograficzny dramat, wyreżyserowany przez samego Michaela Manna.\r Kiedy dr. Jeffrey Wigand (Russell Crowe), naukowiec  zatrudniony w jednym z największych koncernów tytoniowych w USA zostaje zwolniony, decyduje się zostać informatorem dziennikarza Lowella Bergmana (Al Pacino) i ujawnić kompromitujące fakty na temat kulisów przemysłu tytoniowego. Wkrótce przekonuje się, że bezwzględni szefowie korporacji zrobią wszystko, by ocalić wielomiliardowy biznes i nie dopuścić do tego, by społeczeństwo poznało prawdę. Wigand i Bergman podejmują nierówną walkę, w której stawką będzie ich reputacja, a nawet życie.",
+  "poster": "https://image.tmdb.org/t/p/w185/3q0VmX7Hcjs5xX3YMs0C5IRskBL.jpg",
+  "tmdb": 7.474,
+  "cast": [
+   "Al Pacino",
+   "Russell Crowe",
+   "Christopher Plummer",
+   "Diane Venora",
+   "Philip Baker Hall"
+  ],
+  "directors": [
+   "Michael Mann"
+  ],
+  "id": "17975458227344nr2",
+  "list": "watch",
+  "added": 1797545822734,
+  "runtime": 157
+ },
+ {
+  "tmdbId": 278,
+  "type": "movie",
+  "title": "Skazani na Shawshank",
+  "year": 1994,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Adaptacja powieści Stephena Kinga. Nominowany  Andy Dufresne w 1995 roku do Oscara w 7 kategoriach!  Andy Dufresne jest młodym, obiecującym bankierem. Jego życie zmienia się drastycznie, kiedy zostaje niesłusznie oskarżony o zamordowanie swojej żony i jej kochanka. Skazany na dożywocie, trafia do więzienia Shawshank, gdzie rządy sprawują sadystyczni strażnicy oraz dyrektor hipokryta i oszust. Andy żeby przeżyć lata, jakie przyjdzie mu spędzić w celi, Andy będzie musiał wykazać się sprytem i wolą przetrwania. Przygotowuje również misterny plan zemsty - tak zaskakujący, że zmyli nawet najbliższych współwięźniów.",
+  "poster": "https://image.tmdb.org/t/p/w185/u7ZPMXKASlgW0TOonZlP8PAt7Oi.jpg",
+  "tmdb": 8.736,
+  "cast": [
+   "Tim Robbins",
+   "Morgan Freeman",
+   "Bob Gunton",
+   "William Sadler",
+   "Clancy Brown"
+  ],
+  "directors": [
+   "Frank Darabont"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-0",
+  "list": "rec",
+  "added": 1797544703778,
+  "runtime": 144
+ },
+ {
+  "tmdbId": 497,
+  "type": "movie",
+  "title": "Zielona mila",
+  "year": 1999,
+  "genres": [
+   "Fantasy",
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Paul Edgecomb jest pensjonariuszem domu starców. Kiedy pewnego razu ogląda w telewizji przedwojenny film, wzrusza się i przypomina sobie dawne czasy. Ze wspomnień zwierza się koleżance, opowiadając historię ze swojej młodości, kiedy jako strażnik bloku śmierci w 1935 roku odprowadzał więźniów na krzesło elektryczne. Ostatnia droga skazańców wiodła przez korytarz wyłożony zielonym linoleum nazywany \"zieloną milą\". Pewnego razu na blok trafił ogromny czarnoskóry więzień - John Coffey, skazany za zabójstwo dwóch dziewczynek. Szybko okazało się jednak, że ma on zdolność uzdrawiania, a Edgecomb postawiony został przed decyzją, która zaważy na całym jego życiu.",
+  "poster": "https://image.tmdb.org/t/p/w185/9Kew65xM3Ne96vjLaoOPcNqb6Rw.jpg",
+  "tmdb": 8.504,
+  "cast": [
+   "Tom Hanks",
+   "David Morse",
+   "Bonnie Hunt",
+   "Michael Clarke Duncan",
+   "James Cromwell"
+  ],
+  "directors": [
+   "Frank Darabont"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-1",
+  "list": "rec",
+  "added": 1797544703777,
+  "runtime": 188
+ },
+ {
+  "tmdbId": 238,
+  "type": "movie",
+  "title": "Ojciec chrzestny",
+  "year": 1972,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Akcja filmu toczy się pod koniec II wojny światowej w Ameryce. Don Vito Corleone jest głową jednej z pięciu mafijnych rodzin w Nowym Jorku. Wraz z pomocą synów Sonny'ego i Freda oraz Toma Hagena -który oferuje swoje usługi w zakresie prawnym - cieszą się uznaniem wśród wielu znanych i ważnych osobistości. Wszystko zaczyna się komplikować, gdy Don Vito odmawia współpracy w handlu narkotykami.",
+  "poster": "https://image.tmdb.org/t/p/w185/s0kDa592rXmqKwopx0ii1KmBlQC.jpg",
+  "tmdb": 8.691,
+  "cast": [
+   "Marlon Brando",
+   "Al Pacino",
+   "James Caan",
+   "Robert Duvall",
+   "Richard S. Castellano"
+  ],
+  "directors": [
+   "Francis Ford Coppola"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-2",
+  "list": "rec",
+  "added": 1797544703776,
+  "runtime": 175
+ },
+ {
+  "tmdbId": 12219,
+  "type": "movie",
+  "title": "Dwunastu gniewnych ludzi",
+  "year": 1997,
+  "genres": [
+   "Dramat",
+   "film TV"
+  ],
+  "desc": "Film jest ostrzeżeniem przed zawodnością systemu sądu przysięgłych - chluby prawodawstwa Stanów Zjednoczonych. Młody Portorykańczyk zostaje oskarżony o zabójstwo ojca. Chłopak wychowywał się w ubogiej dzielnicy, w wieku 9 lat stracił matkę, przez jakiś czas przebywał w sierocińcu. Gdy wrócił pod opiekę ojca, ten nie szczędził mu razów. Pewnego dnia doszło do tragedii. Oskarżonemu grozi dożywotnie więzienie, a nawet kara śmierci. Dwunastu mężczyzn ma zadecydować o losie chłopaka. W pierwszym głosowaniu jedenastu ławników głosuje \"winny\".",
+  "poster": "https://image.tmdb.org/t/p/w185/whDdYx3lh1LHTN0VlPFt51fX29g.jpg",
+  "tmdb": 7.7,
+  "cast": [
+   "Courtney B. Vance",
+   "Ossie Davis",
+   "George C. Scott",
+   "Armin Mueller-Stahl",
+   "Dorian Harewood"
+  ],
+  "directors": [
+   "William Friedkin"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-3",
+  "list": "rec",
+  "added": 1797544703775,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 13,
+  "type": "movie",
+  "title": "Forrest Gump",
+  "year": 1994,
+  "genres": [
+   "Komedia",
+   "Dramat",
+   "Romans"
+  ],
+  "desc": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwierciedleniem naszej epoki, ostatnim niewinnym w czasach, kiedy Ameryka utraciła swą niewinność. Serce podpowiada mu w sprawach, których nie ogarnia jego umysł. Jest człowiekiem zasad, a jego sukcesy inspirują wszystkich. \"Forrest Gump\". Oto historia pewnego życia.",
+  "poster": "https://image.tmdb.org/t/p/w185/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
+  "tmdb": 8.461,
+  "cast": [
+   "Tom Hanks",
+   "Robin Wright",
+   "Gary Sinise",
+   "Mykelti Williamson",
+   "Sally Field"
+  ],
+  "directors": [
+   "Robert Zemeckis"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-4",
+  "list": "rec",
+  "added": 1797544703774,
+  "runtime": 142
+ },
+ {
+  "tmdbId": 510,
+  "type": "movie",
+  "title": "Lot nad kukułczym gniazdem",
+  "year": 1975,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Wprowadzając bohatera, skierowanego wprawdzie do zakładu psychiatrycznego, ale niewydającego się ani trochę szaleńcem, reżyser sugeruje jednocześnie pytanie o granice między normalnością a obłąkaniem. Widz z przerażeniem uświadamia sobie, jak są one kruche. Oto bowiem drobny złodziejaszek i awanturnik Randall Patrick McMurphy, skazany za liczne przestępstwa, w tym także gwałt, pragnąc uniknąć obozu pracy, symuluje obłęd. Zostaje wysłany na obserwację do szpitala psychiatrycznego, gdzie trafia na oddział kierowany przez siostrę Ratched.",
+  "poster": "https://image.tmdb.org/t/p/w185/3ICRZ5DOBwapO25lphA8yiCWi4v.jpg",
+  "tmdb": 8.402,
+  "cast": [
+   "Jack Nicholson",
+   "Brad Dourif",
+   "Louise Fletcher",
+   "Danny DeVito",
+   "William Redfield"
+  ],
+  "directors": [
+   "Miloš Forman"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-5",
+  "list": "rec",
+  "added": 1797544703773,
+  "runtime": 133
+ },
+ {
+  "tmdbId": 680,
+  "type": "movie",
+  "title": "Pulp Fiction",
+  "year": 1994,
+  "genres": [
+   "Thriller",
+   "Kryminał",
+   "Komedia"
+  ],
+  "desc": "Płatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego poszukującą wrażeń żoną Mią. Vincent i Jules niespodziewanie wpadają po uszy, gdy przypadkowo zabijają zakładnika. Kłopoty ma też podupadły bokser, który otrzymał dużą sumę za przegranie swojej walki. Walkę jednak wygrywa, a Los Angeles staje się od tej chwili dla niego za małe. Specjaliści od mokrej roboty będą mieli co robić...",
+  "poster": "https://image.tmdb.org/t/p/w185/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+  "tmdb": 8.48,
+  "cast": [
+   "John Travolta",
+   "Samuel L. Jackson",
+   "Uma Thurman",
+   "Bruce Willis",
+   "Ving Rhames"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-6",
+  "list": "rec",
+  "added": 1797544703772,
+  "runtime": 154
+ },
+ {
+  "tmdbId": 807,
+  "type": "movie",
+  "title": "Siedem",
+  "year": 1995,
+  "genres": [
+   "Kryminał",
+   "Tajemnica",
+   "Thriller"
+  ],
+  "desc": "Odchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością i młodzieńczym optymizmem Millsa. Współpraca nie układa się więc najlepiej, ale niestety jest konieczna. Miastem wstrząsa seria okrutnych zabójstw. Pierwsza ofiara to otyły mężczyzna, który zmarł z przejedzenia. Następnego dnia ginie znany z chciwości prawnik. Wygląda na to, że morderca wybiera sobie na ofiary ludzi, którzy popełnili jeden z siedmiu grzechów głównych i w wyrafinowany, perfekcyjnie przygotowany sposób przeprowadza ich egzekucję.",
+  "poster": "https://image.tmdb.org/t/p/w185/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
+  "tmdb": 8.383,
+  "cast": [
+   "Morgan Freeman",
+   "Brad Pitt",
+   "Gwyneth Paltrow",
+   "John Cassini",
+   "Peter Crombie"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-7",
+  "list": "rec",
+  "added": 1797544703771,
+  "runtime": 127
+ },
+ {
+  "tmdbId": 550,
+  "type": "movie",
+  "title": "Podziemny krąg",
+  "year": 1999,
+  "genres": [
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Cierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+  "poster": "https://image.tmdb.org/t/p/w185/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
+  "tmdb": 8.438,
+  "cast": [
+   "Edward Norton",
+   "Brad Pitt",
+   "Helena Bonham Carter",
+   "Meat Loaf",
+   "Jared Leto"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-8",
+  "list": "rec",
+  "added": 1797544703770,
+  "runtime": 139
+ },
+ {
+  "tmdbId": 475557,
+  "type": "movie",
+  "title": "Joker",
+  "year": 2019,
+  "genres": [
+   "Kryminał",
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "Historia jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margines, to nie tylko kontrowersyjne studium postaci, ale także opowieść ku przestrodze w szerszym kontekście.",
+  "poster": "https://image.tmdb.org/t/p/w185/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
+  "tmdb": 8.11,
+  "cast": [
+   "Joaquin Phoenix",
+   "Robert De Niro",
+   "Zazie Beetz",
+   "Frances Conroy",
+   "Brett Cullen"
+  ],
+  "directors": [
+   "Todd Phillips"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-9",
+  "list": "rec",
+  "added": 1797544703769,
+  "runtime": 122
+ },
+ {
+  "tmdbId": 453,
+  "type": "movie",
+  "title": "Piękny umysł",
+  "year": 2001,
+  "genres": [
+   "Dramat",
+   "Romans"
+  ],
+  "desc": "Prawdziwa historia Johna Forbesa Nasha Jr., paranoicznego schizofrenika, a jednocześnie genialnego matematyka XX wieku, którego stworzone w latach 50-tych formuły stały się podstawami Teorii Gier stosowanej w ekonomii, za co otrzymał Nagrodę Nobla po 40 latach w 1994 roku. Film jest biograficznym obrazem, skupiającym się na związku Johna z żoną, kreślącym drogę, jaką potoczyło się jego życie, od sukcesu poprzez chorobę umysłową wykrytą w wieku 30 lat, aż po powrót do zdrowia.",
+  "poster": "https://image.tmdb.org/t/p/w185/chDWBxVlsrGODqCG8epuqq0SEDH.jpg",
+  "tmdb": 7.854,
+  "cast": [
+   "Russell Crowe",
+   "Jennifer Connelly",
+   "Ed Harris",
+   "Paul Bettany",
+   "Christopher Plummer"
+  ],
+  "directors": [
+   "Ron Howard"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-10",
+  "list": "rec",
+  "added": 1797544703768,
+  "runtime": 135
+ },
+ {
+  "tmdbId": 68718,
+  "type": "movie",
+  "title": "Django",
+  "year": 2012,
+  "genres": [
+   "Dramat",
+   "Western"
+  ],
+  "desc": "Rok 1858, południe Stanów Zjednoczonych. Niewolnik Django spotyka na swojej drodze doktora Kinga Schultza, pochodzącego z Niemiec łowcę nagród. Ten, obiecuje mu wolność i zapłatę w zamian za pomoc w odnalezieniu poszukiwanych przez prawo braci Brittle. Django zgadza się i wkrótce obaj wykonują robotę. Po wszystkim zawiązują spółkę. Schultz wprowadza Django w tajniki zawodu łowcy nagród. Ponadto, poruszony historią swojego nowego przyjaciela, postanawia pomóc mu w odszukaniu żony Broomhildy. Okazuje się, że znajduje się ona na niesławnej plantacji należącej do Calvina Candie, odrażającego dżentelmena pasjonującego się walkami niewolników.",
+  "poster": "https://image.tmdb.org/t/p/w185/6UjfRbaSdpNeaJvLIPTdhCO6yzJ.jpg",
+  "tmdb": 8.195,
+  "cast": [
+   "Jamie Foxx",
+   "Christoph Waltz",
+   "Leonardo DiCaprio",
+   "Kerry Washington",
+   "Samuel L. Jackson"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-11",
+  "list": "rec",
+  "added": 1797544703767,
+  "runtime": 165
+ },
+ {
+  "tmdbId": 274,
+  "type": "movie",
+  "title": "Milczenie owiec",
+  "year": 1991,
+  "genres": [
+   "Kryminał",
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "Psychopata porywa i morduje młode kobiety na środkowym zachodzie. Wierząc, że w ujęciu tego mordercy dopomoże tylko inny przestępca, F.B.I. wysyła agentkę Clarice Starling (Jodie Foster) na wywiad z obłąkanym więźniem, który może dostarczyć psychologicznych przesłanek i tropów do kolejnych działań zabójcy. Więzień, psychiatra, dr. Hannibal Lecter (Anthony Hopkins) jest genialnym mordercą-kanibalem, który pomoże Agentce Starling, jeżeli ona będzie karmić jego chorą ciekawość detalami ze swojego skomplikowanego życia. Ta pokręcona relacja zmusza Starling nie tylko do konfrontacji z jej psychicznymi demonami, ale doprowadza ją również do spotkania twarzą w twarz z szalonym, ohydnym mordercą, wcieleniem zła tak potężnym, że nie będzie miała odwagi - ani siły - by go zatrzymać!",
+  "poster": "https://image.tmdb.org/t/p/w185/qWG1nSFlp4oNwSSTCPk3Q3n4FlD.jpg",
+  "tmdb": 8.346,
+  "cast": [
+   "Jodie Foster",
+   "Anthony Hopkins",
+   "Scott Glenn",
+   "Ted Levine",
+   "Anthony Heald"
+  ],
+  "directors": [
+   "Jonathan Demme"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-12",
+  "list": "rec",
+  "added": 1797544703766,
+  "runtime": 118
+ },
+ {
+  "tmdbId": 9740,
+  "type": "movie",
+  "title": "Hannibal",
+  "year": 2001,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Milioner Mason Verger informuje FBI, że chce przekazać na ręce Clarice Starling materiały, które mogą pomóc w schwytaniu Hannibala Lectera. Przed laty Verger został przez niego potwornie okaleczony. Teraz żyje tylko chęcią krwawego odwetu na doktorze. Agentka Starling ma posłużyć do wywabienia Lectera z kryjówki. Inspektor Pazzi wpada na trop Hannibala. Funkcjonariusz postanawia sprzedać tę informację Vergerowi. Ten stawia jednak warunek - Pazzi dostanie 3 miliony dolarów, jeśli dostarczy odcisk palca domniemanego Lectera.",
+  "poster": "https://image.tmdb.org/t/p/w185/hFRQ7LcCyFOdu6ZfTIZt0o0cMI5.jpg",
+  "tmdb": 6.78,
+  "cast": [
+   "Anthony Hopkins",
+   "Julianne Moore",
+   "Gary Oldman",
+   "Ray Liotta",
+   "Giancarlo Giannini"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-13",
+  "list": "rec",
+  "added": 1797544703765,
+  "runtime": 131
+ },
+ {
+  "tmdbId": 9533,
+  "type": "movie",
+  "title": "Czerwony smok",
+  "year": 2002,
+  "genres": [
+   "Kryminał",
+   "Thriller",
+   "Horror"
+  ],
+  "desc": "Agent FBI Will Graham został zmuszony odłożyć przejście na wcześniejszą emeryturę, aby po raz ostatni zająć się sprawą seryjnego zabójcy nazywanego „Zębową Wróżką”. O pomoc w rozwiązaniu tej sprawy Graham zwraca się do swojego największego wroga: niezwykle inteligentnego zwyrodniałego przestępcy - dr Hannibala Lectera. Wkrótce okazuje się, że „Zębowa Wróżka” otrzymuje poufne informacje na temat Grahama i jego rodziny, i to właśnie od doktora Lectera.",
+  "poster": "https://image.tmdb.org/t/p/w185/lHXvaEr0DyHJhPclkoOITlORFMt.jpg",
+  "tmdb": 7.054,
+  "cast": [
+   "Edward Norton",
+   "Anthony Hopkins",
+   "Ralph Fiennes",
+   "Emily Watson",
+   "Harvey Keitel"
+  ],
+  "directors": [
+   "Brett Ratner"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-14",
+  "list": "rec",
+  "added": 1797544703764,
+  "runtime": 124
+ },
+ {
+  "tmdbId": 111,
+  "type": "movie",
+  "title": "Człowiek z blizną",
+  "year": 1983,
+  "genres": [
+   "Akcja",
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzestnego\"). \"Człowiek z blizną\" opowiada o błyskotliwej karierze mafijnej kubańskiego uchodźcy. Ten początkowo drobny złodziejaszek dzięki swej wyjątkowej brutalności i bezwzględności wspina się na sam szczyt kokainowego imperium. Doskonały scenariusz nagrodzonego Oscarem® Oliviera Stone’a, imponująca ścieżka dźwiękowa Georgio Morodera oraz znakomite przedstawienie stylu życia łacińskiej części Miami powodują, iż ten film zalicza się do najlepszych dramatów sensacyjnych, odsłaniających brutalne oblicze świata przestępczego i władzę ludzi amerykańskiej sceny narkotykowej.",
+  "poster": "https://image.tmdb.org/t/p/w185/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+  "tmdb": 8.154,
+  "cast": [
+   "Al Pacino",
+   "Steven Bauer",
+   "Michelle Pfeiffer",
+   "Mary Elizabeth Mastrantonio",
+   "Robert Loggia"
+  ],
+  "directors": [
+   "Brian De Palma"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-15",
+  "list": "rec",
+  "added": 1797544703763,
+  "runtime": 170
+ },
+ {
+  "tmdbId": 11324,
+  "type": "movie",
+  "title": "Wyspa tajemnic",
+  "year": 2010,
+  "genres": [
+   "Thriller",
+   "Tajemnica",
+   "Kryminał"
+  ],
+  "desc": "Akcja filmu rozgrywa się w 1954 roku na pięknej wyspie Zatoki Bostońskiej. W tak bajecznym miejscu znajduje się szpital dla obłąkanych przestępców. Na wyspie będzie prowadzone śledztwo w sprawie tajemniczego zniknięcia jednej z pacjentek. Sprawa jest prowadzona przez federalnych szeryfów Tedda i Chucka. Kobieta zniknęła z pokoju, który był zamknięty, a w oknach były kraty. Pozostała po niej tylko zaszyfrowana wiadomość. Nad wyspę nadciąga huragan i łączność z resztą świata zostaje zerwana.",
+  "poster": "https://image.tmdb.org/t/p/w185/scYivmvdv2DwCfbiblEcRG4P9Me.jpg",
+  "tmdb": 8.194,
+  "cast": [
+   "Leonardo DiCaprio",
+   "Mark Ruffalo",
+   "Ben Kingsley",
+   "Max von Sydow",
+   "Michelle Williams"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-16",
+  "list": "rec",
+  "added": 1797544703762,
+  "runtime": 138
+ },
+ {
+  "tmdbId": 101,
+  "type": "movie",
+  "title": "Leon zawodowiec",
+  "year": 1994,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Akcja"
+  ],
+  "desc": "Leon to płatny morderca z kodeksem honorowym. Jest najlepszy, jednak pewnego dnia łamie swoje reguły i otwiera drzwi Matyldzie, dziewczynce, której skorumpowani policjanci pod wodzą szalonego Stansfielda z DEA zabili całą rodzinę. Chcąc nie chcąc ci dwoje zostają skazani na siebie. Leon uczy Matyldę \"fachu\", a ta w zamian uczy Leona czytać. Między nimi rodzi się więź, która powoduje, że Leon staje się innym człowiekiem. Zobowiązuje się zabić Stansfielda i jego kolesi. Stansfield jednakże jest nieobliczalnym i przebiegłym przeciwnikiem...",
+  "poster": "https://image.tmdb.org/t/p/w185/zeJQ8lkniqpWOhJU5fYInARvGfM.jpg",
+  "tmdb": 8.288,
+  "cast": [
+   "Jean Reno",
+   "Natalie Portman",
+   "Gary Oldman",
+   "Danny Aiello",
+   "Peter Appel"
+  ],
+  "directors": [
+   "Luc Besson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-17",
+  "list": "rec",
+  "added": 1797544703761,
+  "runtime": 110
+ },
+ {
+  "tmdbId": 489,
+  "type": "movie",
+  "title": "Buntownik z wyboru",
+  "year": 1997,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Will Hunting to \"skłócony z życiem\" młody chłopak. Nie ma większych ambicji, niewiele oczekuje od losu. Pracuje dorywczo, a wieczorami włóczy się po okolicznych barach... do czasu! Zwrot w jego życiu następuje, gdy nieoczekiwanie odkryte zostają jego niezwykłe zdolności matematyczne. Will musi zdecydować, czy podjąć rzucone mu przez los wezwanie i spróbować zmienić swój stosunek do świata, czy też, dalej wieść nic nie znaczącą, lecz wygodną egzystencję na pograniczu prawa. W zmaganiach z samym sobą pomaga mu piękna studentka i psycholog, który słynie z niekonwencjonalnych metod działania. Dochodzi do starcia dwóch silnych osobowości, które przynosi zaskakujący efekt...",
+  "poster": "https://image.tmdb.org/t/p/w185/8SYT3PE0vT3IvEDY9xuQ9c4P5EW.jpg",
+  "tmdb": 8.171,
+  "cast": [
+   "Matt Damon",
+   "Robin Williams",
+   "Ben Affleck",
+   "Stellan Skarsgård",
+   "Minnie Driver"
+  ],
+  "directors": [
+   "Gus Van Sant"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-18",
+  "list": "rec",
+  "added": 1797544703760,
+  "runtime": 126
+ },
+ {
+  "tmdbId": 155,
+  "type": "movie",
+  "title": "Mroczny Rycerz",
+  "year": 2008,
+  "genres": [
+   "Akcja",
+   "Thriller",
+   "Kryminał"
+  ],
+  "desc": "Kontynuacja filmu \"Batman: Początek\", \"Mroczny Rycerz\", to kolejne wspólne dzieło reżysera Christophera Nolana i gwiazdora Christiana Bale'a, który ponownie wciela się w postać Batmana / Bruce'a Wayne'a toczącego zażartą wojnę ze światem przestępczym. Batmanowi udaje się na dobre rozbić kryminalne podziemie Gotham z pomocą porucznika Jima Gordona (Gary Oldman) i Prokuratora Okręgowego Harveya Denta (Aaron Eckhart). Ich współpraca okazuje się niezwykle skuteczna, ale szybko trzej mężczyźni stają się celem nowego geniusza zbrodni, Jokera (Heath Ledger), którego celem jest wprowadzenie w Gotham anarchii i zmuszenie Batmana, by ten przeszedł na stronę zła, przestał być bohaterem, a stał się złoczyńcą.",
+  "poster": "https://image.tmdb.org/t/p/w185/gKMDmGde8aAD8M6dvm6j7wciSbJ.jpg",
+  "tmdb": 8.542,
+  "cast": [
+   "Christian Bale",
+   "Heath Ledger",
+   "Aaron Eckhart",
+   "Michael Caine",
+   "Maggie Gyllenhaal"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-19",
+  "list": "rec",
+  "added": 1797544703759,
+  "runtime": 152
+ },
+ {
+  "tmdbId": 496243,
+  "type": "movie",
+  "title": "Parasite",
+  "year": 2019,
+  "genres": [
+   "Komedia",
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "Żywot rodziny pana Ki-taeka nie należy do najbardziej udanych. Rodzice z dwójką dorosłych dzieci żyją w nędzy, wszyscy są bezrobotni, a przyszłość rysuje się tylko w szarych barwach. Jednak pomimo niedoli, potrafią być ze sobą blisko, kochać się i trwać w zgodzie - nikt tu nie krzyczy w desperacji \"Jak żyć?!\". Pewnego dnia otrzymują prezent od losu, który przepełnia ich nadzieją oraz wizją stałego dochodu. Syn Ki-woo zostaje polecony przez kolegę, studenta prestiżowego uniwersytetu, na dobrze płatną posadę korepetytora. Chłopak udaje się na rozmowę kwalifikacyjną do domu rodziny Parków, żyjących w zupełnie innym świecie. Pan Park jest właścicielem międzynarodowej firmy z branży IT, ma też piękną żonę Yeon-kyo. Spotkanie dwóch jakże odmiennych rodzin prowadzi do ciągu tragikomicznych wydarzeń.",
+  "poster": "https://image.tmdb.org/t/p/w185/jjHccoFjbqlfr4VGLVLT7yek0Xn.jpg",
+  "tmdb": 8.489,
+  "cast": [
+   "Song Kang-ho",
+   "Lee Sun-kyun",
+   "Cho Yeo-jeong",
+   "Choi Woo-shik",
+   "Park So-dam"
+  ],
+  "directors": [
+   "봉준호"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-20",
+  "list": "rec",
+  "added": 1797544703758,
+  "runtime": 132
+ },
+ {
+  "tmdbId": 949,
+  "type": "movie",
+  "title": "Gorączka",
+  "year": 1995,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Akcja"
+  ],
+  "desc": "Kiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"najwspanialszą sceną akcyjną ostatnich lat\". Znajdziesz tu również \"najbardziej imponującą obsadę aktorską zebraną w jednym filmie\" (\"Newsweek\"). Val Kilmer, Jon Voight, Tom Sizemore i Ashley Judd partnerują dwóm gwiazdom największego formatu - Pacino i De Niro. Vincent Hanna (Al Pacino) to genialny gliniarz z wydziału zabójstw. Neil McCauley (Robert De Niro) - niepospolity, perfekcyjny i niezwykle zuchwały przestępca. Obaj staną do pojedynku na siłę, przebiegłość i intelekt.",
+  "poster": "https://image.tmdb.org/t/p/w185/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+  "tmdb": 7.951,
+  "cast": [
+   "Al Pacino",
+   "Robert De Niro",
+   "Val Kilmer",
+   "Jon Voight",
+   "Tom Sizemore"
+  ],
+  "directors": [
+   "Michael Mann"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-21",
+  "list": "rec",
+  "added": 1797544703757,
+  "runtime": 171
+ },
+ {
+  "tmdbId": 539,
+  "type": "movie",
+  "title": "Psychoza",
+  "year": 1960,
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Tajemnica"
+  ],
+  "desc": "Marion Crane jest sekretarką spotykającą się po kryjomu z Samem, drobnym handlarzem. Nie mają pieniędzy, by mogli żyć razem. Więc przy nadarzającej się okazji Marion kradnie z pracy dużą kwotę pieniędzy i ucieka z miasta. Chce pojechać do Sama. Podczas jazdy nocą zaczyna mocno padać deszcz, więc uciekinierka skręca do małego moteliku - Motelu Batesa. Motel wygląda przytulnie, do momentu, gdy Marion poznaje alter ego jego właściciela...",
+  "poster": "https://image.tmdb.org/t/p/w185/7ZaJxINKJz0QW0gu5CyG4k8bz6w.jpg",
+  "tmdb": 8.402,
+  "cast": [
+   "Anthony Perkins",
+   "Janet Leigh",
+   "Vera Miles",
+   "John Gavin",
+   "Martin Balsam"
+  ],
+  "directors": [
+   "Alfred Hitchcock"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-22",
+  "list": "rec",
+  "added": 1797544703756,
+  "runtime": 109
+ },
+ {
+  "tmdbId": 500,
+  "type": "movie",
+  "title": "Wściekłe psy",
+  "year": 1992,
+  "genres": [
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Po nieudanym napadzie na sklep jubilerski czterech gangsterów spotyka się w opustoszałym podmiejskim magazynie. Biały (Harvey Keitel), Pomarańczowy (Tim Roth), Blondyn (Michael Madsen) i Różowy (Steve Buscemi) zdają sobie sprawę, że wśród nich jest zdrajca odpowiedzialny za wpadkę. Ich zleceniodawca, Joe Cabot (Lawrence Tierney), domaga się zdemaskowania policyjnego konfidenta, lecz wzajemne oskarżenia, wrogość i nieufność nie sprzyjają jego wykryciu. Narastająca atmosfera podejrzliwości będzie początkiem krwawej tragedii.",
+  "poster": "https://image.tmdb.org/t/p/w185/elQbITBVugEJhC2o8Vq2VzhqLcr.jpg",
+  "tmdb": 8.107,
+  "cast": [
+   "Harvey Keitel",
+   "Tim Roth",
+   "Michael Madsen",
+   "Chris Penn",
+   "Steve Buscemi"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-23",
+  "list": "rec",
+  "added": 1797544703755,
+  "runtime": 99
+ },
+ {
+  "tmdbId": 185,
+  "type": "movie",
+  "title": "Mechaniczna pomarańcza",
+  "year": 1971,
+  "genres": [
+   "Sci-Fi",
+   "Kryminał"
+  ],
+  "desc": "Historia czterech wandali: Pete'a, Georgiego, Dima oraz przywódcy grupy Alexa. Wieczory chłopcy spędzają przesiadując w barze i pijąc mleko, wsłuchują się w przepiękną muzykę Ludwiga van Beethovena. W nocy zaś w pełni oddają się swojemu hobby, jakim jest bicie i dręczenie znacznie słabszych od siebie. Jednak ich \"szczęście\" nie trwa wiecznie. W grupie dochodzi do małych sprzeczek. Na poprawienie sobie humorów chłopcy postanawiają popełnić zbrodnię. Sytuacja wymyka się spod kontroli i dochodzi do tragedii. Przyjaciele Alexa wydają go policji. Chłopak trafia do więzienia. Po kilku spędzonych tam latach otrzymuje propozycję wzięcia udziału w dziwnym eksperymencie...",
+  "poster": "https://image.tmdb.org/t/p/w185/fsPwxQpKyvnKCeTx8MGXQrKMS0h.jpg",
+  "tmdb": 8.164,
+  "cast": [
+   "Malcolm McDowell",
+   "Patrick Magee",
+   "Carl Duering",
+   "Michael Bates",
+   "Warren Clarke"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-24",
+  "list": "rec",
+  "added": 1797544703754,
+  "runtime": 136
+ },
+ {
+  "tmdbId": 745,
+  "type": "movie",
+  "title": "Szósty zmysł",
+  "year": 1999,
+  "genres": [
+   "Tajemnica",
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "Do domu mieszkającego w Filadelfii psychiatry, dr. Malcolma Crowe’a (Bruce Willis), i jego żony Anny (Olivia Williams) włamuje się niezrównoważony psychicznie pacjent Vincent Gray (Donnie Wahlberg), który oskarża doktora o to, że nie potrafił udzielić mu pomocy. Strzela do niego, po czym odbiera sobie życie… Malcolm powoli dochodzi do siebie po zamachu. Jego uwagę zwraca przypadek Cole’a Seara (Haley Joel Osment). Psychiatra odkrywa, że ten ośmioletni chłopiec posiadł niezwykły dar, który pozwala mu komunikować się z umarłymi. Jak się wkrótce okaże, nie każdy dar natury jest błogosławieństwem…",
+  "poster": "https://image.tmdb.org/t/p/w185/8TIFz8j24cvDwptHJiacjCx25gT.jpg",
+  "tmdb": 7.959,
+  "cast": [
+   "Bruce Willis",
+   "Haley Joel Osment",
+   "Toni Collette",
+   "Olivia Williams",
+   "Trevor Morgan"
+  ],
+  "directors": [
+   "M. Night Shyamalan"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-25",
+  "list": "rec",
+  "added": 1797544703753,
+  "runtime": 107
+ },
+ {
+  "tmdbId": 694,
+  "type": "movie",
+  "title": "Lśnienie",
+  "year": 1980,
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "desc": "Jack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, Danny (Danny Lloyd), syn Jacka, który ma nadprzyrodzone, telepatyczne zdolności odkrywa, że pensjonat jest nawiedzony i duchy powoli doprowadzają jego ojca do obłędu. Kiedy Jack spotyka zjawę pana Grady'ego (Philip Stone), poprzedniego dozorcy hotelu, sytuacja staje się coraz groźniejsza.",
+  "poster": "https://image.tmdb.org/t/p/w185/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
+  "tmdb": 8.2,
+  "cast": [
+   "Jack Nicholson",
+   "Shelley Duvall",
+   "Danny Lloyd",
+   "Scatman Crothers",
+   "Barry Nelson"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-26",
+  "list": "rec",
+  "added": 1797544703752,
+  "runtime": 144
+ },
+ {
+  "tmdbId": 1954,
+  "type": "movie",
+  "title": "Efekt motyla",
+  "year": 2004,
+  "genres": [
+   "Sci-Fi",
+   "Thriller"
+  ],
+  "desc": "Evan Treborn jako dziecko wiele przeszedł. Wyparł jednak z pamięci te przykre zdarzenia. W dzieciństwie pozostawał pod opieką psychiatry, który zachęcał go do prowadzenia dziennika, w którym szczegółowo miał zapisywać każdy dzień swojego życia. Teraz, już jako student college'u, Evan czytając swój dziennik, w niewytłumaczalny sposób przenosi się w czasie do przeszłości. Dziennik, który trzyma pod łóżkiem, okazuje się bowiem wehikułem czasu.",
+  "poster": "https://image.tmdb.org/t/p/w185/mg0CoeJQcdLMoebQDT3SxvoxqBj.jpg",
+  "tmdb": 7.578,
+  "cast": [
+   "Ashton Kutcher",
+   "Amy Smart",
+   "Melora Walters",
+   "Elden Henson",
+   "William Lee Scott"
+  ],
+  "directors": [
+   "J. Mackye Gruber",
+   "Eric Bress"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-27",
+  "list": "rec",
+  "added": 1797544703751,
+  "runtime": 113
+ },
+ {
+  "tmdbId": 629,
+  "type": "movie",
+  "title": "Podejrzani",
+  "year": 1995,
+  "genres": [
+   "Dramat",
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Tytułowi \"Podejrzani\" to pięciu kryminalistów – Dean Keaton (Byrne), McManus (Baldwin), Todd Hockney (Pollak), Fenster (Del Toro) i Verbal Kint (Spacey). Są zamieszani w eksplozję statku, w wyniku której zginęło 27 osób i zniknęła kokaina o wartości 91 milionów dolarów. Świadkami tego wydarzenia są: ciężko poparzony węgierski imigrant, który twierdzi, że widział Keysera Soze, czyli samego diabła, i jeden z \"podejrzanych\" - kaleki kryminalista Verbal Kint. Verbal decyduje się, w zamian za nietykalność, opowiedzieć policji całą historię. Wraca pamięcią do momentu, kiedy wraz z pozostałymi \"podejrzanymi\" został aresztowany przez nowojorską policję, a później pracował z nimi, dokonując kilku napadów.",
+  "poster": "https://image.tmdb.org/t/p/w185/mRRSlwhEXnmj3e8RNdd1202ZfwB.jpg",
+  "tmdb": 8.162,
+  "cast": [
+   "Stephen Baldwin",
+   "Gabriel Byrne",
+   "Benicio del Toro",
+   "Kevin Pollak",
+   "Kevin Spacey"
+  ],
+  "directors": [
+   "Bryan Singer"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-28",
+  "list": "rec",
+  "added": 1797544703750,
+  "runtime": 106
+ },
+ {
+  "tmdbId": 6977,
+  "type": "movie",
+  "title": "To nie jest kraj dla starych ludzi",
+  "year": 2007,
+  "genres": [
+   "Kryminał",
+   "Thriller",
+   "Western"
+  ],
+  "desc": "Mroczny thriller braci Coen (Ethana i Joela), rozwijający się w prawdziwy dramat egzystencjalny - na 8 nominacji do Oskara. Pewien myśliwy natrafia niedaleko granicy z Meksykiem na przedziwne znalezisko: paczki heroiny, 2 000 000 dolarów i kilka ciał. Niewiele myśląc, zabiera pieniądze - co sprowadza mu na głowę prawdziwe kłopoty, z szalonym płatnym mordercą (nagrodzony Złotym Globem oskarowy faworyt Javier Bardem) na czele.",
+  "poster": "https://image.tmdb.org/t/p/w185/3ep7Ot5m3qgcBubF7cxcpcc2CIY.jpg",
+  "tmdb": 7.951,
+  "cast": [
+   "Javier Bardem",
+   "Tommy Lee Jones",
+   "Josh Brolin",
+   "Woody Harrelson",
+   "Kelly Macdonald"
+  ],
+  "directors": [
+   "Joel Coen",
+   "Ethan Coen"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-29",
+  "list": "rec",
+  "added": 1797544703749,
+  "runtime": 122
+ },
+ {
+  "tmdbId": 1359,
+  "type": "movie",
+  "title": "American Psycho",
+  "year": 2000,
+  "genres": [
+   "Thriller",
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Patrick Bateman sprawia wrażenie człowieka, który osiągnął w życiu wszystko. Jego strój i styl życia dopracowane są w najdrobniejszym szczególe. Im usilniej jednak stara się on dopasować do świata odnoszących sukcesy finansistów z Wall Street, tym bardziej czuje się w nim zagubiony. I tym mniejszą ma kontrolę na swoimi chorymi skłonnościami, które paradoksalnie dają mu poczucie, że jego życie wreszcie nabiera sensu.",
+  "poster": "https://image.tmdb.org/t/p/w185/eUojrS47DFYjjKSoplZK7fhPZUz.jpg",
+  "tmdb": 7.401,
+  "cast": [
+   "Christian Bale",
+   "Justin Theroux",
+   "Josh Lucas",
+   "Bill Sage",
+   "Chloë Sevigny"
+  ],
+  "directors": [
+   "Mary Harron"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-30",
+  "list": "rec",
+  "added": 1797544703748,
+  "runtime": 101
+ },
+ {
+  "tmdbId": 62560,
+  "type": "tv",
+  "title": "Mr. Robot",
+  "year": 2015,
+  "genres": [
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Współczesny dramat o młodym programiście, Elliocie, który cierpi na wyniszczające choroby anty-społecznościowe i decyduje, że może łączyć się z ludźmi przez ich hackowanie. On dzierży swoje umiejętności jako broń do ochrony ludzi na których mu zależy. Elliot znajdzie się na rozdrożu między firmą cyberbezpieczeństwa w której pracuje a organizacją podziemia, która rekrutuje go aby obalić wielkie korporacje. Christian Slater w tytułowej roli Mr. Robota, gra tajemniczego anarchistę, który rekrutuje Elliota do grupy hakerów.",
+  "poster": "https://image.tmdb.org/t/p/w185/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
+  "tmdb": 8.3,
+  "cast": [
+   "Rami Malek",
+   "Christian Slater",
+   "Carly Chaikin"
+  ],
+  "directors": [
+   "Sam Esmail"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-0",
+  "list": "rec",
+  "added": 1797544712717,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   },
+   {
+    "n": 2,
+    "eps": 12
+   },
+   {
+    "n": 3,
+    "eps": 10
+   },
+   {
+    "n": 4,
+    "eps": 13
+   }
+  ],
+  "runtime": 51
+ },
+ {
+  "tmdbId": 103,
+  "type": "movie",
+  "title": "Taksówkarz",
+  "year": 1976,
+  "genres": [
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Travis, weteran wojny w Wietnamie cierpiący na bezsenność, zatrudnia się jako taksówkarz na nocnej zmianie. Jeżdżąc wieczorami po Nowym Jorku, styka się z najbardziej podejrzanymi i niebezpiecznymi ludźmi i zdaje sobie sprawę, ile otacza go przemocy i okrucieństwa. Próbuje, bezskutecznie zresztą, nawiązać znajomość z pracowniczką kampanii wyborczej, Betsy. Spotyka też młodą prostytutkę Iris, którą chce uwolnić od ciemiężyciela. Mężczyzna postanawia na własną rękę rozprawić się z całym \"robactwem\" tego miasta...",
+  "poster": "https://image.tmdb.org/t/p/w185/6vEoplgvAqgwh3TnYj8kjFsaxXu.jpg",
+  "tmdb": 8.114,
+  "cast": [
+   "Robert De Niro",
+   "Jodie Foster",
+   "Cybill Shepherd",
+   "Harvey Keitel",
+   "Peter Boyle"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-31",
+  "list": "rec",
+  "added": 1797544703747,
+  "runtime": 113
+ },
+ {
+  "tmdbId": 1396,
+  "type": "tv",
+  "title": "Breaking Bad",
+  "year": 2008,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Głównym bohaterem jest Walter White, nauczyciel chemii mieszkający w Nowym Meksyku wraz z żoną oraz nastoletnim synem cierpiącym na porażenie mózgowe. Kiedy u Waltera zostaje zdiagnozowany rak w trzecim stadium, lekarze rokują, że pozostały mu dwa lata życia. Dzięki tym prognozom Walter wyzbywa się wszelkich lęków i pragnąc zabezpieczyć swoją rodzinę finansowo decyduje się wkroczyć do niebezpiecznego świata narkotyków i zbrodni.",
+  "poster": "https://image.tmdb.org/t/p/w185/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+  "tmdb": 9,
+  "cast": [
+   "Bryan Cranston",
+   "Aaron Paul",
+   "Anna Gunn",
+   "RJ Mitte",
+   "Dean Norris"
+  ],
+  "directors": [
+   "Vince Gilligan"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-1",
+  "list": "rec",
+  "added": 1797544712716,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 7
+   },
+   {
+    "n": 2,
+    "eps": 13
+   },
+   {
+    "n": 3,
+    "eps": 13
+   },
+   {
+    "n": 4,
+    "eps": 13
+   },
+   {
+    "n": 5,
+    "eps": 16
+   }
+  ],
+  "runtime": 56
+ },
+ {
+  "tmdbId": 1949,
+  "type": "movie",
+  "title": "Zodiak",
+  "year": 2007,
+  "genres": [
+   "Kryminał",
+   "Tajemnica",
+   "Thriller"
+  ],
+  "desc": "Thriller Finchera oparty jest na prawdziwych wydarzeniach związanych z jedną z najbardziej intrygujących, niewyjaśnionych zbrodni w historii Stanów Zjednoczonych. Seryjny zabójca terroryzuje okolice San Francisco, zwodząc policję i media wymyślnymi szyframi i tajemniczymi listami. Poszukiwaniami mordercy zajmują się funkcjonariusze śledczy z czterech okręgów sądowych oraz dociekliwy pracownik lokalnej gazety. Wkrótce sprawa ta staje się ich wspólną obsesją. Wplątani w wir niewyjaśnionych wydarzeń i wciąż nowych poszlak poddawani są nieustannej próbie, zarówno w życiu osobistym, jak i zawodowym.",
+  "poster": "https://image.tmdb.org/t/p/w185/2BODBRj7MCfiF3wcXaZlowFdqT4.jpg",
+  "tmdb": 7.535,
+  "cast": [
+   "Jake Gyllenhaal",
+   "Mark Ruffalo",
+   "Anthony Edwards",
+   "Robert Downey Jr.",
+   "Chloë Sevigny"
+  ],
+  "directors": [
+   "David Fincher"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-32",
+  "list": "rec",
+  "added": 1797544703746,
+  "runtime": 157
+ },
+ {
+  "tmdbId": 60574,
+  "type": "tv",
+  "title": "Peaky Blinders",
+  "year": 2013,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Tommy Shelby dowodzi gangiem działającym w Birmingham w 1919 roku. Szef grupy przestępczej zapłaci każdą cenę, aby wspiąć się po szczeblach kariery na sam szczyt.",
+  "poster": "https://image.tmdb.org/t/p/w185/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
+  "tmdb": 8.522,
+  "cast": [
+   "Cillian Murphy",
+   "Paul Anderson",
+   "Sophie Rundle",
+   "Natasha O'Keeffe"
+  ],
+  "directors": [
+   "Steven Knight"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-2",
+  "list": "rec",
+  "added": 1797544712715,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 6
+   },
+   {
+    "n": 2,
+    "eps": 6
+   },
+   {
+    "n": 3,
+    "eps": 6
+   },
+   {
+    "n": 4,
+    "eps": 6
+   },
+   {
+    "n": 5,
+    "eps": 6
+   },
+   {
+    "n": 6,
+    "eps": 6
+   }
+  ],
+  "runtime": 79
+ },
+ {
+  "tmdbId": 10086,
+  "type": "movie",
+  "title": "Człowiek pogryzł psa",
+  "year": 1992,
+  "genres": [
+   "Komedia",
+   "Kryminał"
+  ],
+  "desc": "Kamera śledzi seryjnego zabójcę i złodzieja w chwilach kiedy właśnie wykonuje swój \"zawód\". Nawiązuje do sztuki, muzyki, natury, społeczeństwa i życia, w miarę jak pozbywa się listonoszy, emerytów i przypadkowych ludzi. Powoli zaczyna wciągać w swe działania ludzi z przeciwnej strony kamery, a oni zaczynają się zastanawiać, czy to, co robią to dobry pomysł. Film zakazany w wielu krajach.",
+  "poster": "https://image.tmdb.org/t/p/w185/soko2XqzliigytDli2WgZ3fvC51.jpg",
+  "tmdb": 7.223,
+  "cast": [
+   "Benoît Poelvoorde",
+   "Rémy Belvaux",
+   "André Bonzel",
+   "Jacqueline Poelvoorde-Pappaert",
+   "Valérie Parent"
+  ],
+  "directors": [
+   "Rémy Belvaux",
+   "André Bonzel",
+   "Benoît Poelvoorde"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-33",
+  "list": "rec",
+  "added": 1797544703745,
+  "runtime": 96
+ },
+ {
+  "tmdbId": 60625,
+  "type": "tv",
+  "title": "Rick i Morty",
+  "year": 2013,
+  "genres": [
+   "Animacja",
+   "Komedia",
+   "Sci-Fi & Fantasy",
+   "Akcja i Przygoda"
+  ],
+  "desc": "Głównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy i opuszczający coraz więcej lekcji z powodu przygód, które przeżywa z dziadkiem.",
+  "poster": "https://image.tmdb.org/t/p/w185/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+  "tmdb": 8.678,
+  "cast": [
+   "Chris Parnell",
+   "Spencer Grammer",
+   "Sarah Chalke",
+   "Ian Cardoni",
+   "Harry Belden"
+  ],
+  "directors": [
+   "Dan Harmon",
+   "Justin Roiland"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-3",
+  "list": "rec",
+  "added": 1797544712714,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 11
+   },
+   {
+    "n": 2,
+    "eps": 10
+   },
+   {
+    "n": 3,
+    "eps": 10
+   },
+   {
+    "n": 4,
+    "eps": 10
+   },
+   {
+    "n": 5,
+    "eps": 10
+   },
+   {
+    "n": 6,
+    "eps": 10
+   },
+   {
+    "n": 7,
+    "eps": 10
+   },
+   {
+    "n": 8,
+    "eps": 10
+   },
+   {
+    "n": 9,
+    "eps": 10
+   }
+  ],
+  "runtime": 24
+ },
+ {
+  "tmdbId": 8461,
+  "type": "movie",
+  "title": "Funny Games US",
+  "year": 2008,
+  "genres": [
+   "Thriller",
+   "Horror"
+  ],
+  "desc": "Anna, jej mąż George i ich dziesięcioletni syn Georgie wyjeżdżają do swojego domku nad jeziorem by spędzić miły, spokojny weekend. Nieproszeni goście, Peter i Paul, zostają na dłużej. Rodzina staje się ofiarami ich okrutnej gry. Zimni, wyrachowani psychopaci przed morderstwem dla zabawy dręczą i katują całą trójkę.",
+  "poster": "https://image.tmdb.org/t/p/w185/xRVmiENyZ8lRuUZNUb271uYM1v0.jpg",
+  "tmdb": 6.548,
+  "cast": [
+   "Naomi Watts",
+   "Tim Roth",
+   "Michael Pitt",
+   "Brady Corbet",
+   "Devon Gearhart"
+  ],
+  "directors": [
+   "Michael Haneke"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-34",
+  "list": "rec",
+  "added": 1797544703744,
+  "runtime": 111
+ },
+ {
+  "tmdbId": 3796,
+  "type": "tv",
+  "title": "Chłopaki z baraków",
+  "year": 2001,
+  "genres": [
+   "Komedia"
+  ],
+  "desc": "\"Chłopaki z baraków\" to paradokumentalny serial, opowiadający o losach Juliana, Rickiego i Bubblesa, trzech przyjaciół, którzy mieszkają na Trailer Park, czyli osiedlu tanich, prowizorycznych domków. Mężczyźni, chcąc zarobić, często stają na bakier z prawem.",
+  "poster": "https://image.tmdb.org/t/p/w185/s3M6eiP0EbbcxlLHOse8GFPWasI.jpg",
+  "tmdb": 7.739,
+  "cast": [
+   "John Paul Tremblay",
+   "Robb Wells",
+   "Mike Smith",
+   "John Dunsworth",
+   "Patrick Roach"
+  ],
+  "directors": [
+   "Mike Clattenburg"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-4",
+  "list": "rec",
+  "added": 1797544712713,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 6
+   },
+   {
+    "n": 2,
+    "eps": 7
+   },
+   {
+    "n": 3,
+    "eps": 8
+   },
+   {
+    "n": 4,
+    "eps": 8
+   },
+   {
+    "n": 5,
+    "eps": 10
+   },
+   {
+    "n": 6,
+    "eps": 6
+   },
+   {
+    "n": 7,
+    "eps": 10
+   },
+   {
+    "n": 8,
+    "eps": 10
+   },
+   {
+    "n": 9,
+    "eps": 10
+   },
+   {
+    "n": 10,
+    "eps": 10
+   },
+   {
+    "n": 11,
+    "eps": 10
+   },
+   {
+    "n": 12,
+    "eps": 10
+   }
+  ],
+  "runtime": 22
+ },
+ {
+  "tmdbId": 1598,
+  "type": "movie",
+  "title": "Przylądek strachu",
+  "year": 1991,
+  "genres": [
+   "Dramat",
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Niebezpieczny psychopata Max Cady wychodzi na wolność po czternastu latach spędzonych w więzieniu. Ma jeden cel: chce zemścić się na swym adwokacie, Samie Bowdenie i zaczyna terroryzować jego rodzinę. Gdy Sam uświadamia sobie, że nie jest w stanie zapewnić bezpieczeństwa swojej pięknej żonie Leigh i kilkunastoletniej córce Danielle, wyzywa Maxa na pojedynek na śmierć i życie, którego tłem będzie budzący grozę Przylądek Strachu.",
+  "poster": "https://image.tmdb.org/t/p/w185/wNU5XF8TUdd2BFh9GXt7QWEtlmZ.jpg",
+  "tmdb": 7.26,
+  "cast": [
+   "Nick Nolte",
+   "Robert De Niro",
+   "Jessica Lange",
+   "Juliette Lewis",
+   "Joe Don Baker"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-35",
+  "list": "rec",
+  "added": 1797544703743,
+  "runtime": 128
+ },
+ {
+  "tmdbId": 61222,
+  "type": "tv",
+  "title": "BoJack Horseman",
+  "year": 2014,
+  "genres": [
+   "Animacja",
+   "Komedia",
+   "Dramat"
+  ],
+  "desc": "Oto najbardziej uwielbiany koń sitcomów lat 90. - 20 lat później. BoJack Horseman był niegdyś gwiazdą serialu telewizyjnego \"Horsin' Around\", ale dziś to wymięty, noszący stare swetry, malkontent.",
+  "poster": "https://image.tmdb.org/t/p/w185/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+  "tmdb": 8.524,
+  "cast": [
+   "Will Arnett",
+   "Aaron Paul",
+   "Alison Brie",
+   "Amy Sedaris",
+   "Paul F. Tompkins"
+  ],
+  "directors": [
+   "Raphael Bob-Waksberg"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-5",
+  "list": "rec",
+  "added": 1797544712712,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   },
+   {
+    "n": 2,
+    "eps": 12
+   },
+   {
+    "n": 3,
+    "eps": 12
+   },
+   {
+    "n": 4,
+    "eps": 12
+   },
+   {
+    "n": 5,
+    "eps": 12
+   },
+   {
+    "n": 6,
+    "eps": 16
+   }
+  ],
+  "runtime": 27
+ },
+ {
+  "tmdbId": 242582,
+  "type": "movie",
+  "title": "Wolny strzelec",
+  "year": 2014,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Mroczne oblicze amerykańskiego snu i portret człowieka, który dla sukcesu nie cofnie się nawet przed zbrodnią. Jake Gyllenhaal w życiowej kreacji wolnego strzelca, którego stać na absolutnie wszystko, żeby wspiąć się po szczeblach kariery kronikarza najniebezpieczniejszych dzielnic Los Angeles. Zobacz, jak spełnia się American Dream w czasach, gdy sumienie jest wadą, a droga do zwycięstwa nierzadko wiedzie po trupach.",
+  "poster": "https://image.tmdb.org/t/p/w185/uR4aPwGdrfRZNQZsmmkb1s3LAxr.jpg",
+  "tmdb": 7.708,
+  "cast": [
+   "Jake Gyllenhaal",
+   "Rene Russo",
+   "Riz Ahmed",
+   "Bill Paxton",
+   "Kevin Rahm"
+  ],
+  "directors": [
+   "Dan Gilroy"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-36",
+  "list": "rec",
+  "added": 1797544703742,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 44169,
+  "type": "tv",
+  "title": "Brickleberry",
+  "year": 2012,
+  "genres": [
+   "Komedia",
+   "Animacja"
+  ],
+  "desc": "Park Narodowy Brickleberry stoi w obliczu zamknięcia, ale nie, jeśli dysfunkcyjni strażnicy parku mogą mu w tym pomóc!\n\n\"Brickleberry\", animowany półgodzinny serial, podąża za zwariowaną parą strażników parku, którzy najgorzej radzą sobie z utrzymaniem parku. Steve od wielu lat jest \"Strażnikiem miesiąca\", więc czuje się zagrożony, gdy Ethel zostaje przeniesiona z Parku Narodowego Yellowstone, by pomóc w kształtowaniu parku. Connie i Denzel to dwaj wyjątkowi komandosi, z których każdy przynosi specjalne umiejętności do pracy (lub w przypadku Denzela, brak umiejętności), a Woody jest nieszczęśliwym Łowcą głów, który nie stawia niczego ponad ukochany park, z wyjątkiem jego adoptowanego niedźwiadka, Malloya, którego zabrał i rozpieszcza na śmierć.",
+  "poster": "https://image.tmdb.org/t/p/w185/nLeOBqvDWuZfyMq7DGRT13YDRNK.jpg",
+  "tmdb": 7.2,
+  "cast": [
+   "David Herman",
+   "Tom Kenny",
+   "Daniel Tosh",
+   "Natasha Leggero",
+   "Jerry Minor"
+  ],
+  "directors": [
+   "Roger Black",
+   "Waco O'Guin"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-6",
+  "list": "rec",
+  "added": 1797544712711,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   },
+   {
+    "n": 2,
+    "eps": 13
+   },
+   {
+    "n": 3,
+    "eps": 13
+   }
+  ],
+  "runtime": 22
+ },
+ {
+  "tmdbId": 71859,
+  "type": "movie",
+  "title": "Musimy porozmawiać o Kevinie",
+  "year": 2011,
+  "genres": [
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Tytułowy Kevin to demoniczny nastolatek, który świadomie manipuluje swoim otoczeniem, nie uznaje żadnych zasad i z prowokującym uśmiechem mówi: \"Wstajesz rano i oglądasz telewizję, jedziesz samochodem i słuchasz radia. Chodzisz do swojej nudnej pracy albo nudnej szkoły, ale o tym nie mówią w głównym wydaniu wiadomości. Doszło do tego, że nawet ludzie z telewizji często oglądają telewizję. Na co oni wszyscy tak patrzą? Właśnie na takich jak ja...\". Magnetyczna Tilda Swinton i demoniczny Ezra Miller w thrillerze obnażającym najmroczniejsze zakamarki ludzkiej duszy, który prowokuje, pociąga i nie daje o sobie zapomnieć.",
+  "poster": "https://image.tmdb.org/t/p/w185/AtdYbs1SqYwFOLyi2v6ldVTawbn.jpg",
+  "tmdb": 7.523,
+  "cast": [
+   "Tilda Swinton",
+   "John C. Reilly",
+   "Ezra Miller",
+   "Siobhan Fallon Hogan",
+   "Alex Manette"
+  ],
+  "directors": [
+   "Lynne Ramsay"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-37",
+  "list": "rec",
+  "added": 1797544703741,
+  "runtime": 112
+ },
+ {
+  "tmdbId": 1408,
+  "type": "tv",
+  "title": "Dr House",
+  "year": 2004,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Doktor Gregory House (Hugh Laurie) ma kiepskie podejście do pacjentów. Najchętniej nie miałby go wcale - nie lubi rozmawiać z pacjentami i unika tego za wszelką cenę. Jest leniwy, brutalnie szczery, niegrzeczny i uzależniony od środków przeciwbólowych. Dr House jest równocześnie znakomitym, światowej klasy diagnostą. Jego niekonwencjonalne podejście, bezbłędny instynkt i potrzeba rozwiązywania najbardziej skomplikowanych zagadek medycznych sprawia, że skierowane do niego zostają przypadki, z którymi inni lekarze nie mogą sobie poradzić. Do pomocy Dr House dobrał sobie grupę młodych lekarzy: neurologa Erica Foremana (Omar Epps), immunologa Allison Cameron (Jennifer Morrison) i internistę Roberta Chase'a (Jesse Spencer), którym potrafi zlecić tak niekonwencjonalne zadania, jak nielegalne przeszukanie domu pacjenta.",
+  "poster": "https://image.tmdb.org/t/p/w185/txYCbLirXJBxAebZ3SEhgAT91YV.jpg",
+  "tmdb": 8.554,
+  "cast": [
+   "Hugh Laurie",
+   "Robert Sean Leonard",
+   "Omar Epps",
+   "Jesse Spencer",
+   "Odette Annable"
+  ],
+  "directors": [
+   "David Shore"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-7",
+  "list": "rec",
+  "added": 1797544712710,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 22
+   },
+   {
+    "n": 2,
+    "eps": 24
+   },
+   {
+    "n": 3,
+    "eps": 24
+   },
+   {
+    "n": 4,
+    "eps": 16
+   },
+   {
+    "n": 5,
+    "eps": 24
+   },
+   {
+    "n": 6,
+    "eps": 21
+   },
+   {
+    "n": 7,
+    "eps": 23
+   },
+   {
+    "n": 8,
+    "eps": 22
+   }
+  ],
+  "runtime": 44
+ },
+ {
+  "tmdbId": 30497,
+  "type": "movie",
+  "title": "Teksańska masakra piłą mechaniczną",
+  "year": 1974,
+  "genres": [
+   "Horror"
+  ],
+  "desc": "Grupka nastolatków rusza w podróż przez odludne tereny stanu Teksas. Trafiają na samotną mroczną farmę, którą zamieszkuje - jak się niebawem przekonują - rodzina krwiożerczych i okrutnych kanibali polujących na turystów. Młodzi będą musieli zmierzyć się z najgroźniejszym mordercą - Leatherfacem noszącym maskę z ludzkiej skóry, który zabija za pomocą piły mechanicznej. Jednak walka ta okaże się nierówna...",
+  "poster": "https://image.tmdb.org/t/p/w185/1XjFmiZTUdFvwhDAvYV9Sdd6mN0.jpg",
+  "tmdb": 7.293,
+  "cast": [
+   "Marilyn Burns",
+   "Allen Danziger",
+   "Paul A. Partain",
+   "William Vail",
+   "Teri McMinn"
+  ],
+  "directors": [
+   "Tobe Hooper"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-38",
+  "list": "rec",
+  "added": 1797544703740,
+  "runtime": 83
+ },
+ {
+  "tmdbId": 42009,
+  "type": "tv",
+  "title": "Czarne lustro",
+  "year": 2011,
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Niesamowita antologia pokręconych historii, która ujawnia najgorsze cechy ludzkości, najwspanialsze innowacje i wiele więcej.",
+  "poster": "https://image.tmdb.org/t/p/w185/uJflWF3nplBEyZYIDumDDaFKh4B.jpg",
+  "tmdb": 8.297,
+  "cast": [],
+  "directors": [
+   "Charlie Brooker"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-8",
+  "list": "rec",
+  "added": 1797544712709,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 3
+   },
+   {
+    "n": 2,
+    "eps": 4
+   },
+   {
+    "n": 3,
+    "eps": 6
+   },
+   {
+    "n": 4,
+    "eps": 6
+   },
+   {
+    "n": 5,
+    "eps": 3
+   },
+   {
+    "n": 6,
+    "eps": 5
+   },
+   {
+    "n": 7,
+    "eps": 6
+   }
+  ],
+  "again": true,
+  "w": [
+   "1x1",
+   "1x2",
+   "1x3",
+   "2x1",
+   "2x2",
+   "2x3",
+   "2x4",
+   "3x1",
+   "3x2",
+   "3x3",
+   "3x4",
+   "3x5",
+   "3x6",
+   "4x1",
+   "4x2",
+   "4x3",
+   "4x4",
+   "4x5",
+   "4x6",
+   "5x2",
+   "5x1",
+   "6x1",
+   "7x2",
+   "6x4",
+   "6x2",
+   "7x4"
+  ],
+  "runtime": 91
+ },
+ {
+  "tmdbId": 87108,
+  "type": "tv",
+  "title": "Czarnobyl",
+  "year": 2019,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Porywający mini serial HBO opowiadający przerażającą historię najgorszej w dziejach katastrofy, do której doprowadził człowiek - potężnego wybuchu z 1986 roku w czarnobylskiej elektrowni atomowej na terenie ówczesnego ZSRR. Serial przedstawia to, co się działo od porannej eksplozji, chaos, śmierć w następnych dniach, tygodniach i miesiącach...",
+  "poster": "https://image.tmdb.org/t/p/w185/vwPGpaOy1SV3Iias3GFeaiihzr1.jpg",
+  "tmdb": 8.735,
+  "cast": [
+   "Jared Harris",
+   "Stellan Skarsgård",
+   "Emily Watson",
+   "Paul Ritter",
+   "Jessie Buckley"
+  ],
+  "directors": [
+   "Craig Mazin"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-9",
+  "list": "rec",
+  "added": 1797544712708,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 5
+   }
+  ],
+  "runtime": 72
+ },
+ {
+  "tmdbId": 70453,
+  "type": "tv",
+  "title": "Ostre przedmioty",
+  "year": 2018,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Do rodzinnego miasteczka Wind Gap zostaje wysłana dziennikarka St. Louis Chronicle, Camille Preaker. Ma zebrać materiał dotyczący dwóch zaginionych dziewczynek. Camille wraca do wspomnień i zdaje się identyfikować z ofiarami, co jak sądzi pomoże rozwiązać zagadkę. Ponowny kontakt z matką Adorą, ojczymem Alanem Crellinem i przyrodnią siostrą Ammą, dodatkowo przywołuje traumatyczne wspomnienia z dzieciństwa, w tym także śmierć młodszej siostry Camille.",
+  "poster": "https://image.tmdb.org/t/p/w185/6yrJi5kKdR63pmWjgvUHkFGLeE4.jpg",
+  "tmdb": 7.755,
+  "cast": [
+   "Amy Adams",
+   "Patricia Clarkson",
+   "Chris Messina",
+   "Eliza Scanlen",
+   "Matt Craven"
+  ],
+  "directors": [
+   "Marti Noxon"
+  ],
+  "filmweb": "",
+  "id": "1797544712717-10",
+  "list": "rec",
+  "added": 1797544712707,
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   }
+  ],
+  "runtime": 50
+ },
+ {
+  "tmdbId": 8327,
+  "type": "movie",
+  "title": "Święta góra",
+  "year": 1973,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "W swoim trzecim filmie, \"Święta góra\", który zaoferowali sfinansować zafascynowani jego twórczością \"The Beatles\", Jodorowsky zawarł jedne z najbardziej groteskowych i niepokojących obrazów, jakie kiedykolwiek trafiły na taśmę celuloidową. Przy ich pomocy opowiada o krucjacie dziewięciu najbogatszych przemysłowców i polityków naszej planety, którzy prowadzeni przez Alchemika pragną zrabować Mędrcom sekret nieśmiertelności.",
+  "poster": "https://image.tmdb.org/t/p/w185/pJcn7ChZBP1h6w97gprxg0h7lGQ.jpg",
+  "tmdb": 7.5,
+  "cast": [
+   "Alejandro Jodorowsky",
+   "Horacio Salinas",
+   "Zamira Saunders",
+   "Juan Ferrara",
+   "Adriana Page"
+  ],
+  "directors": [
+   "Alejandro Jodorowsky"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-40",
+  "list": "rec",
+  "added": 1797544703738,
+  "runtime": 115
+ },
+ {
+  "tmdbId": 115,
+  "type": "movie",
+  "title": "Big Lebowski",
+  "year": 1998,
+  "genres": [
+   "Komedia",
+   "Kryminał"
+  ],
+  "desc": "Historia Jeffa Lebowskiego, który padł ofiarą fatalnej pomyłki. Dwóch zbirów włamuje się do mieszkania zasiedziałego w latach 70-tych, zblazowanego, bezrobotnego Jeffa Lebowskiego, każącego się nazywać The Dude, w głębokim przekonaniu, że napadają na Jeffa Lebowskiego, milionera z Pasadeny. Ofiara pomyłki odwiedza bogatego imiennika w celu otrzymania rekompensaty za zniszczony (obsikany przez włamywaczy) dywan. The Dude oraz jego kumpel, Walter, nie dostają perskiego dywanu, po który przyszli, za to wplątują się w Coenowską czarną komedię pomyłek, wymuszeń, moralnego zdegenerowania, fałszerstw, seksu i narkotyków.",
+  "poster": "https://image.tmdb.org/t/p/w185/vn5eAuGyh5Ap5bqYHFe3QIsJnby.jpg",
+  "tmdb": 7.858,
+  "cast": [
+   "Jeff Bridges",
+   "John Goodman",
+   "Julianne Moore",
+   "Steve Buscemi",
+   "David Huddleston"
+  ],
+  "directors": [
+   "Joel Coen",
+   "Ethan Coen"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-41",
+  "list": "rec",
+  "added": 1797544703737,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 752,
+  "type": "movie",
+  "title": "V jak vendetta",
+  "year": 2006,
+  "genres": [
+   "Akcja",
+   "Thriller",
+   "Sci-Fi"
+  ],
+  "desc": "2020 rok. W Anglii władzę sprawuje totalitarny rząd, który terroryzuje społeczeństwo. Tylko jeden człowiek ośmiela się wypowiedzieć wojnę reżimowi. To tajemniczy mściciel w masce, znany jako V. Mężczyzna dokonuje zamachów terrorystycznych, koncentrując się głównie na ośrodkach przekazu i budynkach rządowych. Pewnego dnia V uwalnia z rąk skorumpowanych stróżów prawa Evey Hammond. Ona jako pierwsza odkrywa, że V nie jest żadnym terrorystą, ale człowiekiem, który uosabia idee zapomniane przez zmanipulowane społeczeństwo.",
+  "poster": "https://image.tmdb.org/t/p/w185/odJg4f5NPOyuW7prOsJZXlTGvkU.jpg",
+  "tmdb": 7.899,
+  "cast": [
+   "Natalie Portman",
+   "Hugo Weaving",
+   "Stephen Rea",
+   "Stephen Fry",
+   "John Hurt"
+  ],
+  "directors": [
+   "James McTeigue"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-42",
+  "list": "rec",
+  "added": 1797544703736,
+  "runtime": 132
+ },
+ {
+  "tmdbId": 603,
+  "type": "movie",
+  "title": "Matrix",
+  "year": 1999,
+  "genres": [
+   "Akcja",
+   "Sci-Fi"
+  ],
+  "desc": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, który obiecuje mu odkryć prawdę o rzeczywistości, w jakiej żyją. Prawdę o Matriksie. Prawdę o dwóch światach: prawdziwym i wygenerowanym, który ma tylko \"udawać\" rzeczywistość. Neo początkowo wbrew sobie przystaje do grupy kierowanej przez Morfeusza, stopniowo jednak sam zaczyna dostrzegać, że ze światem, w którym żył dotychczas, jest coś nie tak. Że jego życiem cały czas ktoś kierował. Kolejne stopnie wtajemniczenia stawiają przed Neo nowe pytania. Który ze światów jest prawdziwy? Czym jest Matrix i komu służy? I jaką rolę w planie Morfeusza ma do spełnienia sam Neo?",
+  "poster": "https://image.tmdb.org/t/p/w185/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+  "tmdb": 8.267,
+  "cast": [
+   "Keanu Reeves",
+   "Laurence Fishburne",
+   "Carrie-Anne Moss",
+   "Hugo Weaving",
+   "Gloria Foster"
+  ],
+  "directors": [
+   "Lana Wachowski",
+   "Lilly Wachowski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-43",
+  "list": "rec",
+  "added": 1797544703735,
+  "runtime": 136
+ },
+ {
+  "tmdbId": 273248,
+  "type": "movie",
+  "title": "Nienawistna ósemka",
+  "year": 2015,
+  "genres": [
+   "Dramat",
+   "Tajemnica",
+   "Western"
+  ],
+  "desc": "Kilka lat po wojnie secesyjnej przez wietrzne pustkowia Wyoming podróżują łowca nagród John Ruth, znany jako \"Szubienica\", oraz zbiegła przestępczyni Daisy Domergue. Ruth ma zamiar doprowadzić kobietę przed oblicze sprawiedliwości. Podczas podróży spotykają innego okrytego złą sławą łowcę nagród majora Marquisa Warrena, niegdyś żołnierza walczącego po stronie Unii, oraz Chrisa Mannixa, renegata z Południa i samozwańczego szeryfa miasta Red Rock, do którego zmierzają. Podróżni zbaczają jednak ze szlaku podczas zamieci śnieżnej. Schronienie znajdują w zajeździe na górskiej przełęczy, gdzie zostają powitani przez czterech nieznajomych: Boba opiekującego się lokalem, kata z Red Rock Oswaldo Mobraya, kowboja Joego Gage'a i byłego konfederackiego generała Sanforda Smithersa.",
+  "poster": "https://image.tmdb.org/t/p/w185/sLmii6n2CLOQm1LATwZaXZYrNwx.jpg",
+  "tmdb": 7.757,
+  "cast": [
+   "Samuel L. Jackson",
+   "Kurt Russell",
+   "Jennifer Jason Leigh",
+   "Walton Goggins",
+   "Demián Bichir"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-44",
+  "list": "rec",
+  "added": 1797544703734,
+  "runtime": 167
+ },
+ {
+  "tmdbId": 153,
+  "type": "movie",
+  "title": "Między Słowami",
+  "year": 2003,
+  "genres": [
+   "Dramat",
+   "Komedia",
+   "Romans"
+  ],
+  "desc": "Młoda mężatka Charlotte pojechała z mężem, fotografikiem show-businessu na zdjęcia do Japonii, jednak nudzi się tam, a jej układy z mężem nie są najlepsze. Przypadkiem poznaje Boba – starzejącego się gwiazdora filmowego, który przyjechał do Japonii na sesję reklamującą whisky Santori. Stopniowo między nimi nawiązuje się specyficzna nić porozumienia i uczucia. Bob i Charlotte zdają sobie sprawę, jak wiele ich łączy, jednak muszą się rozstać.",
+  "poster": "https://image.tmdb.org/t/p/w185/7JX0mX0NcQhVXR5RcJgZdRUanIF.jpg",
+  "tmdb": 7.377,
+  "cast": [
+   "Bill Murray",
+   "Scarlett Johansson",
+   "Giovanni Ribisi",
+   "Anna Faris",
+   "Akiko Takeshita"
+  ],
+  "directors": [
+   "Sofia Coppola"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-46",
+  "list": "rec",
+  "added": 1797544703732,
+  "runtime": 102
+ },
+ {
+  "tmdbId": 994,
+  "type": "movie",
+  "title": "Nędzne Psy",
+  "year": 1971,
+  "genres": [
+   "Thriller",
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Amerykański naukowiec, David Sumner (Dustin Hoffman) i jego angielska żona, Amy (Susan George), uciekają przed agresją w Ameryce, napięciami związanymi z wojną w Wietnamie, szukając spokoju na angielskiej prowincji. Jednak ich wygląd i sposób życia budzą niechęć u miejscowych. Amy zostaje brutalnie napadnięta i zgwałcona, co powoduje złamanie pacyfistycznych zasad Davida. Odkłada on na bok swoje poglądy i odpowiada agresją, dokonując rewanżu na bandzie terroryzujących ich mężczyzn.",
+  "poster": "https://image.tmdb.org/t/p/w185/yigkfHE1OhkxPPrjrV78Y9ibGEk.jpg",
+  "tmdb": 7.129,
+  "cast": [
+   "Dustin Hoffman",
+   "Susan George",
+   "Peter Vaughan",
+   "T. P. McKenna",
+   "Del Henney"
+  ],
+  "directors": [
+   "Sam Peckinpah"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-47",
+  "list": "rec",
+  "added": 1797544703731,
+  "runtime": 116
+ },
+ {
+  "tmdbId": 11911,
+  "type": "movie",
+  "title": "Mefisto",
+  "year": 1981,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Studium stosunku sztuki i polityki, analiza postawy artysty wykorzystywanego przez władzę do celów propagandowych. Niemiecki prowincjonalny aktor teatralny, Hendrik Hofgens, odnosi niespodziewany sukces zawodowy z chwilą dojścia do władzy nazistów. Dzięki roli w faustowskim przedstawieniu zdobywa ogromną popularność oraz przywileje ze strony hitlerowców, którzy posługują się nim do głoszenia totalitarnej ideologii. Hofgens powoli i niepostrzeżenie staje się marionetką w rękach faszystów.",
+  "poster": "https://image.tmdb.org/t/p/w185/qUM9HovPNB390TJL15FLL4anhz.jpg",
+  "tmdb": 7.333,
+  "cast": [
+   "Klaus Maria Brandauer",
+   "Krystyna Janda",
+   "Bánsági Ildikó",
+   "Rolf Hoppe",
+   "Karin Boyd"
+  ],
+  "directors": [
+   "Szabó István"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-48",
+  "list": "rec",
+  "added": 1797544703730,
+  "runtime": 145
+ },
+ {
+  "tmdbId": 11778,
+  "type": "movie",
+  "title": "Łowca jeleni",
+  "year": 1978,
+  "genres": [
+   "Dramat",
+   "Wojenny"
+  ],
+  "desc": "Michael, Steven i Nick to młodzi pracownicy fabryki w Pensylwanii. Wszyscy dostają powołanie do wojska na wojnę w Wietnamie. Jeszcze przed wyjazdem Steven poślubia ciężarną Angelę, a ich przyjęcie ślubne jest zarazem przyjęciem pożegnalnym. Po pewnym czasie spędzonym w Wietnamie przyjaciele wpadają w pułapkę Vietcongu i trafiają do obozu jenieckiego, gdzie zostają zmuszeni do gry w rosyjską ruletkę między sobą.",
+  "poster": "https://image.tmdb.org/t/p/w185/35ebwxRGHRcTKyC39pXufBsD4te.jpg",
+  "tmdb": 7.952,
+  "cast": [
+   "Robert De Niro",
+   "Christopher Walken",
+   "John Cazale",
+   "John Savage",
+   "Meryl Streep"
+  ],
+  "directors": [
+   "Michael Cimino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-49",
+  "list": "rec",
+  "added": 1797544703729,
+  "runtime": 183
+ },
+ {
+  "tmdbId": 4553,
+  "type": "movie",
+  "title": "Mechanik",
+  "year": 2004,
+  "genres": [
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "Trevor Reznik, prosty mechanik, cierpi na chroniczną bezsenność. Od roku nie przespał ani minuty. Totalne zmęczenie doprowadziło do wstrząsającego pogorszenia się jego stanu zdrowia, nie tylko fizycznego... Trevor czuje się coraz bardziej osaczony przez serię niewyjaśnionych i tragicznych wydarzeń. Wydaje się, że mają one coś wspólnego z nowym pracownikiem fabryki, groźnie wyglądającym Ivanem. Trevor popada w obsesję, w każdej chwili oczekuje czegoś złego. A może tajemniczy prześladowca nie jest tylko wytworem jego wyobraźni?",
+  "poster": "https://image.tmdb.org/t/p/w185/mlBddL5fhbkJoRI4Go7UFEYV59C.jpg",
+  "tmdb": 7.518,
+  "cast": [
+   "Christian Bale",
+   "Jennifer Jason Leigh",
+   "Aitana Sánchez-Gijón",
+   "John Sharian",
+   "Michael Ironside"
+  ],
+  "directors": [
+   "Brad Anderson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-50",
+  "list": "rec",
+  "added": 1797544703728,
+  "runtime": 102
+ },
+ {
+  "tmdbId": 10857,
+  "type": "movie",
+  "title": "A gdy zawieje wiatr",
+  "year": 1986,
+  "genres": [
+   "Animacja",
+   "Wojenny",
+   "Dramat"
+  ],
+  "desc": "Animowany film science - fiction. Ironiczna, pełnometrażowa, animowana opowieść, przedstawiająca przygotowania angielskiej pary emerytów do nadchodzącej nuklearnej zagłady. Żyjący na prowincji staruszkowie mogą oprzeć się jedynie na własnych zatartych wspomnieniach z drugiej wojny światowej oraz rządowym podręczniku. Ich naiwna wiara w \"nadchodzącą potęgę\" i nierozumienie faktów powodują, że bohaterowie są nam bliscy, a film staje się ważnym i poruszającym ostrzeżeniem.",
+  "poster": "https://image.tmdb.org/t/p/w185/sQ7CgHdDcKnnzhCXA7wC2JVL7qq.jpg",
+  "tmdb": 7.497,
+  "cast": [
+   "John Mills",
+   "Peggy Ashcroft",
+   "Robin Houston",
+   "James Russell",
+   "David Dundas"
+  ],
+  "directors": [
+   "Jimmy T. Murakami"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-52",
+  "list": "rec",
+  "added": 1797544703726,
+  "runtime": 84
+ },
+ {
+  "tmdbId": 62,
+  "type": "movie",
+  "title": "2001: Odyseja kosmiczna",
+  "year": 1968,
+  "genres": [
+   "Sci-Fi",
+   "Tajemnica",
+   "Przygodowy"
+  ],
+  "desc": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Inspiracją scenariusza była powieść Arthura C. Clarke'a. Na jej podstawie Stanley Kubrick zrealizował film, który od lat niezmiennie fascynuje nowe pokolenia widzów. Najpierw zabiera nas w zamierzchłą przeszłość, gdy na Ziemi żyli przodkowie człowieka. Następnie - dzięki jednemu z najgenialniejszych trików w historii kina - przeskakuje całe tysiąclecia i przenosi widza w skolonizowaną przestrzeń kosmiczną. W finale z kolei przerzuca jednego z bohaterów, astronautę Bowmana (Keir Dullea), w niezbadane rejony kosmosu, realizując tym razem nasze marzenia o nieśmiertelności. \"Otwórz właz, HAL\" i wyrusz w podróż niepodobną do innych, a dane Ci będzie poznać najgłębiej skrywane tajemnice wszechświata.",
+  "poster": "https://image.tmdb.org/t/p/w185/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+  "tmdb": 8.042,
+  "cast": [
+   "Keir Dullea",
+   "Gary Lockwood",
+   "William Sylvester",
+   "Douglas Rain",
+   "Daniel Richter"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-53",
+  "list": "rec",
+  "added": 1797544703725,
+  "runtime": 141
+ },
+ {
+  "tmdbId": 2000,
+  "type": "movie",
+  "title": "Aguirre, gniew boży",
+  "year": 1972,
+  "genres": [
+   "Historyczny",
+   "Przygodowy",
+   "Dramat"
+  ],
+  "desc": "Dramat historyczny, efekt współpracy reżysera Wernera Herzoga i charyzmatycznego aktora Klausa Kinskiego. Peru, rok 1560. Na rozkaz hiszpańskiego konkwistadora Gonzala Pizarro z biegiem Amazonki rusza ekspedycja pod wodzą Pedra de Ursui, Fernanda de Guzmana i Lope de Aguirre. Ich celem jest El Dorado, mityczne złote miasto wśród tropikalnej dżungli. Opętany żądzą bogactwa i władzy Aguirre usuwa wszystkich, którzy staną mu na drodze, pogrążając się w odmętach samozagłady i szaleństwa.",
+  "poster": "https://image.tmdb.org/t/p/w185/4Tfk8KhbfGYjIxQBwP9KyuxMEee.jpg",
+  "tmdb": 7.427,
+  "cast": [
+   "Klaus Kinski",
+   "Helena Rojo",
+   "Del Negro",
+   "Ruy Guerra",
+   "Peter Berling"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-54",
+  "list": "rec",
+  "added": 1797544703724,
+  "runtime": 95
+ },
+ {
+  "tmdbId": 9343,
+  "type": "movie",
+  "title": "Fitzcarraldo",
+  "year": 1982,
+  "genres": [
+   "Dramat",
+   "Przygodowy"
+  ],
+  "desc": "Akcja filmu toczy się w Peru pod koniec XIX wieku. W miasteczku Iquitos pojawia się Brian Sweeney Fitzgerald z Irlandii. Przez tubylców zostaje okrzyknięty jako Fitzcarraldo. Jego marzeniem jest stworzenie europejskiej opery w amazońskiej dżungli. Aby je zrealizować, postanawia dołączyć do właścicieli kauczuku i wyrusza statkiem na podróż po Dżungli Amazońskiej.",
+  "poster": "https://image.tmdb.org/t/p/w185/ArN2ltzwfJG0bFuLBQMYuYK3rpk.jpg",
+  "tmdb": 7.605,
+  "cast": [
+   "Klaus Kinski",
+   "Claudia Cardinale",
+   "José Lewgoy",
+   "Miguel Ángel Fuentes",
+   "Paul Hittscher"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-55",
+  "list": "rec",
+  "added": 1797544703723,
+  "runtime": 157
+ },
+ {
+  "tmdbId": 42124,
+  "type": "movie",
+  "title": "Burden of Dreams",
+  "year": 1982,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/qJuD9yZ7Mn9QCVqKO9WarNNYo4R.jpg",
+  "tmdb": 7.552,
+  "cast": [
+   "Candace Laughlin",
+   "Werner Herzog",
+   "Klaus Kinski",
+   "Claudia Cardinale",
+   "Alfredo de Río Tambo"
+  ],
+  "directors": [
+   "Les Blank"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-56",
+  "list": "rec",
+  "added": 1797544703722,
+  "runtime": 97
+ },
+ {
+  "tmdbId": 9952,
+  "type": "movie",
+  "title": "Operacja Świt",
+  "year": 2007,
+  "genres": [
+   "Przygodowy",
+   "Dramat",
+   "Wojenny"
+  ],
+  "desc": "Christian Bale wciela się w postać niezwykłego człowieka, który dzięki sile woli, sprytowi i instynktowi przetrwał najgorsze tortury, stawił czoła ekstremalnym warunkom panującym w lesie tropikalnym oraz prześladowaniom wroga. Najtrudniejszego przeciwnika napotkał jednak wśród swoich.",
+  "poster": "https://image.tmdb.org/t/p/w185/g1kUdZJayfVC7Em7q9J0mw175oU.jpg",
+  "tmdb": 6.954,
+  "cast": [
+   "Christian Bale",
+   "Steve Zahn",
+   "Toby Huss",
+   "François Chau",
+   "Marshall Bell"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-57",
+  "list": "rec",
+  "added": 1797544703721,
+  "runtime": 125
+ },
+ {
+  "tmdbId": 12775,
+  "type": "movie",
+  "title": "Ciało i krew",
+  "year": 1985,
+  "genres": [
+   "Przygodowy",
+   "Dramat"
+  ],
+  "desc": "Krwawa i płomienna historia umiejscowiona w mrocznych wiekach późnego Średniowiecza. Piękna i urzekająca Agnes (Jennifer Jason Leigh) - Róża Średniowiecza miotana namiętnościami do przeznaczonego jej oblubieńca - Stevena i stającego na jej drodze Martina - przywódcy bandy bezwzględnych najemników (w tej roli przekonywujący i urokliwy Rutger Hauer) zostaje zmuszona do niecodziennego dla kobiety owych czasów wyboru. Krzyżujące się losy \"Róży\" i \"Miecza\" - miłość, pożądanie, nienawiść, zemsta, krew - prowadzą do zaskakującego zakończenia.",
+  "poster": "https://image.tmdb.org/t/p/w185/bjUYC4uC82oASTMPkb6iGCYOO2e.jpg",
+  "tmdb": 6.564,
+  "cast": [
+   "Rutger Hauer",
+   "Jennifer Jason Leigh",
+   "Tom Burlinson",
+   "Jack Thompson",
+   "Susan Tyrrell"
+  ],
+  "directors": [
+   "Paul Verhoeven"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-58",
+  "list": "rec",
+  "added": 1797544703720,
+  "runtime": 126
+ },
+ {
+  "tmdbId": 31056,
+  "type": "movie",
+  "title": "Krótki film o miłości",
+  "year": 1988,
+  "genres": [
+   "Dramat",
+   "Romans"
+  ],
+  "desc": "Tomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera ją z prywatności, z ukrycia próbuje ingerować w jej życie osobiste, podstępem doprowadza do pozornie przypadkowych spotkań. Przy tym dokonuje poświęceń, znamionujących wielkie uczucie.  Pewnego dnia, wyjawia Magdzie całą prawdę, uzasadniając swoje postępowanie miłością. Kobieta jest oburzona, nie daje wiary uczuciom Tomka. Mimo to dochodzi do zbliżenia, po tym jak chłopak zaprasza Magdę do kawiarni.",
+  "poster": "https://image.tmdb.org/t/p/w185/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
+  "tmdb": 7.785,
+  "cast": [
+   "Grażyna Szapołowska",
+   "Olaf Lubaszenko",
+   "Stefania Iwińska",
+   "Piotr Machalica",
+   "Artur Barciś"
+  ],
+  "directors": [
+   "Krzysztof Kieślowski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-59",
+  "list": "rec",
+  "added": 1797544703719,
+  "runtime": 86
+ },
+ {
+  "tmdbId": 17835,
+  "type": "movie",
+  "title": "Threads",
+  "year": 1984,
+  "genres": [
+   "Wojenny",
+   "Dramat",
+   "Sci-Fi"
+  ],
+  "desc": "Jest połowa lat 80., trwa zimna wojna. Ruth Beckett (Karen Meagher) i Jimmy Kemp (David Brierly), mieszkańcy brytyjskiego miasta Sheffield, planują małżeństwo i oczekują narodzin pierwszego dziecka. Tymczasem Związek Radziecki wysyła oddziały wojskowe do Iranu, chcąc go sobie podporządkować. Stany Zjednoczone, Zjednoczone Królestwo i inne państwa NATO przeciwstawiają się sowieckiej agresji. Rodziny Ruth i Jimmiego są pochłonięte codziennymi obowiązkami i przywiązują małą wagę do tego, co dzieje się w Iranie. Pewnego wiosennego dnia bez żadnego ostrzeżenia ZSRR atakuje Zjednoczone Królestwo, używając międzykontynentalnych pocisków balistycznych, które uderzają w Sheffield, unicestwiając niemal całe miasto i większość jego mieszkańców. Dla tych, którzy przeżyli atak, zaczyna się trudna walka o przetrwanie w skażonym środowisku.",
+  "poster": "https://image.tmdb.org/t/p/w185/qOwJDktKNt6SPZBbp3x42dgikvC.jpg",
+  "tmdb": 7.659,
+  "cast": [
+   "Karen Meagher",
+   "Reece Dinsdale",
+   "David Brierly",
+   "Rita May",
+   "Nicholas Lane"
+  ],
+  "directors": [
+   "Mick Jackson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-60",
+  "list": "rec",
+  "added": 1797544703718,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 10754,
+  "type": "movie",
+  "title": "Krótki film o zabijaniu",
+  "year": 1988,
+  "genres": [
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Jacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+  "poster": "https://image.tmdb.org/t/p/w185/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
+  "tmdb": 7.624,
+  "cast": [
+   "Mirosław Baka",
+   "Krzysztof Globisz",
+   "Jan Tesarz",
+   "Zbigniew Zapasiewicz",
+   "Barbara Dziekan"
+  ],
+  "directors": [
+   "Krzysztof Kieślowski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-61",
+  "list": "rec",
+  "added": 1797544703717,
+  "runtime": 85
+ },
+ {
+  "tmdbId": 976893,
+  "type": "movie",
+  "title": "Perfect Days",
+  "year": 2023,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Hirayama jest zadowolony ze swojego życia jako sprzątacz toalet w Tokio. Poza rutyną uwielbia muzykę z kaset magnetofonowych, książki i fotografowanie drzew. Poprzez nieoczekiwane spotkania zastanawia się nad tym, jak znaleźć piękno w świecie.",
+  "poster": "https://image.tmdb.org/t/p/w185/q8ijYu3YqbxBvEGXoVYAIQqEzN7.jpg",
+  "tmdb": 7.829,
+  "cast": [
+   "Koji Yakusho",
+   "柄本時生",
+   "Arisa Nakano",
+   "山田 葵",
+   "麻生祐未"
+  ],
+  "directors": [
+   "Wim Wenders"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-62",
+  "list": "rec",
+  "added": 1797544703716,
+  "runtime": 124
+ },
+ {
+  "tmdbId": 346,
+  "type": "movie",
+  "title": "Siedmiu samurajów",
+  "year": 1954,
+  "genres": [
+   "Akcja",
+   "Dramat"
+  ],
+  "desc": "Dramat samurajski. Epicka opowieść, której treścią jest historia mieszkańców pewnej japońskiej wioski nękanej i co roku najeżdżanej przez bandę 40-tu opryszków zabierających jej mieszkańcom coroczny dorobek ich ciężkiej pracy na roli. Zdesperowani rolnicy wynajmują do obrony przed bandytami roninów - samurajów \"bez pana\", którzy za przysłowiową \"garstkę ryżu\" podejmują walkę z najeźdźcami.",
+  "poster": "https://image.tmdb.org/t/p/w185/kdkFcdjX0ZYW54RyYWx3SWZ45KE.jpg",
+  "tmdb": 8.452,
+  "cast": [
+   "Toshirō Mifune",
+   "Takashi Shimura",
+   "Yoshio Inaba",
+   "Seiji Miyaguchi",
+   "Minoru Chiaki"
+  ],
+  "directors": [
+   "Akira Kurosawa"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-63",
+  "list": "rec",
+  "added": 1797544703715,
+  "runtime": 203
+ },
+ {
+  "tmdbId": 42164,
+  "type": "movie",
+  "title": "Amator",
+  "year": 1979,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Filip Mosz jest zaopatrzeniowcem w zakładzie przemysłowym w podkrakowskim miasteczku. Momentem przełomowym w jego życiu staje się kupno amatorskiej kamery filmowej. Wieść o zakupie obiega zakład pracy. Filip otrzymuje propozycję nakręcenia filmu z okazji pięciolecia istnienia przedsiębiorstwa. Domorosły reżyser bezkompromisowo pokazuje wynaturzenia otaczającej go rzeczywistości. Cena prawdy jest jednak wysoka.",
+  "poster": "https://image.tmdb.org/t/p/w185/pDh0YMJQqVV1nuBRnkQbIg911Xw.jpg",
+  "tmdb": 7.546,
+  "cast": [
+   "Jerzy Stuhr",
+   "Małgorzata Ząbkowska",
+   "Ewa Pokas",
+   "Stefan Czyżewski",
+   "Jerzy Nowak"
+  ],
+  "directors": [
+   "Krzysztof Kieślowski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-64",
+  "list": "rec",
+  "added": 1797544703714,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 1585,
+  "type": "movie",
+  "title": "To wspaniałe życie",
+  "year": 1946,
+  "genres": [
+   "Dramat",
+   "Familijny",
+   "Fantasy"
+  ],
+  "desc": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed Bożym Narodzeniem wuj gubi osiem tysięcy dolarów, co może doprowadzić do zamknięcia kasy. Bailey załamuje się nerwowo i postanawia popełnić samobójstwo. W ostatniej chwili ocala go anioł stróż, który odsłania przed nim piękne aspekty życia... Studium człowieka, który rozstaje się ze swoimi marzeniami, godząc się z codzienną - ponurą rzeczywistością.",
+  "poster": "https://image.tmdb.org/t/p/w185/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
+  "tmdb": 8.3,
+  "cast": [
+   "James Stewart",
+   "Donna Reed",
+   "Lionel Barrymore",
+   "Thomas Mitchell",
+   "Henry Travers"
+  ],
+  "directors": [
+   "Frank Capra"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-65",
+  "list": "rec",
+  "added": 1797544703713,
+  "runtime": 130
+ },
+ {
+  "tmdbId": 63197,
+  "type": "movie",
+  "title": "Megan is Missing",
+  "year": 2011,
+  "genres": [
+   "Dramat",
+   "Horror",
+   "Thriller"
+  ],
+  "desc": "14-letnia Megan (Rachel Quinn) to najpopularniejsza dziewczyna w szkole, dla której imprezy, alkohol, narkotyki i szybki seks bez zobowiązań - to sposób na życie. Mimo widocznych różnic, przyjaźni się z 13-letnia Amy (Amber Perkins), nieprzystosowaną społecznie niezdarą, która kurczowo trzyma się przyjaciółki, w nadziei na akceptację rówieśników. Czas wolny dziewczyny spędzają na flirtowaniu i randkowaniu z chłopakami przez internet. Pewnego dnia, Megan poznaje na czacie Josha (Dean Waite), z którym umawia się na spotkanie. Gdy z niego nie wraca, Amy robi wszystko, by ją odnaleźć...",
+  "poster": "https://image.tmdb.org/t/p/w185/lDmIqn0HJDjQJZDZaofuyaAnw2X.jpg",
+  "tmdb": 6.141,
+  "cast": [
+   "Amber Perkins",
+   "Rachel Quinn",
+   "Dean Waite",
+   "Jael Elizabeth Steinmeyer",
+   "Kara Wang"
+  ],
+  "directors": [
+   "Michael Goi"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-66",
+  "list": "rec",
+  "added": 1797544703712,
+  "runtime": 85
+ },
+ {
+  "tmdbId": 823219,
+  "type": "movie",
+  "title": "Flow",
+  "year": 2024,
+  "genres": [
+   "Przygodowy",
+   "Animacja",
+   "Familijny",
+   "Fantasy"
+  ],
+  "desc": "Nadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństwa w tych nieprzyjaznych warunkach. Poznaj cudowną podróż przez krainy naturalne i mistyczne.",
+  "poster": "https://image.tmdb.org/t/p/w185/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
+  "tmdb": 8.044,
+  "cast": [],
+  "directors": [
+   "Gints Zilbalodis"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-67",
+  "list": "rec",
+  "added": 1797544703711,
+  "runtime": 84
+ },
+ {
+  "tmdbId": 129,
+  "type": "movie",
+  "title": "Spirited Away: W krainie Bogów",
+  "year": 2001,
+  "genres": [
+   "Animacja",
+   "Familijny",
+   "Fantasy",
+   "Przygodowy"
+  ],
+  "desc": "Chihiro jest kapryśną, upartą dziesięcioletnią dziewczynką, która uważa, że cały świat powinien spełniać jej zachcianki. Gdy rodzice oznajmiają jej, że trzeba będzie wyprowadzić się z domu, Chihiro jest z tego powodu zła i nie myśli tego ukrywać. Zabrnąwszy w tajemniczą ślepą uliczkę, rodzina staje nagle przed ogromnym czerwonym domem, do którego wnętrza prowadzi niekończący się tunel, rozwarty jak ogromne usta. Wkrótce okazuje się, że Chihiro i jej rodzice wtargnęli do świata zamieszkanego przez starożytnych bogów i magiczne stworzenia, świata, którym rządzi demoniczna czarownica, okrutna Yubaba.",
+  "poster": "https://image.tmdb.org/t/p/w185/gSqglWhte6Q3zT71ovD1Ww4ckzd.jpg",
+  "tmdb": 8.537,
+  "cast": [
+   "Rumi Hiiragi",
+   "Miyu Irino",
+   "Mari Natsuki",
+   "Takashi Naito",
+   "Yasuko Sawaguchi"
+  ],
+  "directors": [
+   "Hayao Miyazaki"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-68",
+  "list": "rec",
+  "added": 1797544703710,
+  "runtime": 125
+ },
+ {
+  "tmdbId": 1064486,
+  "type": "movie",
+  "title": "Pamiętnik ślimaka",
+  "year": 2024,
+  "genres": [
+   "Animacja",
+   "Komedia",
+   "Dramat"
+  ],
+  "desc": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja i inspiracja pojawiają się, gdy nawiązuje trwałą przyjaźń z Pinky, ekscentryczną starszą kobietą pełną odwagi i radości życia.",
+  "poster": "https://image.tmdb.org/t/p/w185/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+  "tmdb": 8.062,
+  "cast": [
+   "Sarah Snook",
+   "Kodi Smit-McPhee",
+   "Jacki Weaver",
+   "Magda Szubanski",
+   "Dominique Pinon"
+  ],
+  "directors": [
+   "Adam Elliot"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-69",
+  "list": "rec",
+  "added": 1797544703709,
+  "runtime": 94
+ },
+ {
+  "tmdbId": 44214,
+  "type": "movie",
+  "title": "Czarny Łabędź",
+  "year": 2010,
+  "genres": [
+   "Dramat",
+   "Thriller",
+   "Horror"
+  ],
+  "desc": "Nina (Natalie Portman) jest baleriną w jednym z najlepszych zepołów baletowych w Nowym Jorku. Panuje tam zimne wyrachowanie. Baletnice zrobią wszystko, by zepchnąć w dół dziewczynę, która tylko stanie o stopień wyżej niż one. Zbliża się kres kariery Beth i rozpoczyna się polowanie na jej miejsce w \"Jeziorze Łabędzim\". Główną rolą jest postać Odett, królowej łabędzi. Rola ta jest trudna, bo balerina będzie musiała grać zarówno słodkiego \"Białego Łabędzia\", jak i mrocznego \"Czarnego Łabędzia\". Oczywiście Nina pretenduje do roli tego pierwszego, ale czy będzie umiała pokazać pazurki i zostać \"Czarnym Łabędziem\"? Czas płynie, a Nina desperacko próbuje odnaleźć swoją ciemną stronę. Wtedy zauważa w zespole dziewczynę wyglądającą jak ona. Za każdym razem, kiedy próbuje do niej podejść, dziewczyna odwraca się. W końcu spotyka ją po próbie. Ma na imię Lilly (Mila Kunis) i wygląda jak Nina. Nie jest jednak jej wierną kopią.",
+  "poster": "https://image.tmdb.org/t/p/w185/3R8nYnnbNPXEcqtbBIrFnNzKEWt.jpg",
+  "tmdb": 7.686,
+  "cast": [
+   "Natalie Portman",
+   "Mila Kunis",
+   "Vincent Cassel",
+   "Barbara Hershey",
+   "Winona Ryder"
+  ],
+  "directors": [
+   "Darren Aronofsky"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-70",
+  "list": "rec",
+  "added": 1797544703708,
+  "runtime": 108
+ },
+ {
+  "tmdbId": 5055,
+  "type": "movie",
+  "title": "Popiół i diament",
+  "year": 1958,
+  "genres": [
+   "Dramat",
+   "Wojenny",
+   "Romans"
+  ],
+  "desc": "Młody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamachu. Poznaje Krystynę, dziewczynę pracującą jako barmanka w restauracji hotelu \"Monopol\". Uczucie do niej uświadamia mu jeszcze bardziej bezsens zabijania w chwili zakończenia wojny. Wierność złożonej przysiędze, a tym samym obowiązek podporządkowania się rozkazowi, przeważa szalę.",
+  "poster": "https://image.tmdb.org/t/p/w185/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
+  "tmdb": 7.403,
+  "cast": [
+   "Zbigniew Cybulski",
+   "Ewa Krzyżewska",
+   "Wacław Zastrzeżynski",
+   "Adam Pawlikowski",
+   "Bogumił Kobiela"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-71",
+  "list": "rec",
+  "added": 1797544703707,
+  "runtime": 110
+ },
+ {
+  "tmdbId": 467244,
+  "type": "movie",
+  "title": "Strefa interesów",
+  "year": 2023,
+  "genres": [
+   "Dramat",
+   "Historyczny",
+   "Wojenny"
+  ],
+  "desc": "Komendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
+  "poster": "https://image.tmdb.org/t/p/w185/mjPOHmLivqBN9Aj1VDDrv5SOoIo.jpg",
+  "tmdb": 7.016,
+  "cast": [
+   "Christian Friedel",
+   "Sandra Hüller",
+   "Johann Karthaus",
+   "Luis Noah Witte",
+   "Nele Ahrensmeier"
+  ],
+  "directors": [
+   "Jonathan Glazer"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-73",
+  "list": "rec",
+  "added": 1797544703705,
+  "runtime": 105
+ },
+ {
+  "tmdbId": 2291,
+  "type": "movie",
+  "title": "Drabina Jakubowa",
+  "year": 1990,
+  "genres": [
+   "Dramat",
+   "Tajemnica",
+   "Horror"
+  ],
+  "desc": "Jakub Singer (Tim Robbins) walczy z dręczącymi go koszmarnymi wspomnieniami z wojny w Wietnamie. Z dnia na dzień czuje się coraz gorzej, dookoła siebie widzi demony. Gdy spotyka przyjaciół z batalionu, dowiaduje się, że ci również doświadczają tego rodzaju wizji. Mężczyźni przypuszczają, że przyczyna zbiorowej halucynacji tkwi w wydarzeniu, które miało miejsce w Wietnamie w delcie Mekongu. Podejrzewając wojsko o przeprowadzanie tajnych eksperymentów, byli żołnierze postanawiają dochodzić prawdy w sądzie...",
+  "poster": "https://image.tmdb.org/t/p/w185/g0uIDGtZy6EEbP8PlCVtWvYUzCN.jpg",
+  "tmdb": 7.36,
+  "cast": [
+   "Tim Robbins",
+   "Elizabeth Peña",
+   "Danny Aiello",
+   "Matt Craven",
+   "Pruitt Taylor Vince"
+  ],
+  "directors": [
+   "Adrian Lyne"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-74",
+  "list": "rec",
+  "added": 1797544703704,
+  "runtime": 113
+ },
+ {
+  "tmdbId": 225,
+  "type": "movie",
+  "title": "Człowiek z żelaza",
+  "year": 1981,
+  "genres": [
+   "Dramat",
+   "Historyczny"
+  ],
+  "desc": "Gdańsk, rok 1980. W stoczni trwa strajk. Winkel otrzymuje polecenie zrealizowania radiowego reportażu kompromitującego Macieja Tomczyka, działacza komitetu strajkowego. Badecki, przedstawiciel władz, uświadamia mu wagę zadania. W tłumie przed bramą zakładu Winkel spotyka znajomego, Dzidka. Ten opowiada mu o Tomczyku. Aby uzyskać przepustkę na teren stoczni, Winkel odwiedza rodzinę Wiesławy Hulewicz. Dowiaduje się, że Tomczyk jest mężem Agnieszki, która w roku 1976 robiła film o Mateuszu Birkucie, ojcu Maćka.",
+  "poster": "https://image.tmdb.org/t/p/w185/2FlIwfhRyiJXVgZwjfUSIEeWCmD.jpg",
+  "tmdb": 7,
+  "cast": [
+   "Jerzy Radziwiłowicz",
+   "Krystyna Janda",
+   "Marian Opania",
+   "Irena Byrska",
+   "Wiesława Kosmalska"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-75",
+  "list": "rec",
+  "added": 1797544703703,
+  "runtime": 146
+ },
+ {
+  "tmdbId": 42199,
+  "type": "movie",
+  "title": "Bez znieczulenia",
+  "year": 1978,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Po powrocie z zagranicy znany dziennikarz dowiaduje się, że żona bierze z nim rozwód. Ponieważ nie zna przyczyn decyzji małżonki, nie może się z tym pogodzić. Dodatkowo zaczyna popadać w coraz większe kłopoty zawodowe. Jego wystąpienie telewizyjne i publikacje prasowe nie zyskują uznania. Na uniwersytecie zawieszono wykłady, które prowadził. Planowany od dłuższego czasu wyjazd za granicę zostaje niespodziewanie odwołany. Podczas rozprawy rozwodowej żona zaczyna obciążać męża, składając fałszywe zeznania.",
+  "poster": "https://image.tmdb.org/t/p/w185/bxS0z1Ji4VVWZthMZpooi0Fcviu.jpg",
+  "tmdb": 6.81,
+  "cast": [
+   "Zbigniew Zapasiewicz",
+   "Ewa Dałkowska",
+   "Andrzej Seweryn",
+   "Krystyna Janda",
+   "Roman Wilhelmi"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-76",
+  "list": "rec",
+  "added": 1797544703702,
+  "runtime": 131
+ },
+ {
+  "tmdbId": 511,
+  "type": "movie",
+  "title": "Ziemia obiecana",
+  "year": 1975,
+  "genres": [
+   "Dramat",
+   "Historyczny"
+  ],
+  "desc": "Epicki obraz konfliktów kapitalistycznej Łodzi końca XIX w. ukazany poprzez dzieje kariery trzech zaprzyjaźnionych przemysłowców Polaka, Żyda i Niemca, którzy za cenę rezygnacji z młodzieńczych ideałów i przejęcia bezwzględnych reguł walki o pieniądz zdobywają fortunę.",
+  "poster": "https://image.tmdb.org/t/p/w185/uwMs9axSBS0opiO7Ih2J3AjUvMv.jpg",
+  "tmdb": 7.375,
+  "cast": [
+   "Daniel Olbrychski",
+   "Wojciech Pszoniak",
+   "Andrzej Seweryn",
+   "Kalina Jędrusik",
+   "Anna Nehrebecka"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-77",
+  "list": "rec",
+  "added": 1797544703701,
+  "runtime": 179
+ },
+ {
+  "tmdbId": 1592,
+  "type": "movie",
+  "title": "Lęk pierwotny",
+  "year": 1996,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Martin Vail to jeden z najbardziej uzdolnionych chicagowskich prawników. Arogancki i cyniczny, dla sławy podejmuje się obrony dziewiętnastoletniego Aarona Stamplera, oskarżonego o zabicie arcybiskupa Rushmana. Chłopak utrzymuje, że nie popełnił morderstwa, choć na jego ubraniach znaleziono ślady krwi. Vail odkrywa mroczne tajemnice z przeszłości arcybiskupa i z czasem zaczyna wierzyć w niewinność swojego klienta.",
+  "poster": "https://image.tmdb.org/t/p/w185/vHsX8QWXa5oXtFhWOpeV8Vrd7Et.jpg",
+  "tmdb": 7.667,
+  "cast": [
+   "Richard Gere",
+   "Laura Linney",
+   "Edward Norton",
+   "John Mahoney",
+   "Alfre Woodard"
+  ],
+  "directors": [
+   "Gregory Hoblit"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-78",
+  "list": "rec",
+  "added": 1797544703700,
+  "runtime": 129
+ },
+ {
+  "tmdbId": 77,
+  "type": "movie",
+  "title": "Memento",
+  "year": 2000,
+  "genres": [
+   "Tajemnica",
+   "Thriller"
+  ],
+  "desc": "Mieszkający w San Francisco detektyw ubezpieczeniowy, Leonard Shelby, w wyniku wypadku traci tzw. pamięć krótkotrwałą. Wie, kim jest i pamięta wszystko sprzed wypadku, ale błyskawicznie zapomina o tym, co wydarzyło się przed chwilą. Nie wie gdzie był, co robił i planował. Przy dłuższej rozmowie zapomina od czego się zaczęła. Powracające wspomnienia śmierci żony powodują, że nie daje za wygraną. Notatki, zdjęcia i tatuaże zastępują mu pamięć. Jedyną motywacją do życia jest obsesyjne pragnienie zemsty na mordercy ukochanej kobiety.",
+  "poster": "https://image.tmdb.org/t/p/w185/cOTgIhUEmaaNu10PuaYMI7WTvfa.jpg",
+  "tmdb": 8.176,
+  "cast": [
+   "Guy Pearce",
+   "Carrie-Anne Moss",
+   "Joe Pantoliano",
+   "Mark Boone Junior",
+   "Russ Fega"
+  ],
+  "directors": [
+   "Christopher Nolan"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-79",
+  "list": "rec",
+  "added": 1797544703699,
+  "runtime": 113
+ },
+ {
+  "tmdbId": 989662,
+  "type": "movie",
+  "title": "A Different Man",
+  "year": 2024,
+  "genres": [
+   "Komedia",
+   "Dramat"
+  ],
+  "desc": "Aspirujący aktor Edward poddaje się radykalnemu zabiegowi medycznemu, który drastycznie zmienia jego wygląd. Ale jego nowa twarz marzeń szybko zamienia się w koszmar, gdy traci rolę, którą urodził się grać.",
+  "poster": "https://image.tmdb.org/t/p/w185/lZZKTEvo92u1J5pm7QoEA5yN3du.jpg",
+  "tmdb": 6.882,
+  "cast": [
+   "Sebastian Stan",
+   "Renate Reinsve",
+   "Adam Pearson",
+   "Miles G. Jackson",
+   "Patrick Wang"
+  ],
+  "directors": [
+   "Aaron Schimberg"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-80",
+  "list": "rec",
+  "added": 1797544703698,
+  "runtime": 112
+ },
+ {
+  "tmdbId": 325348,
+  "type": "movie",
+  "title": "Hardcore Henry",
+  "year": 2015,
+  "genres": [
+   "Akcja",
+   "Przygodowy",
+   "Sci-Fi"
+  ],
+  "desc": "Budzisz się, ale nic nie pamiętasz. Nie wiesz kim jesteś, ani jak tu się znalazłeś. Atrakcyjna kobieta twierdzi, że jest twoją żoną. Nieźle. Nie mija pięć minut, gdy padają pierwsze strzały. Ledwo uchodzisz z życiem, ale twoja żona ma mniej szczęścia. Zostaje uprowadzona. Szybko orientujesz się, że jesteś maszyną do zabijania. Jak się tego wszystkiego nauczyłeś? Kto cię szkolił? Kto teraz chce twojej śmierci? Musisz wykorzystać swoje zabójcze umiejętności, by poznać prawdę i ocalić kobietę swojego życia. O ile ona rzeczywiście jest tym za kogo się podaje. Komu możesz ufać? Sobie? Wkrótce się przekonasz. Jeśli przeżyjesz...  [opis dystrybutora dvd]",
+  "poster": "https://image.tmdb.org/t/p/w185/bJERZMz024pccfZY6D5k0D21YJ9.jpg",
+  "tmdb": 6.434,
+  "cast": [
+   "Andriej Diemientjew",
+   "Sharlto Copley",
+   "Daniła Kozłowski",
+   "Haley Bennett",
+   "Tim Roth"
+  ],
+  "directors": [
+   "Ilja Najszuller"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-82",
+  "list": "rec",
+  "added": 1797544703696,
+  "runtime": 97
+ },
+ {
+  "tmdbId": 404,
+  "type": "movie",
+  "title": "Prosta historia",
+  "year": 1999,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Alvin Straight jest starym człowiekiem wiodącym spokojne i ciche życie w małym prowincjonalnym miasteczku. Kiedy dowiaduje się, że jego brat, z którym przed wielu laty stracił kontakt, jest umierający, wyrusza w podróż. Na małym traktorku - kosiarce do trawy przemierza kilka Stanów, żeby pod koniec życia pogodzić się z bratem.",
+  "poster": "https://image.tmdb.org/t/p/w185/e7abp7WpxjiFMiDDItuPd0PgELy.jpg",
+  "tmdb": 7.744,
+  "cast": [
+   "Richard Farnsworth",
+   "Sissy Spacek",
+   "Jane Galloway Heitz",
+   "Joseph A. Carpenter",
+   "Donald Wiegert"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-83",
+  "list": "rec",
+  "added": 1797544703695,
+  "runtime": 112
+ },
+ {
+  "tmdbId": 793,
+  "type": "movie",
+  "title": "Blue Velvet",
+  "year": 1986,
+  "genres": [
+   "Tajemnica",
+   "Thriller",
+   "Kryminał"
+  ],
+  "desc": "Tom Beaumont dostaje zawału podczas podlewania trawnika. Jego syn Jeffrey, wracając ze szpitala znajduje odcięte ucho ludzkie, które przekazuje detektywowi Williamsowi. Jego córka, Sandy, opowiada chłopcu o pewnej piosenkarce klubu nocnego, której osoba wiąże się z dochodzeniem prowadzonym przez ojca. Zaintrygowany Jeffrey dostaje się podstępem do mieszkania Dorothy, ta odkrywa jego obecność i grożąc nożem zmusza go do erotycznych zabaw. To dopiero początek dziwnych zdarzeń... Główny bohater, Jeffrey, prowadząc na początku rutynowe śledztwo, odsłania coraz więcej tajemnic, aż w końcu odkrywa sam siebie. Ulokowany w pozornie sielankowej i prowincjonalnej scenerii film, opowiadający o inicjacji w świat seksu i zbrodni, zdumiewa siłą i wieloznacznością obrazu.",
+  "poster": "https://image.tmdb.org/t/p/w185/rdKOfOoihf5iY0Gl1UhrZf4lNzK.jpg",
+  "tmdb": 7.602,
+  "cast": [
+   "Isabella Rossellini",
+   "Kyle MacLachlan",
+   "Dennis Hopper",
+   "Laura Dern",
+   "Hope Lange"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-84",
+  "list": "rec",
+  "added": 1797544703694,
+  "runtime": 120
+ },
+ {
+  "tmdbId": 1018,
+  "type": "movie",
+  "title": "Mulholland Drive",
+  "year": 2001,
+  "genres": [
+   "Thriller",
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Bohaterkami są dwie kobiety, Rita i Betty. Pierwsza z nich traci pamięć w wypadku samochodowym, do którego doszło na jednej z ulic Hollywood, Mulholland Drive. Druga przybywa do Kalifornii w nadziei na zrobienie kariery filmowej. Rozpoczynają wspólną wędrówkę przez Los Angeles.",
+  "poster": "https://image.tmdb.org/t/p/w185/u2upKRGzXZD9193jevJgs1fdJu1.jpg",
+  "tmdb": 7.8,
+  "cast": [
+   "Naomi Watts",
+   "Laura Harring",
+   "Justin Theroux",
+   "Ann Miller",
+   "Mark Pellegrino"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-85",
+  "list": "rec",
+  "added": 1797544703693,
+  "runtime": 146
+ },
+ {
+  "tmdbId": 2832,
+  "type": "movie",
+  "title": "Tożsamość",
+  "year": 2003,
+  "genres": [
+   "Tajemnica",
+   "Thriller"
+  ],
+  "desc": "Co byś zrobił, gdyby okazało się, że jesteś tylko marionetką a kto inny pociąga za sznurki? Co byś zrobił, gdyby okazało się, że w życiu nie ma zbiegów okoliczności a wszystko jest z góry ustalone? W burzliwą, deszczową noc los styka ze sobą dziesięcioro obcych sobie ludzi: kierowcę lizmuzyny (John Cusack), gwiazdę telewizji lat 80-tych (Rebecca DeMornay), gliniarza (Ray Liotta), który eskortuje zabójcę (Jake Busey), dziewczynę na telefon (Amanda Peet), parę nowożeńców (Clea DuVall i William Lee Scott) i zmagającą się z kryzysem rodzinę (John C. McGinley, Leila Kenzie, Bret Loehr). Wszyscy szukają schronienia w położonym na uboczu motelu, który prowadzi nerwowy nocny stróż (John Hawkes). Ulga szybko przeradza się w strach, bo goście zaczynają ginąć jeden po drugim. Wkrótce zdają sobie sprawę, że jeśli chcą przeżyć, muszą poznać prawdę i odkryć, czemu znaleźli się w tym samym czasie w tym samym miejscu.",
+  "poster": "https://image.tmdb.org/t/p/w185/snF352UamkbRZSCTC1KX6xhHrwq.jpg",
+  "tmdb": 7.183,
+  "cast": [
+   "John Cusack",
+   "Ray Liotta",
+   "Amanda Peet",
+   "John Hawkes",
+   "Alfred Molina"
+  ],
+  "directors": [
+   "James Mangold"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-86",
+  "list": "rec",
+  "added": 1797544703692,
+  "runtime": 90
+ },
+ {
+  "tmdbId": 1933,
+  "type": "movie",
+  "title": "Inni",
+  "year": 2001,
+  "genres": [
+   "Horror",
+   "Tajemnica",
+   "Thriller"
+  ],
+  "desc": "Grace wraz z dziećmi mieszka w olbrzymim domu mieszczącym się na wyspie u wybrzeży Anglii. Mąż Grace przebywa na wojnie i rodzina z niepokojem oczekuje nie tylko jego powrotu, ale każdej wiadomości od niego. Dzieci Grace cierpią na poważną chorobę, która uniemożliwia im przebywanie na słońcu. W związku z tym ich życie na wyspie reguluje szereg zasad, których łamać nie wolno. Pewnego dnia jednak Grace zostaje zmuszona do przyjęcia na służbę kilku mieszkańców wyspy. Wraz z ich przybyciem w posiadłości zaczynają dziać się dziwne rzeczy.",
+  "poster": "https://image.tmdb.org/t/p/w185/chZFfu3Kr9Fh68tdfAVYfzMC6eM.jpg",
+  "tmdb": 7.621,
+  "cast": [
+   "Nicole Kidman",
+   "Alakina Mann",
+   "James Bentley",
+   "Fionnula Flanagan",
+   "Christopher Eccleston"
+  ],
+  "directors": [
+   "Alejandro Amenábar"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-87",
+  "list": "rec",
+  "added": 1797544703691,
+  "runtime": 101
+ },
+ {
+  "tmdbId": 38530,
+  "type": "movie",
+  "title": "Symetria",
+  "year": 2003,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Łukasz, bezrobotny absolwent geografii, zostaje niesłusznie aresztowany. Zarzuty są poważne: napad. Alibi Łukasza jest słabe, a podczas konfrontacji zostaje rozpoznany. Sytuacja staje się beznadziejna, kiedy kilka godzin później domniemana ofiara nagle umiera. Adwokat obiecuje zrobić, co w jego mocy, ale Łukasz trafia do aresztu. Musi odnaleźć się w świecie twardych, więziennych zasad. Wybiera celę \"grypsujących\"…",
+  "poster": "https://image.tmdb.org/t/p/w185/3jJAcF5eE1yBGwMHYRj9xmOkEte.jpg",
+  "tmdb": 7.319,
+  "cast": [
+   "Arkadiusz Detmer",
+   "Andrzej Chyra",
+   "Janusz Bukowski",
+   "Marcin Jędrzejewski",
+   "Mariusz Jakus"
+  ],
+  "directors": [
+   "Konrad Niewolski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-88",
+  "list": "rec",
+  "added": 1797544703690,
+  "runtime": 96
+ },
+ {
+  "tmdbId": 638,
+  "type": "movie",
+  "title": "Zagubiona autostrada",
+  "year": 1997,
+  "genres": [
+   "Dramat",
+   "Thriller",
+   "Tajemnica"
+  ],
+  "desc": "Fred Madison i jego żona Renee zaczynają otrzymywać tajemnicze kasety video, na których ktoś najpierw sfilmował ich dom od zewnątrz, a potem od wewnątrz oraz podczas ich snu. Na przyjęciu u przyjaciela Renne Fred poznaje dziwnego osobnika, który twierdzi, że w tej chwili znajduje się w jego domu. Na dowód każe mu do siebie zadzwonić. Od tej pory w życie Freda wkraczają dziwne, nie dające się wytłumaczyć zjawiska i sytuacje, aż w końcu bohater zostaje aresztowany pod zarzutem zamordowania swojej żony...",
+  "poster": "https://image.tmdb.org/t/p/w185/IfGigGaTdzt4bFETTusjbiBrbA.jpg",
+  "tmdb": 7.552,
+  "cast": [
+   "Patricia Arquette",
+   "Bill Pullman",
+   "Balthazar Getty",
+   "Robert Blake",
+   "Robert Loggia"
+  ],
+  "directors": [
+   "David Lynch"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-89",
+  "list": "rec",
+  "added": 1797544703689,
+  "runtime": 135
+ },
+ {
+  "tmdbId": 398173,
+  "type": "movie",
+  "title": "Dom, który zbudował Jack",
+  "year": 2018,
+  "genres": [
+   "Dramat",
+   "Horror",
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Tytułowy Jack (Matt Dillon), to nowa postać w popkulturowym klanie psychopatów, obok Kuby Rozpruwacza, Dextera czy Hannibala Lectera. Mistrz światowego kina pokazuje kilkanaście lat z życia seryjnego mordercy, piekielnie inteligentnego perfekcjonisty, pełnego sprzeczności, słabości i drobnych natręctw. Jack jest estetą, wielbicielem malarstwa, architektury, poezji i wycieczek na łono natury. Zabójca patrzy na swoje zbrodnie jak na mroczne dzieła sztuki. Jaki kształt nada swojej zbrodni doskonałej?  [opis dystrybutora dvd]",
+  "poster": "https://image.tmdb.org/t/p/w185/dGetIh8w2lnSzOEdFpDoT0j2Q9T.jpg",
+  "tmdb": 7.108,
+  "cast": [
+   "Matt Dillon",
+   "Bruno Ganz",
+   "Uma Thurman",
+   "Siobhan Fallon Hogan",
+   "Sofie Gråbøl"
+  ],
+  "directors": [
+   "Lars von Trier"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-90",
+  "list": "rec",
+  "added": 1797544703688,
+  "runtime": 152
+ },
+ {
+  "tmdbId": 10683,
+  "type": "movie",
+  "title": "Happiness",
+  "year": 1998,
+  "genres": [
+   "Komedia",
+   "Dramat"
+  ],
+  "desc": "Trzydziestoletnia kobieta, która wciąż mieszka z rodzicami, nawiązuje romans ze swoim uczniem.",
+  "poster": "https://image.tmdb.org/t/p/w185/rYfUcEV88Z3gENrfYTE6i8yBkDr.jpg",
+  "tmdb": 7.443,
+  "cast": [
+   "Jane Adams",
+   "Philip Seymour Hoffman",
+   "Dylan Baker",
+   "Lara Flynn Boyle",
+   "Cynthia Stevenson"
+  ],
+  "directors": [
+   "Todd Solondz"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-91",
+  "list": "rec",
+  "added": 1797544703687,
+  "runtime": 140
+ },
+ {
+  "tmdbId": 67217,
+  "type": "movie",
+  "title": "Znaki życia",
+  "year": 1968,
+  "genres": [
+   "Dramat",
+   "Wojenny"
+  ],
+  "desc": "Niemiecki żołnierz w czasie drugiej wojny światowej zostaje umieszczony na greckiej wyspie daleko od frontu. Ma tam wyleczyć się z ran. Bezczynność jednak prowadzi go do...",
+  "poster": "https://image.tmdb.org/t/p/w185/9j5sUu1aBnEuccARKFdWHJANqu9.jpg",
+  "tmdb": 6.63,
+  "cast": [
+   "Peter Brogle",
+   "Wolfgang Reichmann",
+   "Αθήνα Ζαχαροπούλου",
+   "Wolfgang von Ungern-Sternberg",
+   "Wolfgang Stumpf"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-92",
+  "list": "rec",
+  "added": 1797544703686,
+  "runtime": 91
+ },
+ {
+  "tmdbId": 11698,
+  "type": "movie",
+  "title": "Stroszek",
+  "year": 1977,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Zagubiony i nieradzący sobie z rzeczywistością Bruno Stroszek (Bruno S.) wychodzi z berlińskiego więzienia. Za murami czekają na niego prostytutka Eva (Eva Mattes) oraz ekscentryczny starszy sąsiad Scheitz (Clemens Scheitz). Cała trójka decyduje się na wspólny wyjazd do Ameryki. Wierzą, że w Wisconsin uda im się na nowo ułożyć swoje życie i spełnić marzenia. Niestety, szybko okazuje się, że Stany nie są ziemią obiecaną. Historia berlińskiego kloszarda, który nie radzi sobie z rzeczywistością. Bohater, w którego rolę wciela się odkryty przez reżysera charyzmatyczny naturszczyk Bruno S. (Zagadka Kaspara Hausera), stwarza sobie swój własny świat, co pozwala mu pozornie odseparować się od bolączek codzienności. [cinemax.pl]",
+  "poster": "https://image.tmdb.org/t/p/w185/1uSvTR2pKKGtzn8TOGRMz76FSpz.jpg",
+  "tmdb": 7.287,
+  "cast": [
+   "Bruno S.",
+   "Eva Mattes",
+   "Clemens Scheitz",
+   "Norbert Grupe",
+   "Burkhard Driest"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-93",
+  "list": "rec",
+  "added": 1797544703685,
+  "runtime": 108
+ },
+ {
+  "tmdbId": 288430,
+  "type": "movie",
+  "title": "In the Edges: The 'Grizzly Man' Session",
+  "year": 2005,
+  "genres": [
+   "Muzyczny",
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/gZrD5B5CmzVWit8ylvMBXSNuX2L.jpg",
+  "tmdb": 0,
+  "cast": [
+   "Joe Bini",
+   "Danielle DeGruttola",
+   "John Hanes",
+   "Werner Herzog",
+   "Henry Kaiser"
+  ],
+  "directors": [
+   "Erik Nelson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-94",
+  "list": "rec",
+  "added": 1797544703684,
+  "runtime": 54
+ },
+ {
+  "tmdbId": 549509,
+  "type": "movie",
+  "title": "The Brutalist",
+  "year": 2024,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Historia żydowskiego architekta László Tótha, który w 1947 roku wyemigrował z Węgier do Stanów Zjednoczonych. Zmuszony początkowo do ciężkiej pracy i życia w biedzie, wkrótce zdobywa kontrakt, który odmieni bieg kolejnych trzydziestu lat jego życia.",
+  "poster": "https://image.tmdb.org/t/p/w185/ev9eAFOgQJiWDJqogk2fswJYGpr.jpg",
+  "tmdb": 6.919,
+  "cast": [
+   "Adrien Brody",
+   "Felicity Jones",
+   "Guy Pearce",
+   "Joe Alwyn",
+   "Raffey Cassidy"
+  ],
+  "directors": [
+   "Brady Corbet"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-95",
+  "list": "rec",
+  "added": 1797544703683,
+  "runtime": 215
+ },
+ {
+  "tmdbId": 553,
+  "type": "movie",
+  "title": "Dogville",
+  "year": 2003,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Grace, uciekając przed gangsterami przybywa do odciętego od świata miasteczka w Górach Skalistych, Dogville. Za namową samozwańczego przewodniczącego miasteczka, Toma, społeczność Dogville zgadza się ukryć Grace. W zamian za to kobieta zgadza się dla nich pracować. Szybko przekonuje się jednak boleśnie, że w Dogville dobroć można różnie rozumieć.",
+  "poster": "https://image.tmdb.org/t/p/w185/v69UTm4agBDtrSfSYIP9DG5pmQ0.jpg",
+  "tmdb": 7.739,
+  "cast": [
+   "Nicole Kidman",
+   "Paul Bettany",
+   "John Hurt",
+   "Stellan Skarsgård",
+   "Philip Baker Hall"
+  ],
+  "directors": [
+   "Lars von Trier"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-96",
+  "list": "rec",
+  "added": 1797544703682,
+  "runtime": 178
+ },
+ {
+  "tmdbId": 16869,
+  "type": "movie",
+  "title": "Bękarty wojny",
+  "year": 2009,
+  "genres": [
+   "Dramat",
+   "Thriller",
+   "Wojenny"
+  ],
+  "desc": "Akcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako właścicielka kina, przyjmuje nową tożsamość. W innym miejscu w Europie, porucznik Aldo Raine organizuje grupę żydowskich żołnierzy, którzy mają dokonywać aktów zemsty. Do oddziału Raine'a dołącza niemiecka aktorka i agentka Bridget Von Hammersmark, której misją jest pozbawienie władzy przywódców Trzeciej Rzeszy. Losy tych ludzi zbiegają się pod kinowym afiszem, gdzie Shosanna przygotowuje własny plan zemsty...",
+  "poster": "https://image.tmdb.org/t/p/w185/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
+  "tmdb": 8.217,
+  "cast": [
+   "Brad Pitt",
+   "Mélanie Laurent",
+   "Christoph Waltz",
+   "Eli Roth",
+   "Michael Fassbender"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-97",
+  "list": "rec",
+  "added": 1797544703681,
+  "runtime": 153
+ },
+ {
+  "tmdbId": 311,
+  "type": "movie",
+  "title": "Dawno temu w Ameryce",
+  "year": 1984,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Lata 20. i 30. XX wieku. David i Max razem dorastali w żydowskim getcie w Nowym Jorku. Byli członkami gangu młodzieżowego, żyli z drobnych oszustw. Po latach przyjaciele kierują własną grupą przestępczą, mają wspólne fundusze, nad którymi pieczę sprawuje ich kompan Moe. Robią wielkie pieniądze na nielegalnym handlu alkoholem. Wraz z nadejściem końca prohibicji w 1933 roku gang przeżywa kryzys finansowy. Zgrana niegdyś paczka powoli się rozpada.",
+  "poster": "https://image.tmdb.org/t/p/w185/6Q9YO69pt9oxe1ygeMd2F4gjaGv.jpg",
+  "tmdb": 8.364,
+  "cast": [
+   "Robert De Niro",
+   "James Woods",
+   "Elizabeth McGovern",
+   "Joe Pesci",
+   "Burt Young"
+  ],
+  "directors": [
+   "Sergio Leone"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-98",
+  "list": "rec",
+  "added": 1797544703680,
+  "runtime": 229
+ },
+ {
+  "tmdbId": 1714,
+  "type": "movie",
+  "title": "451 stopni Fahrenheita",
+  "year": 1966,
+  "genres": [
+   "Dramat",
+   "Sci-Fi"
+  ],
+  "desc": "Bliżej nieokreślona przyszłość. Totalitarny rząd próbuje za wszelką cenę kontrolować społeczeństwo, tępiąc wszelkie przejawy wolności słowa. Narzędziem opresji jest straż pożarna, której podstawowym zadaniem jest palenie książek. Guy Montag, należący do straży mężczyzna, buntuje się przeciwko obowiązującemu prawu. Ciekawy tego, co kryją palone książki, zakochuje się w pięknej, młodej kobiecie, która należy do walczącego z reżimem podziemia.",
+  "poster": "https://image.tmdb.org/t/p/w185/k2CTpexoS9MO9lKVFfnzwVdJuM.jpg",
+  "tmdb": 7.109,
+  "cast": [
+   "Julie Christie",
+   "Oskar Werner",
+   "Cyril Cusack",
+   "Anton Diffring",
+   "Jeremy Spenser"
+  ],
+  "directors": [
+   "François Truffaut"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-99",
+  "list": "rec",
+  "added": 1797544703679,
+  "runtime": 113
+ },
+ {
+  "tmdbId": 466272,
+  "type": "movie",
+  "title": "Pewnego razu… w Hollywood",
+  "year": 2019,
+  "genres": [
+   "Komedia",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Pełna anegdot i elektryzujących dygresji historia aktora grającego w westernach, który próbuje wrócić na szczyt, oraz jego wiernego dublera. W tle czasy kontestacji, ruch hipisów, zmierzch epoki klasycznego Hollywoodu i złotej ery telewizji. Poza tym Steve McQueen, Bruce Lee, spaghetti westerny, a także piękna Sharon Tate i Roman Polański po wielkim sukcesie “Dziecka Rosemary”.",
+  "poster": "https://image.tmdb.org/t/p/w185/uqYoGbriYgNOKKAYSqnF3JndrMT.jpg",
+  "tmdb": 7.418,
+  "cast": [
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Margot Robbie",
+   "Emile Hirsch",
+   "Margaret Qualley"
+  ],
+  "directors": [
+   "Quentin Tarantino"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-100",
+  "list": "rec",
+  "added": 1797544703678,
+  "runtime": 162
+ },
+ {
+  "tmdbId": 687163,
+  "type": "movie",
+  "title": "Projekt Hail Mary",
+  "year": 2026,
+  "genres": [
+   "Sci-Fi",
+   "Przygodowy",
+   "Komedia"
+  ],
+  "desc": "Nauczyciel nauk ścisłych Ryland Grace budzi się na statku kosmicznym lata świetlne od domu, nie pamiętając, kim jest ani jak się tam znalazł. Gdy wraca mu pamięć, zaczyna odkrywać swoją misję: rozwiązać zagadkę tajemniczej substancji powodującej wygaśnięcie słońca. Musi wykorzystać swoją wiedzę naukową i niekonwencjonalne pomysły, aby ocalić wszystko na Ziemi przed zagładą, ale nieoczekiwana przyjaźń oznacza, że być może nie będzie musiał robić tego sam.",
+  "poster": "https://image.tmdb.org/t/p/w185/sQWgdoo3qM6dMLdpfXD804XZhwY.jpg",
+  "tmdb": 8.6,
+  "cast": [
+   "Ryan Gosling",
+   "Sandra Hüller",
+   "James Ortiz",
+   "Lionel Boyce",
+   "Milana Vayntrub"
+  ],
+  "directors": [
+   "Phil Lord",
+   "Christopher Miller"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-101",
+  "list": "rec",
+  "added": 1797544703677,
+  "runtime": 157
+ },
+ {
+  "tmdbId": 15,
+  "type": "movie",
+  "title": "Obywatel Kane",
+  "year": 1941,
+  "genres": [
+   "Tajemnica",
+   "Dramat"
+  ],
+  "desc": "Kiedy 76-letni Charles Foster Kane, magnat prasowy, na łożu śmierci wypowiada jedno, jedyne słowo, \"Różyczka\", wszyscy zgromadzeni w ogromnym zamku Kane'a Xanadu popadają w konsternację. Nawet przeprowadzona przez grupę dziennikarzy wnikliwa analiza kronik filmowych nie daje odpowiedzi na pytanie, co oznacza owa enigmatyczna \"Różyczka\". Ani w życiu publicznym Kane'a, ani jego życiu towarzyskim i zawodowym nie można znaleźć rozwiązania dręczącej wszystkich zagadki. Jeden z reporterów postanawia rozszyfrować znaczenie tego słowa.",
+  "poster": "https://image.tmdb.org/t/p/w185/vnBwC3FxtcaTJyOvLV4lDo8ElCr.jpg",
+  "tmdb": 7.963,
+  "cast": [
+   "Orson Welles",
+   "Joseph Cotten",
+   "Dorothy Comingore",
+   "Ray Collins",
+   "George Coulouris"
+  ],
+  "directors": [
+   "Orson Welles"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-102",
+  "list": "rec",
+  "added": 1797544703676,
+  "runtime": 119
+ },
+ {
+  "tmdbId": 7345,
+  "type": "movie",
+  "title": "Aż poleje się krew",
+  "year": 2007,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Biznes to wojna. I to taka, w której nie bierze się jeńców. Aby zgromadzić wielki majątek, trzeba być bezwzględnym i gotowym na wszystko. Takim właśnie człowiekiem był Daniel Plainview (Daniel Day-Lewis). Na przełomie XIX i XX wieku udało mu się odkryć złoża ropy naftowej w Nowym Meksyku. Umiejętnie inwestując kapitał, Plainview dorobił się całkiem pokaźnej fortuny. Sukces miał jednak swoją cenę - Daniel stał się potworem znienawidzonym przez wszystkich. Nie cofał się przed niczym, nawet jeśli w grę wchodził szantaż czy zabójstwo. W swoim dziele reżyser (Paul Thomas Anderson) pokazał brutalne narodziny wielkiego, amerykańskiego kapitału.",
+  "poster": "https://image.tmdb.org/t/p/w185/nYdMNzRN8YP410P2eg4chvayDHq.jpg",
+  "tmdb": 8.062,
+  "cast": [
+   "Daniel Day-Lewis",
+   "Paul Dano",
+   "Kevin J. O'Connor",
+   "Ciarán Hinds",
+   "Sydney McCallister"
+  ],
+  "directors": [
+   "Paul Thomas Anderson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-103",
+  "list": "rec",
+  "added": 1797544703675,
+  "runtime": 158
+ },
+ {
+  "tmdbId": 1054867,
+  "type": "movie",
+  "title": "Jedna bitwa po drugiej",
+  "year": 2025,
+  "genres": [
+   "Thriller",
+   "Kryminał",
+   "Komedia"
+  ],
+  "desc": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jego córka, Willa Ferguson, zostaje porwana, na jaw wychodzą nieoczekiwane sojusze, a pomocą służy mu dawny mentor - Sensei Sergio. Rewolucjoniści ponownie jednoczą siły, by ocalić Willę. Na drodze staną im jednak nie tylko bezwzględni przeciwnicy, lecz także groteskowy świat.",
+  "poster": "https://image.tmdb.org/t/p/w185/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+  "tmdb": 7.346,
+  "cast": [
+   "Leonardo DiCaprio",
+   "Sean Penn",
+   "Chase Infiniti",
+   "Benicio del Toro",
+   "Regina Hall"
+  ],
+  "directors": [
+   "Paul Thomas Anderson"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-104",
+  "list": "rec",
+  "added": 1797544703674,
+  "runtime": 162
+ },
+ {
+  "tmdbId": 21484,
+  "type": "movie",
+  "title": "Opętanie",
+  "year": 1981,
+  "genres": [
+   "Horror"
+  ],
+  "desc": "Po dłuższej nieobecności Marc  powraca do Berlina Zachodniego, gdzie ze zgrozą dowiaduje się od żony, Anny , że ta ma kochanka. Dodatkowo zaniepokojony jej dziwnym zachowaniem wynajmuje detektywa, który ma wyjaśnić sprawę. Okazuje się, że kochankiem Anny jest potwór, bardziej zwierzę niż człowiek. Anna zabija detektywa, to samo czyni z kolejnym, który poszukuje zaginionego kolegi. Marc sam idzie pod wskazany adres. Na miejscu postanawia ukryć ślady zbrodni.",
+  "poster": "https://image.tmdb.org/t/p/w185/A9bnRn05riOKWftvQlLKa2gl51n.jpg",
+  "tmdb": 7.312,
+  "cast": [
+   "Isabelle Adjani",
+   "Sam Neill",
+   "Margit Carstensen",
+   "Heinz Bennent",
+   "Johanna Hofer"
+  ],
+  "directors": [
+   "Andrzej Żuławski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-105",
+  "list": "rec",
+  "added": 1797544703673,
+  "runtime": 124
+ },
+ {
+  "tmdbId": 884,
+  "type": "movie",
+  "title": "Crash: Niebezpieczne pożądanie",
+  "year": 1996,
+  "genres": [
+   "Thriller",
+   "Dramat"
+  ],
+  "desc": "James Ballard powoduje wypadek samochodowy, dzięki któremu nawiązuje romans z atrakcyjną i tajemniczą Helen i wkracza w szokujący świat ludzi ogarniętych obsesją wypadków samochodowych. James odkrywa, że niebezpieczeństwo, zapach skóry, metalu i palonej gumy mają w sobie coś perwersyjnie erotycznego.",
+  "poster": "https://image.tmdb.org/t/p/w185/gpai5oUFyFGLHOCsYTvVMqlbY7A.jpg",
+  "tmdb": 6.479,
+  "cast": [
+   "James Spader",
+   "Holly Hunter",
+   "Elias Koteas",
+   "Deborah Kara Unger",
+   "Rosanna Arquette"
+  ],
+  "directors": [
+   "David Cronenberg"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-106",
+  "list": "rec",
+  "added": 1797544703672,
+  "runtime": 100
+ },
+ {
+  "tmdbId": 600,
+  "type": "movie",
+  "title": "Pełny magazynek",
+  "year": 1987,
+  "genres": [
+   "Dramat",
+   "Wojenny"
+  ],
+  "desc": "Epicka opowieść o oddziale marines wysłanym do Wietnamu. Wpierw poznajemy przyszłych żołnierzy jak odbywają szkolenie w specjalnym obozie. W drugiej części filmu akcja przenosi się do Wietnamu. Głównym bohaterem jest Joker, młody rekrut który pracuje jako korespondent wojenny i na własne oczy przekonuje się, czym naprawdę jest walka.",
+  "poster": "https://image.tmdb.org/t/p/w185/kMKyx1k8hWWscYFnPbnxxN4Eqo4.jpg",
+  "tmdb": 8.118,
+  "cast": [
+   "Matthew Modine",
+   "Adam Baldwin",
+   "Vincent D'Onofrio",
+   "R. Lee Ermey",
+   "Dorian Harewood"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-107",
+  "list": "rec",
+  "added": 1797544703671,
+  "runtime": 116
+ },
+ {
+  "tmdbId": 19373,
+  "type": "movie",
+  "title": "The Executioner's Song",
+  "year": 1982,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "film TV"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/32ymu9RHJ5shUuJI5fmY8LiMwr7.jpg",
+  "tmdb": 5.662,
+  "cast": [
+   "Tommy Lee Jones",
+   "Christine Lahti",
+   "Rosanna Arquette",
+   "Eli Wallach",
+   "Steven Keats"
+  ],
+  "directors": [
+   "Lawrence Schiller"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-108",
+  "list": "rec",
+  "added": 1797544703670,
+  "runtime": 135
+ },
+ {
+  "tmdbId": 45317,
+  "type": "movie",
+  "title": "Fighter",
+  "year": 2010,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Micky Ward jest bokserem wagi półśredniej, żyjącym z zamiatania ulic. Przegrał kilka ostatnich walk, ma problemy z byłą żoną, z matką-despotką, z gromadą rozhisteryzowanych sióstr, a przede wszystkim z Dicky’m - bratem i trenerem w jednej osobie. Kiedyś on także był utalentowanym bokserem, ma na swoim koncie spektakularny sukces, ale przez uzależnienie od narkotyków stacza się na samo dno. Micky ma dosyć porażek na każdym polu. Spotkanie z barmanką Charlene staje się punktem zwrotnym w jego życiu. Mając kogoś, kto go wspiera, odnajduje siłę do walki o mistrzowski tytuł.",
+  "poster": "https://image.tmdb.org/t/p/w185/xfsFerGhO1h6rLk8vwLgMyQ8WVJ.jpg",
+  "tmdb": 7.377,
+  "cast": [
+   "Mark Wahlberg",
+   "Christian Bale",
+   "Amy Adams",
+   "Melissa Leo",
+   "Mickey O'Keefe"
+  ],
+  "directors": [
+   "David O. Russell"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-109",
+  "list": "rec",
+  "added": 1797544703669,
+  "runtime": 114
+ },
+ {
+  "tmdbId": 77016,
+  "type": "movie",
+  "title": "Bogowie Ulicy",
+  "year": 2012,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Taylor i Zavala - dwaj młodzi policjanci, patrolują niespokojne ulice południowego Los Angeles. Trwa tutaj nieustająca wojna, każdy dzień może być ich ostatnim. Gangi nie znają litości, więc odpowiedź policji musi być równie twarda. Taylor i Zavala podczas rutynowego patrolu wpadają na trop makabrycznej zbrodni. Stoi za nią potężny gang narkotykowy, który wydaje na policjantów wyrok śmierci.",
+  "poster": "https://image.tmdb.org/t/p/w185/4QscABVeao55JaXdZNycGrY2qsl.jpg",
+  "tmdb": 7.365,
+  "cast": [
+   "Jake Gyllenhaal",
+   "Michael Peña",
+   "Natalie Martinez",
+   "Anna Kendrick",
+   "David Harbour"
+  ],
+  "directors": [
+   "David Ayer"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-110",
+  "list": "rec",
+  "added": 1797544703668,
+  "runtime": 109
+ },
+ {
+  "tmdbId": 146233,
+  "type": "movie",
+  "title": "Labirynt",
+  "year": 2013,
+  "genres": [
+   "Dramat",
+   "Thriller",
+   "Kryminał"
+  ],
+  "desc": "Jak daleko można się posunąć, by chronić swoją rodzinę? Keller Dover staje twarzą w twarz z najgorszym koszmarem, który może przytrafić się każdemu rodzicowi: jego sześcioletnia córka, Anna, zostaje porwana wraz ze swą koleżanką, Joy. Minuty mijają jak godziny, powstaje panika. Pierwszy trop prowadzi do samochodu, który zaparkowano na ulicy. Prowadzący śledztwo detektyw Loki aresztuje jego kierowcę, Alexa Jonesa, wkrótce musi go wypuścić z braku dowodów. Zdeterminowany Dover świadomy, że życie jego dziecka jest w niebezpieczeństwie bierze sprawy w swoje ręce. Do czego zdoła posunąć się zrozpaczony ojciec, by ochronić swoją rodzinę?",
+  "poster": "https://image.tmdb.org/t/p/w185/3XUDusNMvbubbKUx1qKh456MQd3.jpg",
+  "tmdb": 8.103,
+  "cast": [
+   "Hugh Jackman",
+   "Jake Gyllenhaal",
+   "Viola Davis",
+   "Maria Bello",
+   "Terrence Howard"
+  ],
+  "directors": [
+   "Denis Villeneuve"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-111",
+  "list": "rec",
+  "added": 1797544703667,
+  "runtime": 153
+ },
+ {
+  "tmdbId": 9464,
+  "type": "movie",
+  "title": "Oko w oko z życiem",
+  "year": 1998,
+  "genres": [
+   "Dramat",
+   "Romans",
+   "Komedia"
+  ],
+  "desc": "Billy Brown (Vincent Gallo) po odsiedzeniu wyroku wychodzi z więzienia. W drodze powrotnej do rodzinnego Buffalo uprowadza młodą dziewczynę - Laylę (Christina Ricci), która będąc nim zauroczona, postanawia udawać przed rodzicami chłopaka jego żonę. Dziewczyna szybko zyskuje sympatię niby-teściów, sprzedając im historyjkę o tym jak poznała Billy'ego w CIA, gdzie wspólnie pracowali. Wkrótce wychodzi na jaw, iż prawdziwym powodem powrotu Billy'ego w rodzinne strony jest chęć zemsty na rywalu z lat młodości, którego obwinia za swoje życiowe niepowodzenia.",
+  "poster": "https://image.tmdb.org/t/p/w185/fxzXFzbSGNA52NHQCMqQiwzMIQw.jpg",
+  "tmdb": 7.136,
+  "cast": [
+   "Vincent Gallo",
+   "Christina Ricci",
+   "Ben Gazzara",
+   "Anjelica Huston",
+   "Mickey Rourke"
+  ],
+  "directors": [
+   "Vincent Gallo"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-112",
+  "list": "rec",
+  "added": 1797544703666,
+  "runtime": 110
+ },
+ {
+  "tmdbId": 1241983,
+  "type": "movie",
+  "title": "Sny o pociągach",
+  "year": 2025,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Spokojny drwal doświadcza miłości i straty w przechodzącej monumentalne zmiany Ameryce początku XX wieku.",
+  "poster": "https://image.tmdb.org/t/p/w185/o7MfpFdNdsMdSqa7ZKnXcpD6zJe.jpg",
+  "tmdb": 7.318,
+  "cast": [
+   "Joel Edgerton",
+   "Felicity Jones",
+   "Nathaniel Arcand",
+   "Clifton Collins Jr.",
+   "John Diehl"
+  ],
+  "directors": [
+   "Clint Bentley"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-113",
+  "list": "rec",
+  "added": 1797544703665,
+  "runtime": 102
+ },
+ {
+  "tmdbId": 406,
+  "type": "movie",
+  "title": "Nienawiść",
+  "year": 1995,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "24 godziny z życia trójki przyjaciół. Żyd Vinz, Arab Saïd oraz Murzyn Hubert mieszkają w jednym z blokowisk na paryskim przedmieściu. Jak większość mieszkańców tej dzielnicy, są bezrobotni, pozbawieni perspektyw i nadziei na lepsze jutro. Nuda i bezczynność często kończą się łamaniem prawa oraz potyczkami z policją. Kiedy chłopcy dowiadują się, że stróże prawa dotkliwie pobili ich kolegę, młodego Araba, postanawiają się zemścić. Nakręca się spirala przemocy. Chęć odwetu prowadzi do tragicznego epilogu.",
+  "poster": "https://image.tmdb.org/t/p/w185/c1rh2XqyZyfw21oHmOl3GetrI2i.jpg",
+  "tmdb": 8.095,
+  "cast": [
+   "Vincent Cassel",
+   "Hubert Koundé",
+   "Saïd Taghmaoui",
+   "Abdel Ahmed Ghili",
+   "Solo"
+  ],
+  "directors": [
+   "Mathieu Kassovitz"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-114",
+  "list": "rec",
+  "added": 1797544703664,
+  "runtime": 98
+ },
+ {
+  "tmdbId": 1398,
+  "type": "movie",
+  "title": "Stalker",
+  "year": 1979,
+  "genres": [
+   "Sci-Fi",
+   "Dramat"
+  ],
+  "desc": "W małej, rosyjskiej miejscowości, miało kiedyś miejsce lądowanie kosmitów. Kosmici już się wynieśli - po ich lądowaniu powstał obszar, zwany Strefą, obszar, który rządzi się własnymi prawami, każdy może do niego wejść, ale nie każdy zdoła go opuścić. Po Strefie oprowadzają ludzi Stalkerzy. Jeden z nich ma za zadanie wprowadzić do strefy dwóch ludzi - Pisarza i Profesora. Pragną oni dotrzeć do tajemniczego miejsca, istniejącego w samym środku Strefy, gdzie człowiek może spełnić swoje najskrytsze marzenia. Wędrówka jednak może okazać się arcytrudna...",
+  "poster": "https://image.tmdb.org/t/p/w185/9OJ9Tb3xwYZHNee6cNRGCCnXMuW.jpg",
+  "tmdb": 8.073,
+  "cast": [
+   "Alisa Frejndlich",
+   "Александр Кайдановский",
+   "Anatolij Sołonicyn",
+   "Микола Гринько",
+   "Наталья Абрамова"
+  ],
+  "directors": [
+   "Andriej Tarkowski"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-115",
+  "list": "rec",
+  "added": 1797544703663,
+  "runtime": 162
+ },
+ {
+  "tmdbId": 27324,
+  "type": "movie",
+  "title": "Puls",
+  "year": 2001,
+  "genres": [
+   "Horror",
+   "Thriller",
+   "Tajemnica"
+  ],
+  "desc": "Film rozpoczyna się dość niezwykle. Jeden z pracowników firmy ogrodniczej nie pojawił się od paru dni w pracy. Do jego mieszkania postanawia zajrzeć jego koleżanka z pracy. Zastaje go w mieszkaniu i zabiera z jego komputera pewną dyskietką z danymi. Jednak kiedy znowu przychodzi do pokoju. Okazuje się, że jej kolega zniknął. Zamiast tego na ścianie jest dziwna, czarna plama w kształcie człowieka...",
+  "poster": "https://image.tmdb.org/t/p/w185/talt2heBA5jty9jfcMvuQcOEsEC.jpg",
+  "tmdb": 6.709,
+  "cast": [
+   "加藤晴彦",
+   "麻生久美子",
+   "Koyuki",
+   "有坂来瞳",
+   "松尾政寿"
+  ],
+  "directors": [
+   "黒沢清"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-117",
+  "list": "rec",
+  "added": 1797544703661,
+  "runtime": 119
+ },
+ {
+  "tmdbId": 935,
+  "type": "movie",
+  "title": "Doktor Strangelove, lub jak przestałem się martwić i pokochałem bombę",
+  "year": 1964,
+  "genres": [
+   "Komedia",
+   "Wojenny"
+  ],
+  "desc": "Klasyczna czarna komedia Stanleya Kubricka o grupie wojskowych, którzy planują nuklearną apokalipsę, wydaje się dziś bardziej aktualna niż kiedykolwiek. Korzystając z politycznego zamieszania dwaj psychopatyczni generałowie - komandor amerykańskich sił zbrojnych Jack D. Ripper i szef sztabu \"Buck\" Turgidson - zawiązują szatański spisek, którego celem ma być atak nuklearny na strategiczne cele Rosjan. Mózgiem intrygi jest Dr Strangelove, przykuty do wózka inwalidzkiego szalony naukowiec, który snuje przedziwne teorie dotyczące przyszłości rodzaju ludzkiego. Szaleńców starają się powstrzymać prezydent Stanów Zjednoczonych i generał Mandrake, ale ich wysiłki spełzają na niczym. \"Dr Strangelove\", który na trwałe wszedł do klasyki światowego kina, w równym stopniu bawi, co przeraża.",
+  "poster": "https://image.tmdb.org/t/p/w185/9qA4LQIeCt3UWunufJsvSVsAETq.jpg",
+  "tmdb": 8.119,
+  "cast": [
+   "Peter Sellers",
+   "George C. Scott",
+   "Sterling Hayden",
+   "Keenan Wynn",
+   "Slim Pickens"
+  ],
+  "directors": [
+   "Stanley Kubrick"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-118",
+  "list": "rec",
+  "added": 1797544703660,
+  "runtime": 95
+ },
+ {
+  "tmdbId": 340666,
+  "type": "movie",
+  "title": "Zwierzęta nocy",
+  "year": 2016,
+  "genres": [
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "Przed piętnastoma laty Susan Morrow opuściła męża, Walkera, ambitnego pisarza w wiecznym kryzysie twórczym. Dziś Susan jest właścicielką galerii i szczęśliwą małżonką innego mężczyzny. Któregoś dnia otrzymuje od Walkera rękopis jego pierwszej książki, brutalnego thrillera, który Susan interpretuje jako symboliczną zemstę za rozstanie. Poznajemy koleje losu Tony’ego Hastingsa (Jake Gyllenhaal), profesora matematyki, i jego rodziny. Hipnotyczna, tajemnicza, przerażająca treść książki sprawia, że Susan z trudem rozpoznaje rzeczywistość, w której się znajduje. Oba plany (realne życie i fabuła książki) mieszają się, zamazują, przeplatają. Mroczna historia z kart powieści zmusza Susan do zmierzenia się z ciemnością, jaka kryje się w jej sercu i przeszłości…",
+  "poster": "https://image.tmdb.org/t/p/w185/fAE0UTVbw47o15UPD5wjIi0H3Tk.jpg",
+  "tmdb": 7.395,
+  "cast": [
+   "Amy Adams",
+   "Jake Gyllenhaal",
+   "Michael Shannon",
+   "Aaron Taylor-Johnson",
+   "Isla Fisher"
+  ],
+  "directors": [
+   "Tom Ford"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-119",
+  "list": "rec",
+  "added": 1797544703659,
+  "runtime": 115
+ },
+ {
+  "tmdbId": 78,
+  "type": "movie",
+  "title": "Łowca androidów",
+  "year": 1982,
+  "genres": [
+   "Sci-Fi",
+   "Dramat",
+   "Thriller"
+  ],
+  "desc": "\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskiej kolonii, Replikanci nie mogli przebywać legalnie na Ziemi. Są oni owładnięci panicznym strachem przed nieuchronną śmiercią i za wszelką cenę starają się dotrzeć do ich konstruktorów - jedynych ludzi mogących przedłużyć ich życie. Replikanci zostali bowiem zabezpieczeni przed długotrwałym życiem ze względu na rozwijające się w nich uczucia. Specjalny oddział policji - tytułowi \"Łowcy Androidów\" - są detektywami, którzy mają za zadanie odnaleźć i wyeliminować zbiegłych androidów. Akcja rozgrywa się w Los Angeles w 2019 roku gdy jeden z najlepszych Łowców zostaje ranny podczas wykonywania testu Voigta-Kampffa na jednym z androidów i właśnie Deckard przejmuje jego zadanie - wyeliminowanie zbiegłych androidów typu Nexus-6.",
+  "poster": "https://image.tmdb.org/t/p/w185/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
+  "tmdb": 7.935,
+  "cast": [
+   "Harrison Ford",
+   "Rutger Hauer",
+   "Sean Young",
+   "Edward James Olmos",
+   "M. Emmet Walsh"
+  ],
+  "directors": [
+   "Ridley Scott"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-120",
+  "list": "rec",
+  "added": 1797544703658,
+  "runtime": 117
+ },
+ {
+  "tmdbId": 152601,
+  "type": "movie",
+  "title": "Ona",
+  "year": 2013,
+  "genres": [
+   "Romans",
+   "Sci-Fi",
+   "Dramat"
+  ],
+  "desc": "Film rozgrywa się w Los Angeles, w niedalekiej przyszłości. Theodore Twombly to pełen kompleksów, samotny, wrażliwy mężczyzna, który zarabia na życie pisząc wzruszające, osobiste listy do innych ludzi. U załamanego po zakończeniu długoletniego związku, zainteresowanie budzi nowy, zaawansowany system operacyjny, który obiecuje, jako obdarzony samodoskonalącą się inteligencją, intuicyjnie dostosowywać się do potrzeb indywidualnego użytkownika. Po uruchomieniu systemu Theodore jest zachwycony, gdy poznaje „Samanthę\", ciepły, kobiecy głos, który zdaje się należeć do szalenie wrażliwej, wnikliwej i zaskakująco zabawnej „osoby\". W miarę, jak jej potrzeby i pragnienia rosną, równocześnie z jego własnymi, ich przyjaźń pogłębia się i przeradza w miłość.",
+  "poster": "https://image.tmdb.org/t/p/w185/wM1O2jlApB8M4GJ9TjomtJdRKDy.jpg",
+  "tmdb": 7.832,
+  "cast": [
+   "Joaquin Phoenix",
+   "Scarlett Johansson",
+   "Lynn Adrianna",
+   "Lisa Renee Pitts",
+   "Gabe Gomez"
+  ],
+  "directors": [
+   "Spike Jonze"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-121",
+  "list": "rec",
+  "added": 1797544703657,
+  "runtime": 126
+ },
+ {
+  "tmdbId": 14359,
+  "type": "movie",
+  "title": "Wątpliwość",
+  "year": 2008,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Katolicka szkoła na Bronxie w 1964 roku. Charyzmatyczny ksiądz Flynn usiłuje złagodzić panujące w szkole obyczaje. Robi to wbrew kierującej szkołą zakonnicy – siostrze Aloysius Beauvier, która wierzy jedynie w surową dyscyplinę. Kiedy do szkoły zostaje przyjęty pierwszy czarnoskóry uczeń, a jedna z sióstr zauważa, że ojciec Flynn poświęca mu więcej uwagi niż innym dzieciom, siostra Beauvier rozpoczyna prawdziwą krucjatę, która ma na celu usunięcie księdza ze szkoły. Bez żadnych dowodów, jedynie polegając na własnym przeczuciu, zakonnica podejmuje walkę. Czy ma rację? Czy wolno jej na podstawie niejasnych odczuć oskarżać drugiego człowieka? Czy poznamy w końcu prawdę?",
+  "poster": "https://image.tmdb.org/t/p/w185/9lypT2ghNuUPYVJf66oe4fKvUqI.jpg",
+  "tmdb": 7.206,
+  "cast": [
+   "Meryl Streep",
+   "Philip Seymour Hoffman",
+   "Amy Adams",
+   "Viola Davis",
+   "Alice Drummond"
+  ],
+  "directors": [
+   "John Patrick Shanley"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-122",
+  "list": "rec",
+  "added": 1797544703656,
+  "runtime": 104
+ },
+ {
+  "tmdbId": 1538,
+  "type": "movie",
+  "title": "Zakładnik",
+  "year": 2004,
+  "genres": [
+   "Dramat",
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Vincent jest zimnym, wyrachowanym płatnym mordercą, prowadzącym swoją grę. Max jest taksówkarzem o wielkich ambicjach i małych szansach. Tej fatalnej nocy Max ma zawieźć Vincenta na kolejna robotę - jedna noc, pięć postojów, pięć strzałów i ucieczka. Dwaj mężczyźni o krańcowo odmiennych życiorysach, połączeni wbrew woli - żaden z nich nie będzie już taki sam. Ta noc zmieni wszystko...",
+  "poster": "https://image.tmdb.org/t/p/w185/nsEbNRaAVa3L6J4FFGMwt0qnUuO.jpg",
+  "tmdb": 7.254,
+  "cast": [
+   "Tom Cruise",
+   "Jamie Foxx",
+   "Jada Pinkett Smith",
+   "Mark Ruffalo",
+   "Peter Berg"
+  ],
+  "directors": [
+   "Michael Mann"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-123",
+  "list": "rec",
+  "added": 1797544703655,
+  "runtime": 120
+ },
+ {
+  "tmdbId": 107,
+  "type": "movie",
+  "title": "Przekręt",
+  "year": 2000,
+  "genres": [
+   "Kryminał",
+   "Komedia"
+  ],
+  "desc": "Złodziej i kurier brylantów Franky \"Cztery Palce\" leci do Nowego Jorku, by dostarczyć bezcenny diament jednemu z szefów tamtejszej mafii, Aviemu. Po drodze zatrzymuje się w Londynie, gdzie pada ofiarą oszustów, którzy kradną diament. Na wieść o kłopotach Frankyego, Avi wpada w szał i wraz ze swoimi gorylami wyrusza do Londynu. Po przybyciu na miejsce wynajmuje owianego aurą legendy Tonyego zwanego \"Kulozębym\" każąc mu odnaleźć diament. Gdy prawda wyjdzie na jaw, rozpęta się prawdziwe piekło...",
+  "poster": "https://image.tmdb.org/t/p/w185/xmdTvO1TcRDsIVW9VyhcSEo4gCG.jpg",
+  "tmdb": 7.83,
+  "cast": [
+   "Jason Statham",
+   "Alan Ford",
+   "Stephen Graham",
+   "Brad Pitt",
+   "Dennis Farina"
+  ],
+  "directors": [
+   "Guy Ritchie"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-124",
+  "list": "rec",
+  "added": 1797544703654,
+  "runtime": 103
+ },
+ {
+  "tmdbId": 100,
+  "type": "movie",
+  "title": "Porachunki",
+  "year": 1998,
+  "genres": [
+   "Komedia",
+   "Kryminał"
+  ],
+  "desc": "Eddy jest karcianym mistrzem - dla niego karty są praktycznie prześwitujące. Nie istnieje taki ich układ, którego nie odczytałby z twarzy przeciwnika. Pewny swoich zdolności postanawia wziąć udział w rozgrywce o wysokie pieniądze u znanego z brudnych interesów i prowadzenia pornobiznesu Harry'ego \"Hatcheta\" Lonsdale'a. W efekcie nie dość, że traci swoje oszczędności, to zadłuża się jeszcze u gangstera na kolejne 500 000 funtów, które musi zwrócić w ciągu tygodnia. W odzyskaniu pieniędzy pomagają Eddy'emu trzej kumple - Tom, Soap oraz Bacon. Grupa mężczyzn, podsłuchawszy rozmowę swoich sąsiadów spod ciemnej gwiazdy, opracowuje przewrotny plan zdobycia tej kwoty.",
+  "poster": "https://image.tmdb.org/t/p/w185/9OICBVEs6SDPJS7fP1iDaBcvja4.jpg",
+  "tmdb": 8.087,
+  "cast": [
+   "Vinnie Jones",
+   "Jason Flemyng",
+   "Dexter Fletcher",
+   "Nick Moran",
+   "Jason Statham"
+  ],
+  "directors": [
+   "Guy Ritchie"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-125",
+  "list": "rec",
+  "added": 1797544703653,
+  "runtime": 105
+ },
+ {
+  "tmdbId": 1213,
+  "type": "movie",
+  "title": "Utalentowany pan Ripley",
+  "year": 1999,
+  "genres": [
+   "Thriller",
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Niezamożny, samotny młody człowiek Tom Ripley pewnego dnia otrzymuje propozycję, która odmieni jego życie. Na zlecenie bogatego biznesmena jedzie do Włoch, by sprowadzić stamtąd jego marnotrawnego syna Dickiego, który prowadzi życie playboya, trwoniąc majątek ojca. Tom początkowo zdecydowany wypełnić misję, zmienia zdanie gdy poznaje Dickiego i jego piękną dziewczynę Marge. Zafascynowany ich luksusowym stylem życia, postanawia zająć miejsce Dickiego. Opętany swym szalonym pragnieniem rozpoczyna podstępną grę oszustw i kłamstw, nie cofając się nawet przed morderstwem. Ale czy rzeczywiście: \"Lepiej być kimś na niby, niż nikim naprawdę?\".",
+  "poster": "https://image.tmdb.org/t/p/w185/6ojHgqtIR41O2qLKa7LFUVj0cZa.jpg",
+  "tmdb": 7.204,
+  "cast": [
+   "Matt Damon",
+   "Gwyneth Paltrow",
+   "Jude Law",
+   "Cate Blanchett",
+   "Philip Seymour Hoffman"
+  ],
+  "directors": [
+   "Anthony Minghella"
+  ],
+  "filmweb": "",
+  "id": "1797544703778-126",
+  "list": "rec",
+  "added": 1797544703652,
+  "runtime": 139
+ },
+ {
+  "tmdbId": 1232493,
+  "type": "movie",
+  "title": "Nie chcemy innej ziemi",
+  "year": 2024,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "Izraelsko-palestyński kolektyw twórców, dziennikarzy, aktywistów i filmowców układa w opowieść wieloletnie zmagania mieszkańców Masafer Yatta o zachowanie swojej ziemi przed wojskiem i osadnikami z Izraela. Film jest wyrazem twórczego oporu wobec polityki, w ramach której spychacze niszczą domy, a ich mieszkańcy są z nich wypędzani, próżno szukając sprawiedliwości w sądowej sali. Pomiędzy młodymi twórcami filmu wyraźnie rysuje się jeszcze jedna asymetria: palestyński aktywista Basel jest prześladowany i szpiegowany, Yuval - izraelski dziennikarz śledczy - może bez przeszkód poruszać się po kraju.",
+  "poster": "https://image.tmdb.org/t/p/w185/ekkFYtKUwdyqgdPijtq13M1C6gL.jpg",
+  "tmdb": 8,
+  "cast": [
+   "باسل عدرا",
+   "Yuval Abraham",
+   "Farisa Abu Aram",
+   "Nasser Adra",
+   "Harun Abu Aram"
+  ],
+  "directors": [
+   "باسل عدرا",
+   "حمدان بلال",
+   "Yuval Abraham",
+   "רחל שור"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-0",
+  "list": "watch",
+  "added": 1797594480990,
+  "runtime": 92
+ },
+ {
+  "tmdbId": 1417,
+  "type": "movie",
+  "title": "Labirynt fauna",
+  "year": 2006,
+  "genres": [
+   "Fantasy",
+   "Dramat",
+   "Wojenny"
+  ],
+  "desc": "Mała Ofelia przybywa do domu nowego męża jej matki, kapitana Vidala. Dziewczynce trudno znieść surowość ojczyma. Przez przypadek Ofelia odkrywa w ogrodzie tajemniczy labirynt. Tam spotka Fauna, baśniowego stwora, który rozpozna w niej księżniczkę magicznej krainy, której grozi zagłada. Przed dziewczynką stoją jednak 3 mordercze zadania, które sprawdzą jej nieśmiertelność. Z czasem okrucieństwo zapanuje nad całym rzeczywistym światem.",
+  "poster": "https://image.tmdb.org/t/p/w185/7iYVYtSIUHnH4FN2x5TzgOFFVHC.jpg",
+  "tmdb": 7.77,
+  "cast": [
+   "Ivana Baquero",
+   "Sergi López",
+   "Maribel Verdú",
+   "Doug Jones",
+   "Ariadna Gil"
+  ],
+  "directors": [
+   "Guillermo del Toro"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-2",
+  "list": "watch",
+  "added": 1797594480988,
+  "runtime": 118
+ },
+ {
+  "tmdbId": 4202,
+  "type": "movie",
+  "title": "Danton",
+  "year": 1983,
+  "genres": [
+   "Dramat",
+   "Historyczny"
+  ],
+  "desc": "W rewolucyjnej Francji szaleje terror. Na posiedzeniu Komitetu Ocalenia Publicznego Billaud Varenne oskarża Dantona i jego przyjaciół o działalność kontrrewolucyjną. Robespierre nie zgadza się wprawdzie na sądzenie Dantona, ale inni członkowie Komitetu przytaczają wciąż nowe argumenty przeciwko niemu. Jednocześnie dochodzi do konfiskaty redagowanej przez Desmoulinsa gazety dantonistów \"Vieux Cordelier\". Wkrótce Danton otrzymuje poufne ostrzeżenie, że rząd nosi się z zamiarem aresztowania go. [filmweb.pl]",
+  "poster": "https://image.tmdb.org/t/p/w185/o6pJk815sEJxZW2S5FkCCvUkBGz.jpg",
+  "tmdb": 6.876,
+  "cast": [
+   "Gérard Depardieu",
+   "Wojciech Pszoniak",
+   "Patrice Chéreau",
+   "Angela Winkler",
+   "Roland Blanche"
+  ],
+  "directors": [
+   "Andrzej Wajda"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-3",
+  "list": "watch",
+  "added": 1797594480987,
+  "runtime": 136
+ },
+ {
+  "tmdbId": 15319,
+  "type": "movie",
+  "title": "Po deszczu",
+  "year": 2000,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Pada deszcz. Grupa podróżników, nie mogąc przebyć wezbranej rzeki, zebrała się w małej wiejskiej oberży. Jest wśród nich ubogi ronin - Ihei Misawa. Towarzyszy mu żona. Sensem jej życia jest miłość do męża. On natomiast żyje by nieść pomoc bliźnim.",
+  "poster": "https://image.tmdb.org/t/p/w185/BuZw41R2OgC8EcS9aOykHUR2Wd.jpg",
+  "tmdb": 7.369,
+  "cast": [
+   "Akira Terao",
+   "Yoshiko Miyazaki",
+   "Shirō Mifune",
+   "Hisashi Igawa",
+   "Hidetaka Yoshioka"
+  ],
+  "directors": [
+   "Takashi Koizumi"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-4",
+  "list": "watch",
+  "added": 1797594480986,
+  "runtime": 91
+ },
+ {
+  "tmdbId": 83193,
+  "type": "movie",
+  "title": "Lokis: Rękopis profesora Wittembacha",
+  "year": 1970,
+  "genres": [
+   "Fantasy",
+   "Horror",
+   "Historyczny"
+  ],
+  "desc": "Lokis to opowieść o niesamowitych wydarzeniach w pałacu tajemniczego hrabiego, utrzymana w konwencji filmu grozy. Pastor Wittembach - lingwista i etnograf - wyrusza na Litwę i Żmudź w poszukiwaniu śladów starego piśmiennictwa sakralnego. Trafia do pałacu hrabiego Michała Szemiota, w którym poznaje mroczne tajemnice rodziny.",
+  "poster": "https://image.tmdb.org/t/p/w185/5eUBLTVgqZCAsuqiLVMUbXb5aNd.jpg",
+  "tmdb": 6.4,
+  "cast": [
+   "Józef Duriasz",
+   "Edmund Fetting",
+   "Gustaw Lutkiewicz",
+   "Małgorzata Braunek",
+   "Zofia Mrozowska"
+  ],
+  "directors": [
+   "Janusz Majewski"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-5",
+  "list": "watch",
+  "added": 1797594480985,
+  "runtime": 100
+ },
+ {
+  "tmdbId": 6404,
+  "type": "movie",
+  "title": "Nosferatu wampir",
+  "year": 1979,
+  "genres": [
+   "Dramat",
+   "Horror"
+  ],
+  "desc": "Jonatham Harker otrzymuje list od hrabiego Draculi z Transylwanii z prośbą o jak najszybszy przyjazd. Jego żona Lucy, mając złe przeczucia, początkowo nie zgadza się na wyjazd, jednak w końcu ulega... Wbrew pozorom to nie strach stanowi motyw przewodni filmu lecz samotność. Wampir jest na wskroś ludzki; pragnie miłości i zrozumienia. Film jest zarówno ekranizacją powieści Dracula Brama Stokera jak i remakiem filmu z roku 1922, Nosferatu – symfonia grozy.",
+  "poster": "https://image.tmdb.org/t/p/w185/wzIVNEAEkv7bvT0nAmBnxyDIGKl.jpg",
+  "tmdb": 7.271,
+  "cast": [
+   "Klaus Kinski",
+   "Isabelle Adjani",
+   "Bruno Ganz",
+   "Roland Topor",
+   "Walter Ladengast"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-6",
+  "list": "watch",
+  "added": 1797594480984,
+  "runtime": 107
+ },
+ {
+  "tmdbId": 27072,
+  "type": "movie",
+  "title": "Na Srebrnym Globie",
+  "year": 1989,
+  "genres": [
+   "Sci-Fi",
+   "Dramat"
+  ],
+  "desc": "Na jakiejś planecie . . . Jeździec przywozi kosmonautom tajemniczy przedmiot, który spadł z nieba. Rozpoznają oni system przekaźnikowy sprzed kilkudziesięciu lat. Schodzą do starej hali komputerów, gdzie odczytują wideo-pamiętnik rozpoczynający się lotem kabiny kosmicznej i rozbiciem się w górach jakiejś planety.",
+  "poster": "https://image.tmdb.org/t/p/w185/r2Mj0Kbpe00y3csBcRJCZ9VFVbn.jpg",
+  "tmdb": 7.604,
+  "cast": [
+   "Andrzej Seweryn",
+   "Michał Bajor",
+   "Jerzy Trela",
+   "Grażyna Dyląg",
+   "Maria Pakulnis"
+  ],
+  "directors": [
+   "Andrzej Żuławski"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-7",
+  "list": "watch",
+  "added": 1797594480983,
+  "runtime": 165
+ },
+ {
+  "tmdbId": 11237,
+  "type": "movie",
+  "title": "Anakondy - Polowanie na Krwawą Orchideę",
+  "year": 2004,
+  "genres": [
+   "Przygodowy",
+   "Horror",
+   "Thriller"
+  ],
+  "desc": "W niebezpiecznej i niedostępnej dżungli wyspy Borneo rośnie wyjątkowy kwiat, zwany \"krwawą orchideą\". Dzięki swojemu tajemniczemu składowi chemicznemu, ma on szczególne właściwości – zapewnia bowiem ludziom wieczną młodość. Nic zatem dziwnego, że zdobycie cudownej orchidei jest pokusą nie do odparcia. Ulega jej także grupa naukowców-farmakologów, spragnionych sławy i majątku. Elitą dowodzą doktor Jack Byron i Gordon Mitchell. Jednak dotarcie do najmroczniejszego zakątku tropików ostatecznie okazuje się nie być fascynującą przygodą, lecz walką o przeżycie, ponieważ aby zerwać tę niezwykłą orchideę, trzeba najpierw pokonać jej niebezpiecznego, potężnego strażnika – gigantyczną anakondę.",
+  "poster": "https://image.tmdb.org/t/p/w185/9iwva2NWmMBNFYPKSKthlsFvjWc.jpg",
+  "tmdb": 5.509,
+  "cast": [
+   "Johnny Messner",
+   "KaDee Strickland",
+   "Matthew Marsden",
+   "Eugene Byrd",
+   "Salli Richardson-Whitfield"
+  ],
+  "directors": [
+   "Dwight H. Little"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-8",
+  "list": "watch",
+  "added": 1797594480982,
+  "runtime": 96
+ },
+ {
+  "tmdbId": 19,
+  "type": "movie",
+  "title": "Metropolis",
+  "year": 1927,
+  "genres": [
+   "Dramat",
+   "Sci-Fi"
+  ],
+  "desc": "Przyszłość. Ludzie są podzieleni na dwie grupy: myślicieli, którzy stwarzają plany (ale nie wiedzą jak wszystko działa), oraz robotników, którzy wytwarzają (ale nie mają żadnej wizji). Są od siebie kompletnie odseparowani, ale razem tworzą jednak całość. Jeden człowiek z grupy myślicieli ośmiela się odwiedzić podziemia, gdzie robotnicy wykonują trudną pracę. Jest bardzo zdziwiony tym, co zobaczył...",
+  "poster": "https://image.tmdb.org/t/p/w185/vODOVn29fr0nLF9MVfpfKDcxuXF.jpg",
+  "tmdb": 8.084,
+  "cast": [
+   "Gustav Fröhlich",
+   "Brigitte Helm",
+   "Alfred Abel",
+   "Rudolf Klein-Rogge",
+   "Theodor Loos"
+  ],
+  "directors": [
+   "Fritz Lang"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-9",
+  "list": "watch",
+  "added": 1797594480981,
+  "runtime": 153
+ },
+ {
+  "tmdbId": 246741,
+  "type": "movie",
+  "title": "Co robimy w ukryciu",
+  "year": 2014,
+  "genres": [
+   "Komedia",
+   "Horror"
+  ],
+  "desc": "Viago (379 l.), Deacon (183 l.), Vladislav (862 l.) i Petyr (8000 l.) mieszkają razem na przedmieściach współczesnego Wellington w Nowej Zelandii. Ich życie rozpoczyna się dopiero po zmroku, kiedy to opuszczają trumny i legowiska, by stawić czoła codzienności, która również dla wampirów bywa niełatwa. Nieśmiertelność i pragnienie świeżej ludzkiej krwi już dawno przestały być ich głównym zmartwieniem, bo współczesność stawia przed nimi nowe wyzwania. Grupa filmowców towarzyszy im podczas codziennych obowiązków, drobnych kłótni czy nocnych wyjść na miasto, które z błyskotliwym humorem uświadamiają nam, że choć ich serca przestały bić wieki temu, wciąż żywią gorące i bardzo ludzkie uczucia.",
+  "poster": "https://image.tmdb.org/t/p/w185/3o2STLWylDUqML4BVU3tDOfJLnB.jpg",
+  "tmdb": 7.546,
+  "cast": [
+   "Jemaine Clement",
+   "Taika Waititi",
+   "Jonny Brugh",
+   "Cori Gonzalez-Macuer",
+   "Stu Rutherford"
+  ],
+  "directors": [
+   "Jemaine Clement",
+   "Taika Waititi"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-10",
+  "list": "watch",
+  "added": 1797594480980,
+  "runtime": 86
+ },
+ {
+  "tmdbId": 29452,
+  "type": "movie",
+  "title": "Twarz Innego",
+  "year": 1966,
+  "genres": [
+   "Dramat",
+   "Sci-Fi"
+  ],
+  "desc": "Twarz Okuyamy, dyrektora jednej z japońskich korporacji, zostaje brutalnie okaleczona podczas wypadku w fabryce. Nie mogąc znieść oplatających ją bandaży, udaje się do pewnego psychiatry, który tworzy dla niego maskę przypominającą twarz przypadkowo spotkanego człowieka. Obdarzony nowym wizerunkiem, Okuyama postanawia uwieść swoją żonę.",
+  "poster": "https://image.tmdb.org/t/p/w185/6eM3LC5np9byiXu3uoVkLPVZlVX.jpg",
+  "tmdb": 7.764,
+  "cast": [
+   "Tatsuya Nakadai",
+   "平幹二朗",
+   "京マチ子",
+   "岸田今日子",
+   "岡田英次"
+  ],
+  "directors": [
+   "勅使河原宏"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-11",
+  "list": "watch",
+  "added": 1797594480979,
+  "runtime": 122
+ },
+ {
+  "tmdbId": 9426,
+  "type": "movie",
+  "title": "Mucha",
+  "year": 1986,
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "desc": "Naukowiec Seth Brundle prowadzi pracę nad nowym środkiem transportu - teleportacją. Postanawia pokazać swój wynalazek dziennikarce pisma naukowego Veronice, która będzie miała za zadanie dokumentować postępy jego badań. Niestety, Brundle pochopnie postanawia wypróbować swój wynalazek na samym sobie, a poprzez niedopatrzenie, do komory teleportacyjnej dostaje się mucha, w wyniku czego komputer łączy DNA muchy z kodem genetycznym Setha.",
+  "poster": "https://image.tmdb.org/t/p/w185/nyCLLmzXfepVYeCDYmihXBzPgNF.jpg",
+  "tmdb": 7.456,
+  "cast": [
+   "Jeff Goldblum",
+   "Geena Davis",
+   "John Getz",
+   "Joy Boushel",
+   "Leslie Carlson"
+  ],
+  "directors": [
+   "David Cronenberg"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-13",
+  "list": "rec",
+  "added": 1797594480977,
+  "runtime": 96
+ },
+ {
+  "tmdbId": 171274,
+  "type": "movie",
+  "title": "Wada ukryta",
+  "year": 2014,
+  "genres": [
+   "Dramat",
+   "Tajemnica",
+   "Komedia"
+  ],
+  "desc": "W życiu prywatnego detektywa Doca Sportello niespodziewanie pojawia się jego była żona. Raczy go przy okazji opowieścią o swoim aktualnym chłopaku, deweloperze-miliarderze, w którym akurat jest zakochana, oraz snutej przez jego żonę i jej kochanka intrydze, mającej na celu porwanie miliardera i wysłanie go do wariatkowa... Nic dziwnego, że detektyw jest do tego wszystkiego sceptycznie nastawiony. Akcja rozgrywa się pod koniec psychodelicznych lat 60. Panuje powszechna paranoja. Doc dobrze wie, że \"miłość\" to jedno z modnych i chronicznie nadużywanych słów, lecz w odróżnieniu od innych zwykle wiąże się z poważnymi kłopotami.",
+  "poster": "https://image.tmdb.org/t/p/w185/sjjVcGKQEOLbponreAep5AiIwrV.jpg",
+  "tmdb": 6.542,
+  "cast": [
+   "Joaquin Phoenix",
+   "Josh Brolin",
+   "Owen Wilson",
+   "Katherine Waterston",
+   "Reese Witherspoon"
+  ],
+  "directors": [
+   "Paul Thomas Anderson"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-14",
+  "list": "watch",
+  "added": 1797594480976,
+  "runtime": 149
+ },
+ {
+  "tmdbId": 86835,
+  "type": "movie",
+  "title": "Rycerz pucharów",
+  "year": 2015,
+  "genres": [
+   "Dramat",
+   "Romans",
+   "Fantasy"
+  ],
+  "desc": "Rick (Christian Bale) jest wziętym hollywoodzkim scenarzystą. Zawodowy sukces nie sprawia mu jednak satysfakcji. Uciekając od traumatycznych wspomnień z przeszłości, rzuca się w wir romansów, rozpaczliwie szukając czegoś, co nada sens jego wypełnionemu pustką życiu. Czy na ścieżce zatracenia odnajdzie coś, co pozwoli mu narodzić się na nowo?",
+  "poster": "https://image.tmdb.org/t/p/w185/xejFBC19Nc7Xi1MiIvcf84ZCy2g.jpg",
+  "tmdb": 5.7,
+  "cast": [
+   "Christian Bale",
+   "Cate Blanchett",
+   "Natalie Portman",
+   "Brian Dennehy",
+   "Antonio Banderas"
+  ],
+  "directors": [
+   "Terrence Malick"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-15",
+  "list": "watch",
+  "added": 1797594480975,
+  "runtime": 118
+ },
+ {
+  "tmdbId": 1422,
+  "type": "movie",
+  "title": "Infiltracja",
+  "year": 2006,
+  "genres": [
+   "Dramat",
+   "Thriller",
+   "Kryminał"
+  ],
+  "desc": "Akcja filmu rozgrywa się w południowym Bostonie, gdzie policja stanowa toczy zażartą walkę z przestępczością zorganizowaną. Młody tajny agent policji, Billy Costigan, otrzymuje od przełożonego Olivera Queenana rozkaz przeniknięcia do struktur mafijnych, którymi rządzi Frank Costello. Podczas gdy Billy szybko zdobywa zaufanie bossa, Colin Sullivan - zatwardziały młody przestępca, który już jako kadet Akademii Policyjnej pełnił rolę mafijnego informatora - zostaje awansowany na stanowisko dowódcze w Wydziale Spraw Wewnętrznych. Każdego z nich pochłania podwójne życie. Kiedy zarówno przestępcy, jak i stróże prawa, wpadają na trop wrogiej wtyczki we własnych szeregach, obaj bohaterowie rozpoczynają wyścig o to, kto pierwszy odkryje tożsamość drugiego, by tym samym uratować własną skórę...",
+  "poster": "https://image.tmdb.org/t/p/w185/fENeo92FAaDPngxfI4CF4h1V0UA.jpg",
+  "tmdb": 8.16,
+  "cast": [
+   "Leonardo DiCaprio",
+   "Matt Damon",
+   "Jack Nicholson",
+   "Mark Wahlberg",
+   "Martin Sheen"
+  ],
+  "directors": [
+   "Martin Scorsese"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-16",
+  "list": "watch",
+  "added": 1797594480974,
+  "runtime": 151
+ },
+ {
+  "tmdbId": 655,
+  "type": "movie",
+  "title": "Paryż, Teksas",
+  "year": 1984,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Na teksańskiej pustyni, niedaleko granicy z Meksykiem, pojawia się samotny mężczyzna. Nielegalnie przekroczył granicę, i od wielu dni błąka się po okolicy. Kiedy wreszcie dociera do pierwszej amerykańskiej osady, z wyczerpania mdleje. Okazuje się, że mężczyzna ma amnezję, nie wie, kim jest i skąd przyszedł. Na podstawie odnalezionych przy nim dokumentów lekarze docierają do mieszkającego w Los Angeles Walta. Ten ze zdumieniem rozpoznaje w pacjencie swojego starszego brata, Travisa, który cztery lata wcześniej porzucił żonę i synka i wszelki słuch po nim zaginął...",
+  "poster": "https://image.tmdb.org/t/p/w185/vMr6XqmQ8JLdIdE1V2bu0AugYG.jpg",
+  "tmdb": 8.087,
+  "cast": [
+   "Harry Dean Stanton",
+   "Nastassja Kinski",
+   "Dean Stockwell",
+   "Hunter Carson",
+   "Aurore Clément"
+  ],
+  "directors": [
+   "Wim Wenders"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-17",
+  "list": "watch",
+  "added": 1797594480973,
+  "runtime": 147
+ },
+ {
+  "tmdbId": 426063,
+  "type": "movie",
+  "title": "Nosferatu",
+  "year": 2024,
+  "genres": [
+   "Horror",
+   "Fantasy"
+  ],
+  "desc": "Niemcy, XIX wiek. Młoda udręczona kobieta staje się obiektem obsesji starożytnego transylwańskiego wampira, który zaczyna ją prześladować. Wprowadza do jej życia niewypowiedziany horror.",
+  "poster": "https://image.tmdb.org/t/p/w185/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+  "tmdb": 6.746,
+  "cast": [
+   "Lily-Rose Depp",
+   "Nicholas Hoult",
+   "Bill Skarsgård",
+   "Aaron Taylor-Johnson",
+   "Willem Dafoe"
+  ],
+  "directors": [
+   "Robert Eggers"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-18",
+  "list": "watch",
+  "added": 1797594480972,
+  "runtime": 133
+ },
+ {
+  "tmdbId": 429197,
+  "type": "movie",
+  "title": "Vice",
+  "year": 2018,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Losy Dicka Cheneya, który był wiceprezydentem Stanów Zjednoczonych w czasie obu kadencji George’a W. Busha. Akcja produkcji rozpoczyna się w latach 60. i ukazuje tytułowego bohatera w czasie pracy w administracjach Richarda Nixona i Geralda Forda, a także w momencie zasiadania na kierowniczych stanowiskach w firmie Halliburton, aż po zostanie wiceprezydentem.",
+  "poster": "https://image.tmdb.org/t/p/w185/2H1jWZ6GIOMrqXyQGbp9EecmK28.jpg",
+  "tmdb": 7.01,
+  "cast": [
+   "Christian Bale",
+   "Amy Adams",
+   "Steve Carell",
+   "Sam Rockwell",
+   "Alison Pill"
+  ],
+  "directors": [
+   "Adam McKay"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-21",
+  "list": "watch",
+  "added": 1797594480969,
+  "runtime": 132
+ },
+ {
+  "tmdbId": 889737,
+  "type": "movie",
+  "title": "Joker: Folie à Deux",
+  "year": 2024,
+  "genres": [
+   "Dramat",
+   "Kryminał",
+   "Thriller"
+  ],
+  "desc": "Arthur Fleck przebywa w więzieniu Arkham, oczekując na proces za swoje zbrodnie, które popełnił jako Joker. Zmagając się ze swoją podwójną tożsamością, odnajduje prawdziwą miłość, a także muzykę, która zawsze w nim tkwiła.",
+  "poster": "https://image.tmdb.org/t/p/w185/rc4oXn6mQ1KSwXJo190bFulvHtB.jpg",
+  "tmdb": 5.403,
+  "cast": [
+   "Joaquin Phoenix",
+   "Lady Gaga",
+   "Brendan Gleeson",
+   "Catherine Keener",
+   "Zazie Beetz"
+  ],
+  "directors": [
+   "Todd Phillips"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-26",
+  "list": "watch",
+  "added": 1797594480964,
+  "runtime": 138
+ },
+ {
+  "tmdbId": 126132,
+  "type": "movie",
+  "title": "The Act of Seeing with One's Own Eyes",
+  "year": 1972,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/uZOegkJHP9J408nJJLfTh9REhQo.jpg",
+  "tmdb": 6.4,
+  "cast": [],
+  "directors": [
+   "Stan Brakhage"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-27",
+  "list": "watch",
+  "added": 1797594480963,
+  "runtime": 32
+ },
+ {
+  "tmdbId": 14283,
+  "type": "movie",
+  "title": "Purpurowe Skrzypce",
+  "year": 1998,
+  "genres": [
+   "Dramat",
+   "Tajemnica",
+   "Thriller",
+   "Muzyczny",
+   "Romans"
+  ],
+  "desc": "Historia skrzypiec wykonanych przed kilkuset laty. Instrument przynosi nieszczęście swoim kolejnym właścicielom, wreszcie zostaje wystawiony na aukcji we współczesnej Kanadzie.",
+  "poster": "https://image.tmdb.org/t/p/w185/kM2NGsRJ6B8ZKxkk3U3RZyKFpWF.jpg",
+  "tmdb": 7.334,
+  "cast": [
+   "Samuel L. Jackson",
+   "Carlo Cecchi",
+   "Irene Grazioli",
+   "Anita Laurenzi",
+   "Tommaso Puntelli"
+  ],
+  "directors": [
+   "François Girard"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-28",
+  "list": "watch",
+  "added": 1797594480962,
+  "runtime": 130
+ },
+ {
+  "tmdbId": 41428,
+  "type": "movie",
+  "title": "Tetsuo - Człowiek z żelaza",
+  "year": 1989,
+  "genres": [
+   "Horror",
+   "Sci-Fi"
+  ],
+  "desc": "Opowieść o ludziach cyborgach. Niepozorny mężczyzna zauważa na swojej twarzy wystający kawałek metalu. Zabiegi usunięcia go doprowadzają do obfitego krwawienia. Inny mężczyzna chce za wszelką cenę połączyć ciało z metalem. Próby przeprowadza na sobie. Niebawem u obu zachodzi nieodwracalny proces transformacji",
+  "poster": "https://image.tmdb.org/t/p/w185/zEzJP8F9EawE1FQySR6ppCyAEX.jpg",
+  "tmdb": 6.986,
+  "cast": [
+   "Tomorowo Taguchi",
+   "Shinya Tsukamoto",
+   "不二稿京",
+   "Nobu Kanaoka",
+   "Naomasa Musaka"
+  ],
+  "directors": [
+   "Shinya Tsukamoto"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-29",
+  "list": "watch",
+  "added": 1797594480961,
+  "runtime": 67
+ },
+ {
+  "tmdbId": 19383,
+  "type": "movie",
+  "title": "Żywe tarcze",
+  "year": 1968,
+  "genres": [
+   "Thriller",
+   "Kryminał"
+  ],
+  "desc": "W splocie pozornie niezwiązanych ze sobą wydarzeń, wiekowy aktor filmów grozy Orlok (Boris Karloff) ogłasza swoje przejście na emeryturę, zaś pewien młody mężczyzna (Tim O'Kelly) gromadzi potężny arsenał broni długiej i krótkiej. W miarę rozwoju zdarzeń O'Kelly zamienia się w żądnego krwi snajpera, usadowionego w pobliżu kina samochodowego, gdzie Orlok zamierza pożegnać się z publicznością.",
+  "poster": "https://image.tmdb.org/t/p/w185/n0xQThLhrymktXzQbD0KwwUMXSB.jpg",
+  "tmdb": 7.101,
+  "cast": [
+   "Tim O'Kelly",
+   "Boris Karloff",
+   "Arthur Peterson",
+   "Monte Landis",
+   "Nancy Hsueh"
+  ],
+  "directors": [
+   "Peter Bogdanovich"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-30",
+  "list": "watch",
+  "added": 1797594480960,
+  "runtime": 90
+ },
+ {
+  "tmdbId": 12172,
+  "type": "movie",
+  "title": "Spotkania na krańcach świata",
+  "year": 2008,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/gZVQoVCCFhqWoeskAcMtPHjTbro.jpg",
+  "tmdb": 7.503,
+  "cast": [
+   "Werner Herzog",
+   "Clive Oppenheimer",
+   "Scott Rowland",
+   "Stefan Pashov",
+   "Doug MacAyeal"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-33",
+  "list": "watch",
+  "added": 1797594480957,
+  "runtime": 99
+ },
+ {
+  "tmdbId": 501,
+  "type": "movie",
+  "title": "Człowiek niedźwiedź",
+  "year": 2005,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "Historia Timothy'ego Treadwella, który przez lata obserwował niedźwiedzie na Alasce. Swoją pasję przypłacił życiem.",
+  "poster": "https://image.tmdb.org/t/p/w185/zuZWpcuye25rpsiZ4XzsAvmLDHG.jpg",
+  "tmdb": 7.544,
+  "cast": [
+   "Timothy Treadwell",
+   "Werner Herzog",
+   "Warren Queeney",
+   "Willy Fulton",
+   "Sam Egli"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-35",
+  "list": "rec",
+  "added": 1797594480955,
+  "runtime": 103
+ },
+ {
+  "tmdbId": 59490,
+  "type": "movie",
+  "title": "Jaskinia zapomnianych snów",
+  "year": 2010,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/7qBfQ2x3FnbB7uRaHQOBjfWFBpc.jpg",
+  "tmdb": 7.082,
+  "cast": [
+   "Werner Herzog",
+   "Dominique Baffier",
+   "Jean Clottes",
+   "Jean-Michel Geneste",
+   "Michel Philippe"
+  ],
+  "directors": [
+   "Werner Herzog"
+  ],
+  "filmweb": "",
+  "id": "1797594480990-36",
+  "list": "watch",
+  "added": 1797594480954,
+  "runtime": 90
+ },
+ {
+  "tmdbId": 73107,
+  "type": "tv",
+  "title": "Barry",
+  "year": 2018,
+  "genres": [
+   "Komedia",
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Były żołnierz, obecnie tani zabójca do wynajęcia, dostaje zlecenie w Los Angeles. Ku swemu zaskoczeniu odnajduje tam lek na samotność pod postacią grupy teatralnej.",
+  "poster": "https://image.tmdb.org/t/p/w185/j1XpwD11f0BAEI7pX6UdMhUVX2F.jpg",
+  "tmdb": 7.912,
+  "cast": [
+   "Bill Hader",
+   "Sarah Goldberg",
+   "Anthony Carrigan",
+   "Henry Winkler",
+   "Stephen Root"
+  ],
+  "directors": [
+   "Alec Berg",
+   "Bill Hader"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   },
+   {
+    "n": 2,
+    "eps": 8
+   },
+   {
+    "n": 3,
+    "eps": 8
+   },
+   {
+    "n": 4,
+    "eps": 8
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-0",
+  "list": "watch",
+  "added": 1797594629462,
+  "runtime": 35
+ },
+ {
+  "tmdbId": 4267,
+  "type": "tv",
+  "title": "Królestwo",
+  "year": 1994,
+  "genres": [
+   "Komedia",
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Tragikomedia satyryczna, łącząca formułę horroru i dramatu obyczajowego. Historia opowiadana jest w konwencji realistycznego serialu medycznego. Akcja rozgrywa się w kopenhaskim szpitalu, w którym kierownik wydziału neurochirurgicznego Helmer przeciwstawia się pobytowi starszej kobiety - Drusse (Kristen Rolffes). Pacjentka ta posiada zdolności parapsychologiczne, słyszy płacz dziecka, kontaktuje się ze zmarłymi.",
+  "poster": "https://image.tmdb.org/t/p/w185/2pAABi9erc7c2hT9cKrnxo4rDZH.jpg",
+  "tmdb": 7.658,
+  "cast": [
+   "Søren Pilmark",
+   "Ghita Nørby",
+   "Birgitte Raaberg",
+   "Peter Mygind",
+   "Solbjørg Højfeldt"
+  ],
+  "directors": [
+   "Lars von Trier"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 4
+   },
+   {
+    "n": 2,
+    "eps": 4
+   },
+   {
+    "n": 3,
+    "eps": 5
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-1",
+  "list": "watch",
+  "added": 1797594629461,
+  "runtime": 68
+ },
+ {
+  "tmdbId": 71694,
+  "type": "tv",
+  "title": "Snowfall",
+  "year": 2017,
+  "genres": [
+   "Dramat",
+   "Kryminał"
+  ],
+  "desc": "Lata 80 w południowo-centralnym Los Angeles. Narkotykowa epidemia, która nastąpiła po aferze Iran-Contras miała ogromny wpływ na kulturę i w mgnieniu oka zamieniła afroamerykańskie przedmieścia w ulice pełne przemocy.",
+  "poster": "https://image.tmdb.org/t/p/w185/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+  "tmdb": 8.395,
+  "cast": [
+   "Damson Idris",
+   "Carter Hudson",
+   "Sergio Peris-Mencheta",
+   "Michael Hyatt",
+   "Amin Joseph"
+  ],
+  "directors": [
+   "Eric Amadio",
+   "Dave Andron",
+   "John Singleton"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   },
+   {
+    "n": 2,
+    "eps": 10
+   },
+   {
+    "n": 3,
+    "eps": 10
+   },
+   {
+    "n": 4,
+    "eps": 10
+   },
+   {
+    "n": 5,
+    "eps": 10
+   },
+   {
+    "n": 6,
+    "eps": 10
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-2",
+  "list": "watch",
+  "added": 1797594629460,
+  "runtime": 65
+ },
+ {
+  "tmdbId": 293708,
+  "type": "tv",
+  "title": "Shifty",
+  "year": 2025,
+  "genres": [
+   "Dokumentalny"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/e9gPFdLuXEt0LKefg5qWROQhdOn.jpg",
+  "tmdb": 7.3,
+  "cast": [],
+  "directors": [
+   "Adam Curtis"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 5
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-3",
+  "list": "watch",
+  "added": 1797594629459,
+  "runtime": 77
+ },
+ {
+  "tmdbId": 210992,
+  "type": "tv",
+  "title": "Russia 1985-1999: TraumaZone",
+  "year": 2022,
+  "genres": [
+   "Dokumentalny",
+   "War & Politics"
+  ],
+  "desc": "",
+  "poster": "https://image.tmdb.org/t/p/w185/mW0lSHk0TW4eiLgzQpiSvR9kS78.jpg",
+  "tmdb": 8.545,
+  "cast": [
+   "Михаил Горбачёв",
+   "Борис Ельцин",
+   "Władimir Putin"
+  ],
+  "directors": [
+   "Adam Curtis"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 7
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-4",
+  "list": "watch",
+  "added": 1797594629458,
+  "runtime": 60
+ },
+ {
+  "tmdbId": 46648,
+  "type": "tv",
+  "title": "Detektyw",
+  "year": 2014,
+  "genres": [
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Serialowa antologia, w której każda historia przedstawia zawiłe zagadki kryminalne, skorumpowaną władzę oraz psychologiczne problemy stróży prawa.",
+  "poster": "https://image.tmdb.org/t/p/w185/gjllCbLghhhMTGapz3eQ7aFFQvI.jpg",
+  "tmdb": 8.299,
+  "cast": [
+   "Jodie Foster",
+   "Kali Reis",
+   "Fiona Shaw",
+   "Finn Bennett",
+   "Isabella Star LaBlanc"
+  ],
+  "directors": [
+   "Nic Pizzolatto",
+   "Issa López"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   },
+   {
+    "n": 2,
+    "eps": 8
+   },
+   {
+    "n": 3,
+    "eps": 8
+   },
+   {
+    "n": 4,
+    "eps": 6
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-5",
+  "list": "watch",
+  "added": 1797594629457,
+  "runtime": 76
+ },
+ {
+  "tmdbId": 61014,
+  "type": "tv",
+  "title": "The Knick",
+  "year": 2014,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Akcja serialu osadzona jest w Nowym Jorku, w szpitalu Knickerbocker, w pierwszych latach XX wieku, gdy nie istniały antybiotyki, a umieralność pacjentów była zatrważająco wysoka. Dr John Thackery wprowadza własne, pionierskie rozwiązania medyczne, jednocześnie zmagając się z uzależnieniem od kokainy. Thackery stoi na czele młodego, odważnego zespołu, w skład którego wchodzą jego protegowany Everett Gallinger, młody Bertie Chickering Jr. oraz Algernon Edwards – obiecujący chirurg z Europy, który wbrew woli Thackery’ego zostaje włączony do zespołu. Galerię charakterystycznych postaci serialu uzupełniają Cornelia Robertson, córka dobroczyńcy szpitala; gburowaty kierowca ambulansu Tom Cleary; Lucy Elkins, nowa twarz w zespole pielęgniarek; szemrany zarządca szpitala Herman Barrow, oraz siostra Harriet, pielęgniarka, która nie obawia się mówić, co myśli.",
+  "poster": "https://image.tmdb.org/t/p/w185/oeEqDSIVOi6q0GcZj8L9Q6G7fGC.jpg",
+  "tmdb": 7.852,
+  "cast": [
+   "Clive Owen",
+   "Charles Aitken",
+   "André Holland",
+   "Jeremy Bobb",
+   "Juliet Rylance"
+  ],
+  "directors": [
+   "Jack Amiel",
+   "Michael Begler"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   },
+   {
+    "n": 2,
+    "eps": 10
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-6",
+  "list": "watch",
+  "added": 1797594629456,
+  "runtime": 60
+ },
+ {
+  "tmdbId": 94028,
+  "type": "tv",
+  "title": "Ripley",
+  "year": 2024,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Oszust podejmuje niezwykłą pracę we Włoszech i dostaje się do świata bogactwa i przywilejów. Jednak aby w nim pozostać, musi utkać misterną sieć kłamstw.",
+  "poster": "https://image.tmdb.org/t/p/w185/rpSo8z9alultGVTqQ3dkLEyU8xx.jpg",
+  "tmdb": 7.881,
+  "cast": [
+   "Andrew Scott",
+   "Dakota Fanning",
+   "Johnny Flynn"
+  ],
+  "directors": [
+   "Steven Zaillian"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-7",
+  "list": "watch",
+  "added": 1797594629455,
+  "runtime": 77
+ },
+ {
+  "tmdbId": 60622,
+  "type": "tv",
+  "title": "Fargo",
+  "year": 2014,
+  "genres": [
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Kultowe kroniki zagmatwanych oszustw, intryg i morderstw w zamarzniętej Minnesocie i jej okolicach. Wszystkie te opowieści w tajemniczy sposób zmierzając w tę czy inną stronę prowdzą ostatecznie do Fargo w Północnej Dakocie.",
+  "poster": "https://image.tmdb.org/t/p/w185/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+  "tmdb": 8.3,
+  "cast": [
+   "Juno Temple",
+   "Jennifer Jason Leigh",
+   "David Rysdahl",
+   "Joe Keery",
+   "Lamorne Morris"
+  ],
+  "directors": [
+   "Noah Hawley"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   },
+   {
+    "n": 2,
+    "eps": 10
+   },
+   {
+    "n": 3,
+    "eps": 10
+   },
+   {
+    "n": 4,
+    "eps": 11
+   },
+   {
+    "n": 5,
+    "eps": 10
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-8",
+  "list": "watch",
+  "added": 1797594629454,
+  "runtime": 49
+ },
+ {
+  "tmdbId": 39852,
+  "type": "tv",
+  "title": "Grzesznica",
+  "year": 2017,
+  "genres": [
+   "Kryminał",
+   "Dramat"
+  ],
+  "desc": "Pewnego dnia podczas spaceru młoda kobieta zadaje śmiertelny cios przypadkowo spotkanemu mężczyźnie. Bohaterka nie ma pojęcia, co skłoniło ją do popełnienia zbrodni. Śledztwo w tej sprawie odsłoni ponure tajemnice z jej przeszłości.",
+  "poster": "https://image.tmdb.org/t/p/w185/rmibFGdqOe0kKKhPls0jVOdZCWw.jpg",
+  "tmdb": 7.47,
+  "cast": [
+   "Bill Pullman",
+   "Frances Fisher",
+   "Alice Kremelberg",
+   "Neal Huff",
+   "Cindy Cheung"
+  ],
+  "directors": [
+   "Derek Simonds"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   },
+   {
+    "n": 2,
+    "eps": 8
+   },
+   {
+    "n": 3,
+    "eps": 8
+   },
+   {
+    "n": 4,
+    "eps": 8
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-9",
+  "list": "watch",
+  "added": 1797594629453,
+  "runtime": 57
+ },
+ {
+  "tmdbId": 66292,
+  "type": "tv",
+  "title": "Wielkie kłamstewka",
+  "year": 2017,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "W spokojnym, nadmorskim miasteczku Monterey w stanie Kalifornia pozornie dzieje się niewiele. Zaślepione miłością matki, osiągający sukcesy zawodowe mężowie, urocze dzieci, piękne domy.",
+  "poster": "https://image.tmdb.org/t/p/w185/sNLc2vHo5rzDTyueAUK45rzJ4A6.jpg",
+  "tmdb": 7.861,
+  "cast": [
+   "Reese Witherspoon",
+   "Nicole Kidman",
+   "Shailene Woodley",
+   "Laura Dern",
+   "Zoë Kravitz"
+  ],
+  "directors": [
+   "David E. Kelley"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 7
+   },
+   {
+    "n": 2,
+    "eps": 7
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-10",
+  "list": "watch",
+  "added": 1797594629452,
+  "runtime": 50
+ },
+ {
+  "tmdbId": 84661,
+  "type": "tv",
+  "title": "Outsider",
+  "year": 2020,
+  "genres": [
+   "Dramat",
+   "Tajemnica",
+   "Kryminał"
+  ],
+  "desc": "Błyskotliwy detektyw prowadzi śledztwo w sprawie makabrycznego morderstwa chłopca oraz tajemniczych okoliczności tej nietypowej sprawy.",
+  "poster": "https://image.tmdb.org/t/p/w185/aMiPwPQjQI1EZN3xP2V0sSU37dc.jpg",
+  "tmdb": 7.364,
+  "cast": [
+   "Ben Mendelsohn",
+   "Bill Camp",
+   "Jeremy Bobb",
+   "Julianne Nicholson",
+   "Marc Menchaca"
+  ],
+  "directors": [
+   "Richard Price"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-11",
+  "list": "watch",
+  "added": 1797594629451,
+  "runtime": 60
+ },
+ {
+  "tmdbId": 122066,
+  "type": "tv",
+  "title": "Zepsuta krew",
+  "year": 2022,
+  "genres": [
+   "Dramat"
+  ],
+  "desc": "Pieniądze, miłość, konflikt i kłamstwa. Elizabeth Meriwether prezentuje „Zepsutą krew”: historię Elizabeth Holmes (Amanda Seyfried) i firmy Theranos, czyli opowieść o tym, jak wielkie ryzyko można podjąć – i jak wiele stracić – przez ambicję i sławę. Jak to się stało, że najmłodsza na świecie miliarderka, która do wszystkiego doszła sama, nagle wszystko zaprzepaściła?",
+  "poster": "https://image.tmdb.org/t/p/w185/qrt03iFFBhPrYdTN3MrGg82R44O.jpg",
+  "tmdb": 7.394,
+  "cast": [
+   "Amanda Seyfried",
+   "Naveen Andrews"
+  ],
+  "directors": [
+   "Elizabeth Meriwether"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 8
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-12",
+  "list": "watch",
+  "added": 1797594629450,
+  "runtime": 53
+ },
+ {
+  "tmdbId": 1405,
+  "type": "tv",
+  "title": "Dexter",
+  "year": 2006,
+  "genres": [
+   "Kryminał",
+   "Dramat",
+   "Tajemnica"
+  ],
+  "desc": "Dexter prowadzi podwójne życie. Za dnia jest cenionym specjalistą ds. krwi w departamencie policji, a nocą zabija złoczyńców, którzy wymykają się organom sprawiedliwości. ",
+  "poster": "https://image.tmdb.org/t/p/w185/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+  "tmdb": 8.248,
+  "cast": [
+   "Michael C. Hall",
+   "Jennifer Carpenter",
+   "Geoff Pierson",
+   "David Zayas",
+   "James Remar"
+  ],
+  "directors": [
+   "James Manos Jr."
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   },
+   {
+    "n": 2,
+    "eps": 12
+   },
+   {
+    "n": 3,
+    "eps": 12
+   },
+   {
+    "n": 4,
+    "eps": 12
+   },
+   {
+    "n": 5,
+    "eps": 12
+   },
+   {
+    "n": 6,
+    "eps": 12
+   },
+   {
+    "n": 7,
+    "eps": 12
+   },
+   {
+    "n": 8,
+    "eps": 12
+   }
+  ],
+  "filmweb": "",
+  "id": "1797594629462-13",
+  "list": "watch",
+  "added": 1797594629449,
+  "runtime": 60
+ }
+]
