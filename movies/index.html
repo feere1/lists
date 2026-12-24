@@ -113,6 +113,9 @@ button.rank{background:none;border:0;width:100%;text-align:left;padding:6px 0}.s
 .res.seen,.res.again{box-shadow:0 0 0 2px var(--red),0 0 18px color-mix(in srgb,var(--red) 50%,transparent)}
 .res.rec{box-shadow:0 0 0 2px var(--gold),0 0 18px color-mix(in srgb,var(--gold) 55%,transparent)}.res.rec .tag{background:var(--gold);color:#2a1d00;border-color:var(--gold)}
 @media(prefers-reduced-motion:reduce){#results{animation:none}}
+.grid .row.open{grid-column:1/-1;grid-template-columns:96px 1fr auto}.grid .row.open img,.grid .row.open .noimg{width:96px}.grid .row.open p{-webkit-line-clamp:3}
+.grid .row.open .acts{flex-direction:column;flex-wrap:nowrap}.grid .row.open .acts button{flex:none;font-size:1rem}
+@media(max-width:620px){.grid .row.open{grid-template-columns:72px 1fr}.grid .row.open img,.grid .row.open .noimg{width:72px}.grid .row.open .acts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -369,7 +372,7 @@ function row(m){
   const rw=m.list!=='watch'&&!m.again?`<button class="ghost" data-act="again">↻ ${L(m.type==='tv'?'Watch again':'Rewatch')}</button>`:'';
   const btns=m.again?`<button class="main" data-act="again">✓ ${L('Finished rewatching')}</button>`:btns0+rw;
   const mv=canDrag?`<div class="mv"><button class="ghost" data-act="up" aria-label="${L('Move up')}">↑</button><button class="ghost" data-act="dn" aria-label="${L('Move down')}">↓</button></div>`:'';
-  return `<li class="row${done?' done':''}${m.again?' again':''}${fresh.has(m.id)?' new':''}" data-id="${m.id}"${canDrag?' draggable="true"':''}>${img}<div class="info"><h3>${esc(m.title)} <small>${m.year||''}</small></h3>
+  return `<li class="row${done?' done':''}${m.again?' again':''}${fresh.has(m.id)?' new':''}${openEps.has(m.id)?' open':''}" data-id="${m.id}"${canDrag?' draggable="true"':''}>${img}<div class="info"><h3>${esc(m.title)} <small>${m.year||''}</small></h3>
   <div class="meta">${esc([m.genres.join(', '),fmtRt(m)].filter(Boolean).join(' · '))}</div>${m.directors?.length?`<div class="meta">${esc(m.directors.join(', '))} · ${esc((m.cast||[]).slice(0,3).join(', '))}</div>`:''}<p>${esc(m.desc)}</p>
   <div class="marks">${m.again?`<span class="mk again-b">↻ ${L(m.type==='tv'?'Watching again':'Rewatch')}</span>`:''}${m.tmdb?`<span class="mk">TMDB ${m.tmdb.toFixed(1)}</span>`:''}${fw}
   <a href="https://www.filmweb.pl/search#/all?query=${encodeURIComponent(m.title)}" target="_blank" rel="noopener">${L('Open on Filmweb')}</a></div>${ep}</div>
@@ -464,7 +467,7 @@ document.addEventListener('click',e=>{
     const id=b.closest('.row').dataset.id,m=movies.find(x=>String(x.id)===id);
     if(b.dataset.act==='to'){if(m.list==='watch'&&b.dataset.to!=='watch')confetti(b,150);m.list=b.dataset.to;save()}
     if(b.dataset.act==='again'){if(m.again){delete m.again;confetti(b,150)}else{m.again=true;if(m.type==='tv')m.w=[]}save()}
-    if(b.dataset.act==='eps'){openEps.has(m.id)?openEps.delete(m.id):openEps.add(m.id);render()}
+    if(b.dataset.act==='eps'){openEps.has(m.id)?openEps.delete(m.id):openEps.add(m.id);render();if(openEps.has(m.id))document.querySelector('.row[data-id="'+CSS.escape(String(m.id))+'"]')?.scrollIntoView({block:'nearest',behavior:'smooth'})}
     if(b.dataset.act==='ep')tick(m,[b.dataset.k],b);
     if(b.dataset.act==='all'){const x=m.seasons.find(q=>q.n==b.dataset.s);tick(m,Array.from({length:x.eps},(_,i)=>x.n+'x'+(i+1)),b)}
     if(b.dataset.act==='up'||b.dataset.act==='dn'){const t=shown[shown.indexOf(id)+(b.dataset.act==='up'?-1:1)];if(t)place(id,t,b.dataset.act==='dn')}

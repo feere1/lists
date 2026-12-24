@@ -174,7 +174,6 @@ button.rank{background:none;border:0;width:100%;text-align:left;padding:6px 0}.s
   <h2 style="margin:0">Import anime</h2>
   <label>Titles, one per line (a year helps matching, e.g. Heat (1995))<textarea id="bt" rows="8"></textarea></label>
   <label>Or load a .txt file<input id="bf" type="file" accept=".txt,text/plain"></label>
-  <label>Type<select id="btype"><option value="tv">Series</option><option value="movie">Movies</option></select></label>
   <label>Add to<select id="blist"><option value="rec">Recommended</option><option value="seen">Watched</option><option value="watch">Watchlist</option></select></label>
   <div class="btns"><button class="ghost" data-close>Cancel</button><button class="main" id="doImport">Import</button></div>
 </div></dialog>
@@ -315,19 +314,21 @@ function parse(l){
   const m=l.match(/\s((?:18|19|20)\d\d)$/);if(m){y=m[1];l=l.slice(0,m.index)}
   return{q:l.trim(),y};
 }
-async function bulk(text,type,list){
+async function bulk(text,list){
   if(!key){alert(L('Add your TMDB key in Settings first.'));return}
   $('#importD').close();
   const lines=text.split('\n').map(x=>x.trim()).filter(Boolean),miss=[],t0=Date.now();
   for(let i=0;i<lines.length;i++){
     st(`${L('Importing')} ${i+1}/${lines.length}…`);
-    const{q,y}=parse(lines[i]),yp=type==='tv'?'&first_air_date_year=':'&year=';
+    const{q,y}=parse(lines[i]);
     try{
-      let hit=pickAnime((await tmdb('/search/'+type,'&query='+encodeURIComponent(q)+(y?yp+y:''))).results);
-      if(!hit&&y)hit=pickAnime((await tmdb('/search/'+type,'&query='+encodeURIComponent(q))).results);
+      const rs=(await tmdb('/search/multi','&include_adult=false&query='+encodeURIComponent(q))).results.filter(x=>x.media_type==='movie'||x.media_type==='tv');
+      const jp=rs.filter(x=>x.original_language==='ja'&&(x.genre_ids||[]).includes(16)),pool=jp.length?jp:rs;
+      const yr=x=>+(x.release_date||x.first_air_date||'').slice(0,4);
+      const hit=(y&&pool.find(x=>yr(x)===+y))||pool[0];
       if(!hit){miss.push(lines[i]);continue}
-      if(movies.some(x=>x.tmdbId===hit.id&&(x.type||'movie')===type))continue;
-      movies.push({...await build(hit.id,type),filmweb:'',id:t0+'-'+i,list,added:t0-i});
+      if(movies.some(x=>x.tmdbId===hit.id&&(x.type||'movie')===hit.media_type))continue;
+      movies.push({...await build(hit.id,hit.media_type),filmweb:'',id:t0+'-'+i,list,added:t0-i});
     }catch(e){if(/key|klucz/.test(e.message)){alert(e.message);return}miss.push(lines[i])}
   }
   save();
@@ -511,7 +512,7 @@ $('#imp').onchange=async e=>{
   catch{alert(L('That file is not a valid backup.'))}
 };
 $('#openImp').onclick=()=>{$('#settings').close();$('#importD').showModal()};
-$('#doImport').onclick=()=>bulk($('#bt').value,$('#btype').value,$('#blist').value);
+$('#doImport').onclick=()=>bulk($('#bt').value,$('#blist').value);
 $('#bf').onchange=async e=>{const f=e.target.files[0];if(f){$('#bt').value=($('#bt').value+'\n'+await f.text()).trim();e.target.value=''}};
 $('#lang').onchange=e=>{lang=e.target.value;store.set('lang',lang);i18n();render()};
 $('#pdfBtn').onclick=pdf;
