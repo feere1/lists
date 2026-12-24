@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src https: data:; connect-src 'self'; base-uri 'none'; object-src 'none'">
+<title>My lists</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:#0b0b0f;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.split{display:flex;height:100%}
+.side{position:relative;flex:1 1 0;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;text-decoration:none;transition:flex-grow .6s cubic-bezier(.2,.8,.2,1)}
+.side+.side{border-left:1px solid #ffffff26}
+.side:hover,.side:focus-visible{flex-grow:1.86}
+.side:focus-visible{outline:2px solid #fff;outline-offset:-6px}
+.bg{position:absolute;inset:0;background:linear-gradient(135deg,#1c1d2b,#3a1f4d) center/cover no-repeat;transition:transform 1.2s ease}
+.bg.fade{animation:in 1s ease}
+@keyframes in{from{opacity:.2}}
+.side:hover .bg,.side:focus-visible .bg{transform:scale(1.06)}
+.side::after{content:"";position:absolute;inset:0;background:rgba(5,5,10,.58);transition:background .5s}
+.side:hover::after,.side:focus-visible::after{background:rgba(5,5,10,.38)}
+.cap{position:relative;z-index:1;text-align:center;padding:0 16px}
+.cap b{display:block;font:700 clamp(2.2rem,7vw,5.5rem)/1 Unbounded,system-ui,sans-serif;letter-spacing:.02em;transition:text-shadow .5s}
+.side:hover .cap b,.side:focus-visible .cap b{text-shadow:0 0 14px #fff,0 0 40px #ffffffbf,0 0 80px #ffffff73}
+.last{display:none;margin-top:16px;font-size:.9rem;opacity:.85}.recent .last{display:block}
+@media(max-width:700px){.split{flex-direction:column}.side+.side{border-left:0;border-top:1px solid #ffffff26}}
+@media(prefers-reduced-motion:reduce){.side,.bg,.cap b,.side::after{transition:none}.bg.fade{animation:none}}
+</style>
+</head>
+<body>
+<main class="split">
+  <a class="side" id="m" href="movies/"><div class="bg"></div><div class="cap"><b></b><small class="last"></small></div></a>
+  <a class="side" id="a" href="anime/"><div class="bg"></div><div class="cap"><b></b><small class="last"></small></div></a>
+</main>
+<script>
+let lang;try{lang=JSON.parse(localStorage.getItem('lang'))}catch{}
+lang=lang||((navigator.language||'').startsWith('pl')?'pl':'en');
+const T=lang==='pl'?{m:'Filmy',a:'Anime',r:'↩ Ostatnio otwarte',t:'Moje listy'}:{m:'Movies',a:'Anime',r:'↩ Last opened',t:'My lists'};
+document.title=T.t;document.documentElement.lang=lang;
+let last='';try{last=localStorage.getItem('last')||''}catch{}
+for(const s of [{id:'#m',key:'movies',url:'movies/movies.json',cap:T.m},{id:'#a',key:'anime',url:'anime/anime.json',cap:T.a}]){
+  const el=document.querySelector(s.id),bg=el.querySelector('.bg');
+  el.querySelector('b').textContent=s.cap;el.querySelector('.last').textContent=T.r;
+  if(last===s.key)el.classList.add('recent');
+  el.addEventListener('click',()=>{try{localStorage.setItem('last',s.key)}catch{}});
+  fetch(s.url,{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(list=>{
+    const ok=list.filter(m=>(m.poster||'').startsWith('https://image.tmdb.org/')),rec=ok.filter(m=>m.list==='rec'),pool=rec.length?rec:ok;
+    if(!pool.length)return;
+    const url=pool[Math.random()*pool.length|0].poster.replace('/w185/','/w780/'),img=new Image();
+    img.onload=()=>{bg.style.backgroundImage='url("'+url+'")';bg.classList.add('fade')};
+    img.src=url;
+  }).catch(()=>{});
+}
+</script>
+</body>
+</html>
