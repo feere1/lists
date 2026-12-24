@@ -1,6 +1,156 @@
 [
  {
   "filmweb": "",
+  "tmdbId": 2190,
+  "type": "tv",
+  "title": "Miasteczko South Park",
+  "year": 1997,
+  "genres": [
+   "Komedia",
+   "Animacja"
+  ],
+  "desc": "South Park jest jednym z najpopularniejszych i zarazem kontrowersyjnych seriali animowanych na świecie. Opowiada o czterech 8-letnich chłopcach. Eric Cartman, Stan Marsh, Kyle Broflovski i Kenny McCormick mieszkają w zaśnieżonym miasteczku w stanie Colorado, USA. Nie jest to takie całkiem zwykłe miasteczko, bo często jest nawiedzane przez kosmitów. Nieopodal stoi czynny wulkan. W niektórych odcinkach znajdują się nawiązania do znanych osób showbiznesu.",
+  "poster": "https://image.tmdb.org/t/p/w185/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+  "tmdb": 8.331,
+  "cast": [
+   "Trey Parker",
+   "Matt Stone",
+   "Mona Marshall",
+   "Jennifer Howell"
+  ],
+  "directors": [
+   "Trey Parker",
+   "Matt Stone"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   },
+   {
+    "n": 2,
+    "eps": 18
+   },
+   {
+    "n": 3,
+    "eps": 17
+   },
+   {
+    "n": 4,
+    "eps": 17
+   },
+   {
+    "n": 5,
+    "eps": 14
+   },
+   {
+    "n": 6,
+    "eps": 17
+   },
+   {
+    "n": 7,
+    "eps": 15
+   },
+   {
+    "n": 8,
+    "eps": 14
+   },
+   {
+    "n": 9,
+    "eps": 14
+   },
+   {
+    "n": 10,
+    "eps": 14
+   },
+   {
+    "n": 11,
+    "eps": 14
+   },
+   {
+    "n": 12,
+    "eps": 14
+   },
+   {
+    "n": 13,
+    "eps": 14
+   },
+   {
+    "n": 14,
+    "eps": 14
+   },
+   {
+    "n": 15,
+    "eps": 14
+   },
+   {
+    "n": 16,
+    "eps": 14
+   },
+   {
+    "n": 17,
+    "eps": 10
+   },
+   {
+    "n": 18,
+    "eps": 10
+   },
+   {
+    "n": 19,
+    "eps": 10
+   },
+   {
+    "n": 20,
+    "eps": 10
+   },
+   {
+    "n": 21,
+    "eps": 10
+   },
+   {
+    "n": 22,
+    "eps": 10
+   },
+   {
+    "n": 23,
+    "eps": 10
+   },
+   {
+    "n": 24,
+    "eps": 2
+   },
+   {
+    "n": 25,
+    "eps": 6
+   },
+   {
+    "n": 26,
+    "eps": 6
+   },
+   {
+    "n": 27,
+    "eps": 5
+   },
+   {
+    "n": 28,
+    "eps": 5
+   },
+   {
+    "n": 29,
+    "eps": 6
+   },
+   {
+    "n": 30,
+    "eps": 10
+   }
+  ],
+  "runtime": 22,
+  "id": "17981466638856gye",
+  "list": "watch",
+  "added": 1798146663885
+ },
+ {
+  "filmweb": "",
   "tmdbId": 335984,
   "type": "movie",
   "title": "Blade Runner 2049",
