@@ -116,6 +116,13 @@ button.rank{background:none;border:0;width:100%;text-align:left;padding:6px 0}.s
 .grid .row.open{grid-column:1/-1;grid-template-columns:96px 1fr auto}.grid .row.open img,.grid .row.open .noimg{width:96px}.grid .row.open p{-webkit-line-clamp:3}
 .grid .row.open .acts{flex-direction:column;flex-wrap:nowrap}.grid .row.open .acts button{flex:none;font-size:1rem}
 @media(max-width:620px){.grid .row.open{grid-template-columns:72px 1fr}.grid .row.open img,.grid .row.open .noimg{width:72px}.grid .row.open .acts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}}
+#list.grid{grid-auto-flow:row dense}
+.grid .row:not(.open){display:flex;flex-direction:column;height:var(--tile,auto)}
+.grid .row:not(.open) .info{flex:1}
+.grid .row:not(.open) .acts{margin-top:auto}
+.row:not(.open):not(.drag):not(.over):hover{transform:translateY(-3px)}
+.eps{animation:epsIn .32s ease}@keyframes epsIn{from{opacity:0;transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.eps{animation:none}.row:hover{transform:none!important}}
 </style>
 </head>
 <body>
@@ -276,10 +283,16 @@ function place(id,tid,after){
   movies.splice(after?j+1:j,0,a);
   save();
 }
+function fitTiles(){
+  const l=$('#list');l.style.removeProperty('--tile');
+  if(!l.classList.contains('grid'))return;
+  const h=Math.max(0,...[...l.querySelectorAll('.row:not(.open)')].map(e=>e.offsetHeight));
+  if(h)l.style.setProperty('--tile',h+'px');
+}
 function flip(before){
   document.querySelectorAll('#list .row').forEach(el=>{
     const a=before.get(el.dataset.id),b=el.getBoundingClientRect();
-    if(a){const dx=a.left-b.left,dy=a.top-b.top;if(dx||dy)el.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:300,easing:'cubic-bezier(.2,.8,.2,1)'})}
+    if(a){const dx=a.left-b.left,dy=a.top-b.top;if(dx||dy)el.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}],{duration:420,easing:'cubic-bezier(.22,1,.36,1)'})}
     else if(!fresh.has(el.dataset.id))el.animate([{opacity:0,transform:'translateY(10px) scale(.98)'},{opacity:1,transform:'none'}],{duration:260,easing:'ease-out'});
   });
 }
@@ -402,6 +415,7 @@ function render(){
   $('#list').className=layout==='grid'?'grid':'';$('#hint').textContent=canDrag?L('Drag titles to reorder (or use ↑ ↓)'):'';document.querySelectorAll('.lay').forEach(b=>b.classList.toggle('on',b.dataset.lay===layout));
   const before=new Map([...document.querySelectorAll('#list .row')].map(e=>[e.dataset.id,e.getBoundingClientRect()]));
   $('#list').innerHTML=V.length?V.map(row).join(''):`<p class="empty">${inTab.length?L('No movies match these filters.'):!owner?L('Nothing on this list yet.'):tab==='watch'?L('Your watchlist is empty. Search above to add a movie.'):L('Nothing here yet. Mark a watched movie to recommend it.')}</p>`;
+  fitTiles();
   if(booted&&!matchMedia('(prefers-reduced-motion:reduce)').matches)flip(before);
 }
 
@@ -467,7 +481,7 @@ document.addEventListener('click',e=>{
     const id=b.closest('.row').dataset.id,m=movies.find(x=>String(x.id)===id);
     if(b.dataset.act==='to'){if(m.list==='watch'&&b.dataset.to!=='watch')confetti(b,150);m.list=b.dataset.to;save()}
     if(b.dataset.act==='again'){if(m.again){delete m.again;confetti(b,150)}else{m.again=true;if(m.type==='tv')m.w=[]}save()}
-    if(b.dataset.act==='eps'){openEps.has(m.id)?openEps.delete(m.id):openEps.add(m.id);render();if(openEps.has(m.id))document.querySelector('.row[data-id="'+CSS.escape(String(m.id))+'"]')?.scrollIntoView({block:'nearest',behavior:'smooth'})}
+    if(b.dataset.act==='eps'){openEps.has(m.id)?openEps.delete(m.id):(openEps.clear(),openEps.add(m.id));render();if(openEps.has(m.id))document.querySelector('.row[data-id="'+CSS.escape(String(m.id))+'"]')?.scrollIntoView({block:'nearest',behavior:'smooth'})}
     if(b.dataset.act==='ep')tick(m,[b.dataset.k],b);
     if(b.dataset.act==='all'){const x=m.seasons.find(q=>q.n==b.dataset.s);tick(m,Array.from({length:x.eps},(_,i)=>x.n+'x'+(i+1)),b)}
     if(b.dataset.act==='up'||b.dataset.act==='dn'){const t=shown[shown.indexOf(id)+(b.dataset.act==='up'?-1:1)];if(t)place(id,t,b.dataset.act==='dn')}
@@ -511,6 +525,7 @@ $('#doImport').onclick=()=>bulk($('#bt').value,$('#btype').value,$('#blist').val
 $('#bf').onchange=async e=>{const f=e.target.files[0];if(f){$('#bt').value=($('#bt').value+'\n'+await f.text()).trim();e.target.value=''}};
 $('#lang').onchange=e=>{lang=e.target.value;store.set('lang',lang);i18n();render()};
 $('#pdfBtn').onclick=pdf;
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(fitTiles,150)});
 let drag='';
 $('#list').addEventListener('dragstart',e=>{const r=e.target.closest('.row');if(!r||!canDrag)return;drag=r.dataset.id;r.classList.add('drag');e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',drag)});
 $('#list').addEventListener('dragover',e=>{if(!drag)return;e.preventDefault();const r=e.target.closest('.row');document.querySelectorAll('.row.over').forEach(x=>x!==r&&x.classList.remove('over'));if(r&&r.dataset.id!==drag)r.classList.add('over')});
