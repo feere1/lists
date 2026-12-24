@@ -1,1 +1,1326 @@
-[]
+[
+ {
+  "filmweb": "",
+  "tmdbId": 776305,
+  "type": "movie",
+  "title": "Belle",
+  "orig": "竜とそばかすの姫",
+  "year": 2021,
+  "genres": [
+   "Animation",
+   "Science Fiction",
+   "Drama",
+   "Music"
+  ],
+  "desc": "Suzu is a 17-year-old high-school student living in a rural town with her father. Wounded by the loss of her mother at a young age, Suzu one day discovers the massive online world \"U\" and dives into this alternate reality as her avatar, Belle. Before long, all of U's eyes are fixed on Belle, when, suddenly, a mysterious, dragon-like figure appears before her.",
+  "poster": "https://image.tmdb.org/t/p/w185/fYHOD4pxZQk4rsP2tQrZI5uBlZV.jpg",
+  "tmdb": 7.59,
+  "directors": [
+   "Mamoru Hosoda"
+  ],
+  "runtime": 121,
+  "id": "1798116301058blcu",
+  "list": "seen",
+  "added": 1798116301058
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 11621,
+  "type": "movie",
+  "title": "Porco Rosso",
+  "orig": "紅の豚",
+  "year": 1992,
+  "genres": [
+   "Animation",
+   "Adventure",
+   "Fantasy"
+  ],
+  "desc": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
+  "poster": "https://image.tmdb.org/t/p/w185/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
+  "tmdb": 7.788,
+  "directors": [
+   "Hayao Miyazaki"
+  ],
+  "runtime": 93,
+  "id": "1798116255959cmky",
+  "list": "seen",
+  "added": 1798116255960
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 198375,
+  "type": "movie",
+  "title": "The Garden of Words",
+  "orig": "言の葉の庭",
+  "year": 2013,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Romance"
+  ],
+  "desc": "Takao, who is training to become a shoemaker, skipped school and is sketching shoes in a Japanese-style garden. He meets a mysterious woman, Yukino, who is older than him. Then, without arranging the times, the two start to see each other again and again, but only on rainy days. They deepen their relationship and open up to each other. But the end of the rainy season soon approaches.",
+  "poster": "https://image.tmdb.org/t/p/w185/mXUCVq3HMtS4Y9IQ8vmEOPyN0vH.jpg",
+  "tmdb": 7.59,
+  "directors": [
+   "Makoto Shinkai"
+  ],
+  "runtime": 46,
+  "id": "17981162436746cpk",
+  "list": "seen",
+  "added": 1798116243674
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 119100,
+  "type": "tv",
+  "title": "BOCCHI THE ROCK!",
+  "orig": "ぼっち・ざ・ろっく！",
+  "year": 2022,
+  "genres": [
+   "Animation",
+   "Comedy"
+  ],
+  "desc": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true.",
+  "poster": "https://image.tmdb.org/t/p/w185/Af4tZ3eKjKWXG4vfiQ8R1NJomAP.jpg",
+  "tmdb": 8.4,
+  "directors": [
+   "Yusuke Kawakami",
+   "Yuusuke Yamamoto"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "id": "1798116220049unvq",
+  "list": "rec",
+  "added": 1798116220049
+ },
+ {
+  "filmweb": "",
+  "tmdbId": 12477,
+  "type": "movie",
+  "title": "Grave of the Fireflies",
+  "orig": "火垂るの墓",
+  "year": 1988,
+  "genres": [
+   "Animation",
+   "Drama",
+   "War"
+  ],
+  "desc": "In the final months of World War II, 14-year-old Seita and his sister Setsuko are orphaned when their mother is killed during an air raid in Kobe, Japan. After a falling out with their aunt, they move into an abandoned bomb shelter. With no surviving relatives and their emergency rations depleted, Seita and Setsuko struggle to survive.",
+  "poster": "https://image.tmdb.org/t/p/w185/k9tv1rXZbOhH7eiCk378x61kNQ1.jpg",
+  "tmdb": 8.451,
+  "directors": [
+   "Isao Takahata"
+  ],
+  "runtime": 89,
+  "id": "1798116137311ag9i",
+  "list": "rec",
+  "added": 1798116137311
+ },
+ {
+  "tmdbId": 255358,
+  "type": "tv",
+  "title": "THE GHOST IN THE SHELL",
+  "orig": "攻殻機動隊 THE GHOST IN THE SHELL",
+  "year": 2026,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "2029, a near-future Japan. The full cyborg Motoko Kusanagi envisions a task force that preemptively strikes emerging threats. She and her team are scouted by Daisuke Aramaki as Public Security Section 9, AKA the \"Shell Squad.\" An international conspiracy hints at a hacker known as The \"Puppet Master.\" What fate awaits Kusanagi? What is the hacker's endgame?",
+  "poster": "https://image.tmdb.org/t/p/w185/nUXjSyXAQZhOf32e6lkLX6C6Rf3.jpg",
+  "tmdb": 8.017,
+  "directors": [
+   "Mokochan",
+   "Toru Hasutani"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116074544-0",
+  "list": "rec",
+  "added": 1798116074544
+ },
+ {
+  "tmdbId": 13916,
+  "type": "tv",
+  "title": "Death Note",
+  "orig": "DEATH NOTE",
+  "year": 2006,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
+  "poster": "https://image.tmdb.org/t/p/w185/tCZFfYTIwrR7n94J6G14Y4hAFU6.jpg",
+  "tmdb": 8.613,
+  "directors": [
+   "Tomohiko Ito",
+   "Tetsuro Araki"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 37
+   }
+  ],
+  "runtime": 22,
+  "filmweb": "",
+  "id": "1798116074544-1",
+  "list": "rec",
+  "added": 1798116074543
+ },
+ {
+  "tmdbId": 31718,
+  "type": "tv",
+  "title": "Darker than Black",
+  "orig": "-黒の契約者-",
+  "year": 2007,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy",
+   "Mystery"
+  ],
+  "desc": "Ten years ago, a mysterious spatial anomaly now known as \"Heaven's Gate\" appeared in South America, shortly followed by the opening of \"Hell's Gate\" in Tokyo altering the sky and wreaking havoc on the landscape. The real stars disappeared, replaced by false stars. During this time, people possessing various special abilities — called \"Contractors\" — emerged, each capable of different supernatural feats. Following the disastrous Heaven's War, the United States lost its dominant position as a superpower to a mysterious organization named the Syndicate. The story revolves around a Chinese contractor codenamed \"Hei\" as he undertakes various espionage and assassination missions in Tokyo.",
+  "poster": "https://image.tmdb.org/t/p/w185/mPvVMKMsQGCV6dlLAtCKT9CsSWN.jpg",
+  "tmdb": 7.588,
+  "directors": [
+   "Tensai Okamura",
+   "Takebumi Anzai"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 25
+   },
+   {
+    "n": 2,
+    "eps": 12
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116074544-2",
+  "list": "rec",
+  "added": 1798116074542
+ },
+ {
+  "tmdbId": 75214,
+  "type": "tv",
+  "title": "Violet Evergarden",
+  "orig": "ヴァイオレット・エヴァーガーデン",
+  "year": 2018,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy",
+   "War & Politics"
+  ],
+  "desc": "The war is over, and Violet Evergarden needs a job. Scarred and emotionless, she takes a job as a letter writer to understand herself and her past.",
+  "poster": "https://image.tmdb.org/t/p/w185/61EwFPqc0r1uJo6la49J55F8bQ8.jpg",
+  "tmdb": 8.507,
+  "directors": [
+   "Haruka Fujita",
+   "Taichi Ishidate"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116074544-3",
+  "list": "rec",
+  "added": 1798116074541
+ },
+ {
+  "tmdbId": 114410,
+  "type": "tv",
+  "title": "Chainsaw Man",
+  "orig": "チェンソーマン",
+  "year": 2022,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy",
+   "Drama"
+  ],
+  "desc": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash.",
+  "poster": "https://image.tmdb.org/t/p/w185/npdB6eFzizki0WaZ1OvKcJrWe97.jpg",
+  "tmdb": 8.511,
+  "directors": [
+   "Masato Nakazono",
+   "Tatsuya Yoshihara"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-4",
+  "list": "rec",
+  "added": 1798116074540
+ },
+ {
+  "tmdbId": 67043,
+  "type": "tv",
+  "title": "91 Days",
+  "orig": "91Days",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Crime",
+   "Drama",
+   "Action & Adventure"
+  ],
+  "desc": "During Prohibition, the law is powerless and the mob rules Lawless, a town that thrives on the black market sale of illicitly brewed liquor. Avilio returns to town after a time away, following a lead on the murder of his family.",
+  "poster": "https://image.tmdb.org/t/p/w185/zrSxmvaHLvr6nqUOQ3R0uPl12v4.jpg",
+  "tmdb": 7.6,
+  "directors": [
+   "Hiro Kaburagi",
+   "Tomoko Hiramuki"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-5",
+  "list": "rec",
+  "added": 1798116074539
+ },
+ {
+  "tmdbId": 207228,
+  "type": "tv",
+  "title": "Kimi no na wa",
+  "orig": "君の名は",
+  "year": 1991,
+  "genres": [
+   "Drama"
+  ],
+  "desc": "A story of a man and a woman who meet amid the Great Tokyo Air Raid in 1945.",
+  "poster": "https://image.tmdb.org/t/p/w185/ApPIfZotblqFAEfbdDdsByrmQOD.jpg",
+  "tmdb": 8,
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 312
+   }
+  ],
+  "runtime": 15,
+  "filmweb": "",
+  "id": "1798116074544-6",
+  "list": "rec",
+  "added": 1798116074538
+ },
+ {
+  "tmdbId": 8838,
+  "type": "tv",
+  "title": "Texhnolyze",
+  "orig": "TEXHNOLYZE",
+  "year": 2003,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Denizens of Lux have come to call it \"The City\" and treat it as a sentient force. Three factions vie for control of the city: the Organo, a strictly professional conglomerate with ties to the criminal underworld in the prosthetics business; the Union, a fanatical populist group interfering with Organo's affairs; and Racan, a marauding group of Texhnolyzed youths.",
+  "poster": "https://image.tmdb.org/t/p/w185/9SMf3BS3cpz8qFXyLtgNZCSOD7i.jpg",
+  "tmdb": 6.918,
+  "directors": [
+   "Nanako Shimazaki",
+   "Sayo Yamamoto"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 20
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116074544-7",
+  "list": "rec",
+  "added": 1798116074537
+ },
+ {
+  "tmdbId": 1097,
+  "type": "tv",
+  "title": "Ergo Proxy",
+  "orig": "エルゴプラクシー",
+  "year": 2006,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Thousands of years after Earth’s atmosphere was destroyed, adventure blooms in the strangest of places. The domed city of Romdo is supposed to be perfect, but Re-l Mayer, a young female inspector from the Civilian Intelligence Office, knows better. In this place where humans and robots coexist, she receives a strange message: something is awakening!",
+  "poster": "https://image.tmdb.org/t/p/w185/tHcce6PKnhNBneSMbadI4jynHpY.jpg",
+  "tmdb": 7.667,
+  "directors": [
+   "Shukou Murase",
+   "Kei Tsunematsu"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 23
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116074544-8",
+  "list": "rec",
+  "added": 1798116074536
+ },
+ {
+  "tmdbId": 43865,
+  "type": "tv",
+  "title": "Psycho-Pass",
+  "orig": "PSYCHO-PASS サイコパス",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Crime",
+   "Sci-Fi & Fantasy",
+   "Action & Adventure"
+  ],
+  "desc": "In the near future, it's possible to measure each person's potential for violence. Inspector Akane Tsunemori joins a special unit of the police force that chases down those determined to be prospective criminals.",
+  "poster": "https://image.tmdb.org/t/p/w185/zXMYLmqRrKDz28unvu9HRI5uNCM.jpg",
+  "tmdb": 7.8,
+  "directors": [
+   "Naoyoshi Shiotani",
+   "Yuuzou Satou"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 22
+   },
+   {
+    "n": 2,
+    "eps": 11
+   },
+   {
+    "n": 3,
+    "eps": 8
+   }
+  ],
+  "runtime": 28,
+  "filmweb": "",
+  "id": "1798116074544-9",
+  "list": "rec",
+  "added": 1798116074535
+ },
+ {
+  "tmdbId": 30981,
+  "type": "tv",
+  "title": "Monster",
+  "orig": "MONSTER",
+  "year": 2004,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Crime"
+  ],
+  "desc": "Kenzou Tenma, a Japanese brain surgeon in Germany, finds his life in utter turmoil after getting involved with a psychopath that was once a former patient.",
+  "poster": "https://image.tmdb.org/t/p/w185/n5XNKXnoXpoXyfiCtXHOf8q8PFM.jpg",
+  "tmdb": 8.516,
+  "directors": [
+   "Ryosuke Nakamura",
+   "Masayuki Kojima"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 74
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-10",
+  "list": "rec",
+  "added": 1798116074534
+ },
+ {
+  "tmdbId": 297829,
+  "type": "tv",
+  "title": "Silent Voices: A Journey Without Farewells",
+  "orig": "Silent Voices: A Journey Without Farewells",
+  "year": 2025,
+  "genres": [],
+  "desc": "Their grief echoes through the corridors of memory, a haunting reminder of the fragility of life. Yet, amidst the sorrow, there is a profound strength that emerges, a resilience born from love and the enduring bonds that can never truly be severed. These families come together, sharing stories and memories, finding solace in the understanding and support of one another. Through their unity, they transform their pain into a beacon of hope, ensuring that their children's legacies live on, shining brightly in the hearts of all who hear their tales.",
+  "poster": "",
+  "tmdb": 0,
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 1
+   }
+  ],
+  "runtime": 0,
+  "filmweb": "",
+  "id": "1798116074544-11",
+  "list": "rec",
+  "added": 1798116074533
+ },
+ {
+  "tmdbId": 65329,
+  "type": "tv",
+  "title": "Hyouka",
+  "orig": "氷菓",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Comedy"
+  ],
+  "desc": "Oreki Houtarou is a minimalistic high school boy. One day, he joins the Classic Literature Club at his elder sister's request. There he meets Chitanda Eru, Fukube Satoshi, and Ibara Mayaka. Chitanda is a calm beautiful girl but she turns into an embodiment of curiosity once she says, \"I'm curious.\" Fukube is a smiling boy with a fantastic memory who calls himself a database. Ibara is a short girl and is strict with others and herself. They begin to investigate a case that occurred 45 years ago. Hints of the mystery are buried in an old collection of works of the former members of Classics Club. The collection is titled \"Hyouka.\"",
+  "poster": "https://image.tmdb.org/t/p/w185/qoAig2n9LkukqnizytaBtOSwif7.jpg",
+  "tmdb": 8.086,
+  "directors": [
+   "Yasuhiro Takemoto",
+   "Hiroko Utsumi"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 22
+   }
+  ],
+  "runtime": 26,
+  "filmweb": "",
+  "id": "1798116074544-12",
+  "list": "rec",
+  "added": 1798116074532
+ },
+ {
+  "tmdbId": 61289,
+  "type": "tv",
+  "title": "Aoi Bungaku Series",
+  "orig": "青い文学シリーズ",
+  "year": 2009,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Mystery"
+  ],
+  "desc": "An animated adaptation of six classical Japanese literature pieces, including No Longer Human (Ningen Shikkaku) and Run, Melos (Hashire, Melos) by Osamu Dazai, Kokoro by Natsume Souseki, Hell Screen (Jigoku Hen) and The Spider's Thread (Kumo no Ito) by Ryunosuke Akutagawa and In the Forest, Under Cherries in Full Bloom (Sakura no Mori no Mankai no Shita) by Ango Sakaguchi.",
+  "poster": "https://image.tmdb.org/t/p/w185/ht1PGrCdSY95E1Zh22ZNU7033MF.jpg",
+  "tmdb": 6.85,
+  "directors": [
+   "Issei Kume",
+   "Tetsuro Araki"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-13",
+  "list": "rec",
+  "added": 1798116074531
+ },
+ {
+  "tmdbId": 890,
+  "type": "tv",
+  "title": "Neon Genesis Evangelion",
+  "orig": "新世紀エヴァンゲリオン",
+  "year": 1995,
+  "genres": [
+   "Sci-Fi & Fantasy",
+   "Animation",
+   "Drama"
+  ],
+  "desc": "At the turn of the century, the Angels returned to Earth, seeking to wipe out humanity in an apocalyptic fury. Devastated, mankind's last remnants moved underground to wait for the day when the Angels would come back to finish the job. Fifteen years later, that day has come... but this time, humanity is ready to fight back with terrifying bio-mechanical weapons known as the Evangelions. Watch as Shinji, Rei, Asuka and the rest of the mysterious shadow agency Nerv battle to save earth from total annihilation.",
+  "poster": "https://image.tmdb.org/t/p/w185/y2ah9t0navXyIvoHg1uIbIHO3tt.jpg",
+  "tmdb": 8.6,
+  "directors": [
+   "Kazuya Tsurumaki",
+   "Masayuki"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 26
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116074544-14",
+  "list": "rec",
+  "added": 1798116074530
+ },
+ {
+  "tmdbId": 132131,
+  "type": "tv",
+  "title": "Perfect Blue Lecture Series",
+  "orig": "パーフェクトブルー講座",
+  "year": 2008,
+  "genres": [
+   "Documentary",
+   "Animation"
+  ],
+  "desc": "Director Satoshi Kon examines individual scenes from the movie \"Perfect Blue\"",
+  "poster": "https://image.tmdb.org/t/p/w185/jI2Qu1FDrLwNfpWLVHzQXL490b1.jpg",
+  "tmdb": 8,
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 3
+   }
+  ],
+  "runtime": 35,
+  "filmweb": "",
+  "id": "1798116074544-15",
+  "list": "rec",
+  "added": 1798116074529
+ },
+ {
+  "tmdbId": 233221,
+  "type": "tv",
+  "title": "Oh My Ghost Clients",
+  "orig": "노무사 노무진",
+  "year": 2025,
+  "genres": [
+   "Comedy",
+   "Mystery",
+   "Sci-Fi & Fantasy",
+   "Drama"
+  ],
+  "desc": "No Mu-jin is a labor attorney who happens to see ghosts. After coming back from the brink of death, he begins solving labor problems requested by ghosts.",
+  "poster": "https://image.tmdb.org/t/p/w185/ysc63ghJEM5mXBd9qWEgB0ohWTy.jpg",
+  "tmdb": 8.038,
+  "directors": [
+   "Yim Soon-rye"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 10
+   }
+  ],
+  "runtime": 70,
+  "filmweb": "",
+  "id": "1798116074544-16",
+  "list": "rec",
+  "added": 1798116074528
+ },
+ {
+  "tmdbId": 61421,
+  "type": "tv",
+  "title": "Terror in Resonance",
+  "orig": "残響のテロル",
+  "year": 2014,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Crime"
+  ],
+  "desc": "In an alternate version of the present, Tokyo has been decimated by a shocking terrorist attack, and the only hint to the identity of the culprit is a bizarre video uploaded to the internet. The police, baffled by this cryptic clue, are powerless to stop the paranoia spreading across the population. While the world searches for a criminal mastermind to blame for this tragedy, two mysterious children - children who shouldn't even exist - masterfully carry out their heinous plan. Cursed to walk through this world with the names Nine and Twelve, the two combine to form \"Sphinx,\" a clandestine entity determine to wake the people from their slumber - and pull the trigger on this world.",
+  "poster": "https://image.tmdb.org/t/p/w185/qa4an6FYwTXAeiOk5zHyZsJ4CNx.jpg",
+  "tmdb": 7.722,
+  "directors": [
+   "Yuzuru Tachikawa",
+   "Heo Pyoung-kang"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 11
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116074544-17",
+  "list": "rec",
+  "added": 1798116074527
+ },
+ {
+  "tmdbId": 1087,
+  "type": "tv",
+  "title": "Serial Experiments Lain",
+  "orig": "serial experiments lain",
+  "year": 1998,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy",
+   "Mystery"
+  ],
+  "desc": "Lain—driven by the abrupt suicide of a classmate—logs on to the Wired and promptly loses herself in a twisted mass of hallucinations, memories, and interconnected-psyches.",
+  "poster": "https://image.tmdb.org/t/p/w185/93M6d0pAqVQySKrp43LfBYDTvZ.jpg",
+  "tmdb": 8.2,
+  "directors": [
+   "Ryutaro Nakamura",
+   "Masahiko Murata"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-18",
+  "list": "rec",
+  "added": 1798116074526
+ },
+ {
+  "tmdbId": 34152,
+  "type": "tv",
+  "title": "Boogiepop Phantom",
+  "orig": "ブギーポップは笑わない Boogiepop Phantom",
+  "year": 2000,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Drama"
+  ],
+  "desc": "Five years ago, a string of grisly murders shook the city to its core and now the rumors have begun once more. Boogiepop... Everyone knows about Boogiepop: meet her one dark night and you are taken. People tell each other the stories and laugh: no one believes that she can possibly exist in this day and age. Still, strange things appear to be going on and the darkness is taking on many forms. Something is out there.",
+  "poster": "https://image.tmdb.org/t/p/w185/4zqOHpfMMFIA945fRJs4EBmKW2i.jpg",
+  "tmdb": 6.9,
+  "directors": [
+   "Takashi Watanabe",
+   "Kenji Yasuda"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-19",
+  "list": "rec",
+  "added": 1798116074525
+ },
+ {
+  "tmdbId": 284644,
+  "type": "tv",
+  "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+  "orig": "暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+  "year": 2025,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Akira Oda and his high school classmates are summoned to another world! While the other students are granted cheat abilities through the summoning, Akira merely gains the abilities of a mediocre \"assassin.\" However, his status soon surpasses \"hero,\" the strongest profession. After Akira becomes suspicious of the King behind the summoning, he is falsely framed for a crime and forced to flee.",
+  "poster": "https://image.tmdb.org/t/p/w185/oQk3aXYEa4TMd9rAYgzDpAYTU8P.jpg",
+  "tmdb": 7.095,
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116074544-21",
+  "list": "rec",
+  "added": 1798116074523
+ },
+ {
+  "tmdbId": 53352,
+  "type": "tv",
+  "title": "House of Five Leaves",
+  "orig": "さらい屋 五葉",
+  "year": 2010,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Crime"
+  ],
+  "desc": "Rônin Akitsu Masanosuke is a skilled swordsman, but his personality often causes him to be let go from his job. One day he encounters Yaichi, the leader of a group calling itself \"Five Leaves\" and takes a job from him as a bodyguard. Though he is worried about their intentions, he feels there is something more to the group and agrees to work with them.",
+  "poster": "https://image.tmdb.org/t/p/w185/yBH1v416DRMY8ZFAtYp9PC7cNOi.jpg",
+  "tmdb": 7.462,
+  "directors": [
+   "Kotomi Deai",
+   "Ryuichi Kimura"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116162029-2",
+  "list": "seen",
+  "added": 1798116162027
+ },
+ {
+  "tmdbId": 322162,
+  "type": "tv",
+  "title": "Monogatari Series: Off & Monster Season",
+  "orig": "〈物語〉シリーズ オフ＆モンスターシーズン",
+  "year": 2024,
+  "genres": [
+   "Comedy",
+   "Mystery",
+   "Animation",
+   "Drama"
+  ],
+  "desc": "Koyomi Araragi spent his last year of high school helping girls in his town resolve various supernatural afflictions. But now Araragi has departed for university, leaving his friends to fend for themselves against new problems and curses that plague them. Yotsugi Ononoki, once a human corpse and now a living doll, takes residence in Araragi's home, keeping watch over his sister Tsukihi, a girl harboring a mystical secret of her own. As part of her duties, Yotsugi fills Araragi's vacated role as occult expert, assisting others in town with their issues.",
+  "poster": "https://image.tmdb.org/t/p/w185/6UEW1ioAGNWGqdoVR900XI3HpCe.jpg",
+  "tmdb": 1,
+  "directors": [],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 14
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116162029-3",
+  "list": "seen",
+  "added": 1798116162026
+ },
+ {
+  "tmdbId": 61901,
+  "type": "tv",
+  "title": "Death Parade",
+  "orig": "デス・パレード",
+  "year": 2015,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Mystery"
+  ],
+  "desc": "There is a place after death that’s neither heaven nor hell. A bar that serves you one chance to win. You cannot leave until the game is over, and when it is, your life may be too.",
+  "poster": "https://image.tmdb.org/t/p/w185/q95PaZEpjfNzmz3c0TFFAG6lc7S.jpg",
+  "tmdb": 7.967,
+  "directors": [
+   "Yuzuru Tachikawa"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116162029-4",
+  "list": "seen",
+  "added": 1798116162025
+ },
+ {
+  "tmdbId": 43967,
+  "type": "tv",
+  "title": "Girls und Panzer",
+  "orig": "ガールズ&パンツァー",
+  "year": 2012,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Action & Adventure"
+  ],
+  "desc": "In this world, Sensha-do (戦車道), the art of tank-combat, is a traditional Japanese martial art for girls. Miho, a girl who just transferred into the Ōrai Girls' Academy in Ibaraki Prefecture, has been ordered by the academy's student council chairperson to join the school team and compete in the national Sensha-do championships.",
+  "poster": "https://image.tmdb.org/t/p/w185/hKEgErh0c9ljzHyODohZWzapI9U.jpg",
+  "tmdb": 7,
+  "directors": [
+   "Tsutomu Mizushima",
+   "Atsushi Kobayashi"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116162029-5",
+  "list": "seen",
+  "added": 1798116162024
+ },
+ {
+  "tmdbId": 203737,
+  "type": "tv",
+  "title": "【OSHI NO KO】",
+  "orig": "【推しの子】",
+  "year": 2023,
+  "genres": [
+   "Animation",
+   "Drama"
+  ],
+  "desc": "A small-town doctor gets sucked into the ruthless world of show business when he crosses paths with a popular teen idol who holds a secret.",
+  "poster": "https://image.tmdb.org/t/p/w185/qoW507a8RoGbpILCxt2N87USn8H.jpg",
+  "tmdb": 8.277,
+  "directors": [
+   "Daisuke Hiramaki",
+   "Ciao Nekotomi"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 35
+   }
+  ],
+  "runtime": 54,
+  "filmweb": "",
+  "id": "1798116162029-6",
+  "list": "seen",
+  "added": 1798116162023
+ },
+ {
+  "tmdbId": 46671,
+  "type": "tv",
+  "title": "The Future Diary",
+  "orig": "未来日記",
+  "year": 2011,
+  "genres": [
+   "Action & Adventure",
+   "Animation",
+   "Drama",
+   "Mystery"
+  ],
+  "desc": "Reality quickly unravels when antisocial Yukiteru is called into a death match against 11 other mentally scarred individuals. Each player has a prophetic device tuned to their personality, giving them control over their future—and the fate of their foes.",
+  "poster": "https://image.tmdb.org/t/p/w185/lQ466CW06VQ30SbHupdLLfxF234.jpg",
+  "tmdb": 7.554,
+  "directors": [
+   "Naoto Hosoda",
+   "Yuuji Yanase"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 26
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116162029-9",
+  "list": "seen",
+  "added": 1798116162020
+ },
+ {
+  "tmdbId": 1429,
+  "type": "tv",
+  "title": "Attack on Titan",
+  "orig": "進撃の巨人",
+  "year": 2013,
+  "genres": [
+   "Animation",
+   "Sci-Fi & Fantasy",
+   "Action & Adventure"
+  ],
+  "desc": "100 years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those within the city clung to the illusion of a peaceful existence until the day that dream was shattered, and their slim chance at survival was reduced to one horrifying choice: kill – or be devoured!",
+  "poster": "https://image.tmdb.org/t/p/w185/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg",
+  "tmdb": 8.691,
+  "directors": [
+   "Tetsuro Araki",
+   "Masashi Koizuka"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 25
+   },
+   {
+    "n": 2,
+    "eps": 12
+   },
+   {
+    "n": 3,
+    "eps": 22
+   },
+   {
+    "n": 4,
+    "eps": 28
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116374545-0",
+  "list": "watch",
+  "added": 1798116374545
+ },
+ {
+  "tmdbId": 61374,
+  "type": "tv",
+  "title": "Tokyo Ghoul",
+  "orig": "東京喰種トーキョーグール",
+  "year": 2014,
+  "genres": [
+   "Animation",
+   "Drama",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Ken Kaneki, a bookworm college student, meets Rize, a girl his own age with whom he shares many interests.",
+  "poster": "https://image.tmdb.org/t/p/w185/1m4RlC9BTCbyY549TOdVQ5NRPcR.jpg",
+  "tmdb": 8.2,
+  "directors": [
+   "Toshinori Watanabe",
+   "Shuhei Morita"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 12
+   },
+   {
+    "n": 2,
+    "eps": 12
+   },
+   {
+    "n": 3,
+    "eps": 12
+   },
+   {
+    "n": 4,
+    "eps": 12
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116374545-1",
+  "list": "watch",
+  "added": 1798116374544
+ },
+ {
+  "tmdbId": 36581,
+  "type": "tv",
+  "title": "Shiki",
+  "orig": "屍鬼",
+  "year": 2010,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Sotobamura is a small village with around 1300 residents; so small the village isn't even connected to a single highway. An isolated village in which old customs, such as the burial of the dead, are still practiced. One day, the bodies of three people are found dead. Although Ozaki Toshio, the village's lone doctor, feels uncertain, he treats the deaths as a normal occurrence. However, in the days following, the villagers start to die one after the other.",
+  "poster": "https://image.tmdb.org/t/p/w185/zsWbTnNwNjqWvgZ9gqTcK9WLoWy.jpg",
+  "tmdb": 7.956,
+  "directors": [
+   "Tetsuro Amino",
+   "Yasuo Tsuchiya"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 22
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116374545-2",
+  "list": "watch",
+  "added": 1798116374543
+ },
+ {
+  "tmdbId": 34801,
+  "type": "tv",
+  "title": "Wolf's Rain",
+  "orig": "WOLF'S RAIN",
+  "year": 2003,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Drama",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Paradise—a legend, a myth, and a hopeless dream in a world that has become a wasteland. It is not meant for everyone, only the wolves thought to be extinct yet still roam the lands. When the Flower Maiden awakens, the path to the end will open.\n\nKiba, a lone white wolf, wanders into a poverty stricken city on a quest. The scent of Lunar Flowers and the will to find Paradise is all he has. Along the way, he runs into other outcast wolves—Tsume, Hige, and Toboe, each with their own story and troubles. Fate bringing them together, they seek out the Flower Maiden, Cheza, and their way to Paradise. But, doing so is no simple matter. Up against a world that fears them and a man with mysterious abilities, their journey is overrun with challenges and worse—sacrifices. With limited time, they must fight to protect Cheza against everyone who seeks her and discover the hidden path to their destiny.",
+  "poster": "https://image.tmdb.org/t/p/w185/hq08XLuaZslknCZcSrNMaMY10tQ.jpg",
+  "tmdb": 7.764,
+  "directors": [
+   "Tensai Okamura",
+   "Ikuro Sato"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 26
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116374545-3",
+  "list": "watch",
+  "added": 1798116374542
+ },
+ {
+  "tmdbId": 204832,
+  "type": "tv",
+  "title": "MASHLE: MAGIC AND MUSCLES",
+  "orig": "マッシュル-MASHLE-",
+  "year": 2023,
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "This is a world of magic where magic is used for everything. But deep in the forest exists a young man who spends his time training and bulking up. He can't use magic, but he enjoys a peaceful life with his father. But one day, his life is put in danger! Will his muscular body protect him from the magic users who are out to get him? Powerfully trained muscles crush magic as this abnormal magical fantasy begins!",
+  "poster": "https://image.tmdb.org/t/p/w185/hfSh6ISwUvtvihITPMK6TPOWarK.jpg",
+  "tmdb": 8.257,
+  "directors": [
+   "Tomonari Tanaka",
+   "Tsuyoshi Tobita"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 25
+   }
+  ],
+  "runtime": 24,
+  "filmweb": "",
+  "id": "1798116374545-4",
+  "list": "watch",
+  "added": 1798116374541
+ },
+ {
+  "tmdbId": 65942,
+  "type": "tv",
+  "title": "Re:ZERO -Starting Life in Another World-",
+  "orig": "Re:ゼロから始める異世界生活",
+  "year": 2016,
+  "genres": [
+   "Drama",
+   "Animation",
+   "Mystery",
+   "Sci-Fi & Fantasy",
+   "Action & Adventure"
+  ],
+  "desc": "Natsuki Subaru, an ordinary high school  student, is on his way home from the convenience store when he finds  himself transported to another world. As he's lost and confused in a new  world where he doesn't even know left from right, the only person to  reach out to him was a beautiful girl with silver hair. Determined to  repay her somehow for saving him from his own despair, Subaru agrees to  help the girl find something she's looking for.",
+  "poster": "https://image.tmdb.org/t/p/w185/oHqYrPAsIiTD5m4DuxumV4er8BU.jpg",
+  "tmdb": 8.111,
+  "directors": [
+   "Masaharu Watanabe",
+   "Masahiro Shinohara"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 85
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116374545-5",
+  "list": "watch",
+  "added": 1798116374540
+ },
+ {
+  "tmdbId": 70592,
+  "type": "tv",
+  "title": "Re:Creators",
+  "orig": "Re:CREATORS",
+  "year": 2017,
+  "genres": [
+   "Animation",
+   "Mystery",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Humans have created many stories. Joy, sadness, anger, deep emotion. Stories shake our emotions, and fascinate us. However, these are only the thoughts of bystanders. But what if the characters in the story have \"intentions\"? To them, are we god-like existences for bringing their story into the world? Our world is changed. Mete out punishment upon the realm of the gods. In Re:CREATORS, everyone becomes a Creator.",
+  "poster": "https://image.tmdb.org/t/p/w185/cVOYool4Um1ZqpbYIBoBgR5qoEO.jpg",
+  "tmdb": 6.735,
+  "directors": [
+   "Makoto Kato",
+   "Ei Aoki"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 22
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116374545-6",
+  "list": "watch",
+  "added": 1798116374539
+ },
+ {
+  "tmdbId": 30967,
+  "type": "tv",
+  "title": "Barefoot Gen",
+  "orig": "Barefoot Gen",
+  "year": 2007,
+  "genres": [
+   "Drama"
+  ],
+  "desc": "Hadashi no Gen is a Japanese television special drama.\n\nThe drama come from the one of the popular manga \"Barefoot Gen\" written by Keiji Nakazawa, from his real experiences as an atomic bomb survivor.\n\nThe drama was the third special drama of the Sen no Kaze ni Natte drama special by Fuji Television in 2007.",
+  "poster": "https://image.tmdb.org/t/p/w185/gkEtHT3vdVbl5uIoLu5QcOC6nBi.jpg",
+  "tmdb": 7,
+  "directors": [
+   "Masaki Nishiura",
+   "Masanori Murakami"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 2
+   }
+  ],
+  "runtime": 204,
+  "filmweb": "",
+  "id": "1798116374545-7",
+  "list": "watch",
+  "added": 1798116374538
+ },
+ {
+  "tmdbId": 42671,
+  "type": "tv",
+  "title": "Elfen Lied",
+  "orig": "エルフェンリート",
+  "year": 2004,
+  "genres": [
+   "Action & Adventure",
+   "Animation",
+   "Drama",
+   "Mystery",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "The Diclonius, a mutated homo sapien that is said to be selected by God and will eventually become the destruction of mankind, possesses two horns in their heads, and has a \"sixth sense\" which gives it telekinetic abilities. Due to this dangerous power, they have been captured and isolated in laboratories by the government. Lucy, a young and psychotic Diclonius, manages to break free of her confines and brutally murder most of the guards in the laboratory, only to get shot in the head as she makes her escape. She survives and manages to drift along to a beach, where two teenagers named Kouta and Yuka discovers her. Having lost her memories, she was named after the only thing that she can now say, \"Nyuu,\" and the two allow her to stay at Kouta's home. However, it appears that the evil \"Lucy\" is not dead just yet...",
+  "poster": "https://image.tmdb.org/t/p/w185/mYakikF9MYpiRRQKnXQD6ubRHwr.jpg",
+  "tmdb": 8.288,
+  "directors": [
+   "Mamoru Kanbe",
+   "Sumio Watanabe"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116374545-8",
+  "list": "watch",
+  "added": 1798116374537
+ },
+ {
+  "tmdbId": 16830,
+  "type": "tv",
+  "title": "Hellsing",
+  "orig": "ヘルシング",
+  "year": 2001,
+  "genres": [
+   "Action & Adventure",
+   "Animation",
+   "Sci-Fi & Fantasy"
+  ],
+  "desc": "Vampires exist. It is the duty of Hellsing, an organization sponsored by the British government, to hide that frightening fact and protect the blissfully unaware populace.\n\nLately, vampire activity has been on the rise and the cause is more alarming than anything they could have imagined.",
+  "poster": "https://image.tmdb.org/t/p/w185/p2xedgWeqcVtv7K4MsMjIfsaV2g.jpg",
+  "tmdb": 7.853,
+  "directors": [
+   "Yasunori Urata",
+   "Umanosuke Iida"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   }
+  ],
+  "runtime": 23,
+  "filmweb": "",
+  "id": "1798116374545-9",
+  "list": "watch",
+  "added": 1798116374536
+ },
+ {
+  "tmdbId": 66862,
+  "type": "tv",
+  "title": "Descending Stories",
+  "orig": "昭和元禄落語心中",
+  "year": 2016,
+  "genres": [
+   "Animation",
+   "Drama"
+  ],
+  "desc": "When a certain man is released from prison, he knows exactly where he's heading first. After falling in love with a traditional comic storyteller's rendition of the story called \"Shinigami,\" he is determined to become his apprentice. The performer, Yakumo, has never taken an apprentice before, but to everyone's surprise, he accepts the eager ex-prisoner, nicknaming him \"Yotaro.\" As Yotaro happily begins his new life, he meets others in Yakumo's life, including Yakumo's ward Konatsu. Konatsu was the daughter of a famous storyteller, and Yakumo took her in after her father's tragic death. Konatsu loved her father's storytelling, and would love to become a performer in her own right—but that path is not available for women.",
+  "poster": "https://image.tmdb.org/t/p/w185/5zPrZYZRg2xSxoU8541ROdK1oVj.jpg",
+  "tmdb": 8,
+  "directors": [
+   "Mamoru Hatakeyama",
+   "Naoki Murata"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 13
+   },
+   {
+    "n": 2,
+    "eps": 12
+   }
+  ],
+  "runtime": 26,
+  "filmweb": "",
+  "id": "1798116374545-10",
+  "list": "watch",
+  "added": 1798116374535
+ },
+ {
+  "tmdbId": 31911,
+  "type": "tv",
+  "title": "Fullmetal Alchemist: Brotherhood",
+  "orig": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+  "year": 2009,
+  "genres": [
+   "Animation",
+   "Action & Adventure",
+   "Sci-Fi & Fantasy",
+   "Drama"
+  ],
+  "desc": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable.",
+  "poster": "https://image.tmdb.org/t/p/w185/5ZFUEOULaVml7pQuXxhpR2SmVUw.jpg",
+  "tmdb": 8.721,
+  "directors": [
+   "Takahiro Ikezoe",
+   "Shuji Miyahara"
+  ],
+  "seasons": [
+   {
+    "n": 1,
+    "eps": 64
+   }
+  ],
+  "runtime": 25,
+  "filmweb": "",
+  "id": "1798116374545-11",
+  "list": "watch",
+  "added": 1798116374534
+ }
+]
