@@ -1,6 +1,34 @@
 [
  {
   "filmweb": "",
+  "tmdbId": 11850,
+  "type": "movie",
+  "title": "Inwazja łowców ciał",
+  "year": 1978,
+  "genres": [
+   "Sci-Fi",
+   "Horror"
+  ],
+  "desc": "Druga z trzech ekranizacji kultowej powieści lat 40. Na Ziemię dociera inwazja z obcej planety. Kosmici nie przylatują jednak w pojazdach w kształcie spodków. Z nieba spadają zarodki, które rosną, pasożytując na roślinach. Z nich powstają kokony zdolne do skopiowania człowieka, z którym się zetkną. Tak powstali ludzie mają pamięć pierwowzorów, jednak różni ich całkowity brak uczuć. Niewielka grupa przyjaciół, która widzi wokół siebie zmieniających się ludzi, postanawia zbadać sytuację i przeciwstawić się najeźdźcom.",
+  "poster": "https://image.tmdb.org/t/p/w185/dIjwNLwbs3ySlBNmNf6EE0cFIY8.jpg",
+  "tmdb": 7.218,
+  "cast": [
+   "Donald Sutherland",
+   "Brooke Adams",
+   "Leonard Nimoy",
+   "Jeff Goldblum",
+   "Veronica Cartwright"
+  ],
+  "directors": [
+   "Philip Kaufman"
+  ],
+  "runtime": 116,
+  "id": "1798896622430s0p8",
+  "list": "watch",
+  "added": 1798896622430
+ },
+ {
+  "filmweb": "",
   "tmdbId": 1248832,
   "type": "movie",
   "title": "Digger",
