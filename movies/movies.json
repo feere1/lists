@@ -1,6 +1,34 @@
 [
  {
   "filmweb": "",
+  "tmdbId": 1248832,
+  "type": "movie",
+  "title": "Digger",
+  "year": 2026,
+  "genres": [
+   "Komedia",
+   "Dramat"
+  ],
+  "desc": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+  "poster": "https://image.tmdb.org/t/p/w185/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+  "tmdb": 7.321,
+  "cast": [
+   "Tom Cruise",
+   "Riz Ahmed",
+   "John Goodman",
+   "Sandra Hüller",
+   "Michael Stuhlbarg"
+  ],
+  "directors": [
+   "Alejandro G. Iñárritu"
+  ],
+  "runtime": 129,
+  "id": "1798896550857pq5g",
+  "list": "watch",
+  "added": 1798896550857
+ },
+ {
+  "filmweb": "",
   "tmdbId": 75515,
   "type": "tv",
   "title": "Kapitan Bomba",
